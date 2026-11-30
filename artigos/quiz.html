@@ -5,11 +5,7 @@
 <title>3 Missões - 50 Mapas Mentais | Prisma Histórico</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@200;300;400&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
-<!--codigo Adsense-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
-     crossorigin="anonymous"></script>
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 <style>
 :root{--ouro:#eebc6c;--preto:#121212;--preto2:#1A1A1A;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,0.14)}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -19,45 +15,61 @@ body{padding-top:68px}
 .prisma-logo{font-family:'Cormorant Garamond';font-size:22px;letter-spacing:0.16em;font-weight:300}
 .prisma-logo span{color:var(--ouro)}
 .lang-switch{display:flex;gap:5px}
-.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:5px 9px;border-radius:20px;cursor:pointer;font-size:10px;min-width:34px;min-height:32px;font-weight:300;transition:0.2s}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:5px 9px;border-radius:20px;cursor:pointer;font-size:10px;min-width:34px;min-height:32px;font-weight:300}
 .lang-switch button.active{background:var(--ouro);color:#121212;font-weight:700;border-color:var(--ouro)}
 .prisma-menu-hamburguer{width:44px;height:44px;border:1px solid var(--borda);background:transparent;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border-radius:50%;cursor:pointer;z-index:10001}
 .prisma-menu-hamburguer span{width:18px;height:1px;background:var(--ouro);display:block;transition:.3s}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(6px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:300px;max-width:85vw;height:100dvh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:80px 18px 30px;gap:4px;transform:translateX(-105%);transition:.4s cubic-bezier(0.4,0,0.2,1);pointer-events:none;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto}
+.prisma-menu-links{position:fixed;top:0;left:0;width:300px;max-width:85vw;height:100dvh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:80px 18px 30px;gap:4px;transform:translateX(-105%);transition:.4s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;font-family:'Cinzel',serif;transition:0.2s}
-.prisma-menu-links li a:hover{background:rgba(238,188,108,0.06);color:var(--ouro)}
-.prisma-data{display:block;font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.22em;color:var(--ouro);text-transform:uppercase;font-weight:400;margin-bottom:6px}
+.prisma-menu-links li a{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;font-family:'Cinzel',serif}
+.prisma-data{display:block;font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.22em;color:var(--ouro);text-transform:uppercase;margin-bottom:6px}
 .container{max-width:720px;margin:auto;padding:0 4%}
 .hero{text-align:center;padding:32px 4% 10px}
 .hero h1{font-family:'Cormorant Garamond';font-size:clamp(26px,4vw,38px);font-weight:300;line-height:1}
 .missao-path{display:flex;justify-content:center;gap:10px;margin:14px 0}
-.missao-dot{width:32px;height:32px;border-radius:50%;border:1px solid var(--borda);display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--sepia);transition:.3s}
+.missao-dot{width:32px;height:32px;border-radius:50%;border:1px solid var(--borda);display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--sepia)}
 .missao-dot.ativa{background:var(--ouro);color:#121212;border-color:var(--ouro)}
 .missao-dot.ok{background:rgba(34,197,94,0.15);border-color:#22c55e;color:#22c55e}
 .quiz-box{background:var(--preto2);border:1px solid var(--borda);border-radius:16px;padding:18px;margin-top:8px}
 .progress{height:2px;background:rgba(238,188,108,.12);border-radius:10px;overflow:hidden;margin:12px 0}
-.progress span{display:block;height:100%;background:var(--ouro);transition:width.4s}
-.quiz-box h2{font-family:'Cormorant Garamond';font-size:16px;font-weight:400;line-height:1.4;margin-bottom:14px}
-.opcao{border:1px solid rgba(255,255,255,.07);background:#1A1A1A;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;transition:.2s;font-size:11.5px;display:flex;gap:9px;align-items:flex-start;line-height:1.4;font-weight:200}
-.opcao b{min-width:20px;height:20px;border:1px solid rgba(255,255,255,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--ouro);flex-shrink:0;margin-top:1px}
-.opcao:hover{border-color:var(--ouro);background:#1E1E1E}
+.progress span{display:block;height:100%;background:var(--ouro);transition:width .4s}
+.opcao{border:1px solid rgba(255,255,255,.07);background:#1A1A1A;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;font-size:11.5px;display:flex;gap:9px;align-items:flex-start;line-height:1.4;font-weight:200}
+.opcao b{min-width:20px;height:20px;border:1px solid rgba(255,255,255,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--ouro);flex-shrink:0}
 .opcao.certa{background:rgba(34,197,94,.12);border-color:#22c55e;color:#22c55e}
 .opcao.errada{background:rgba(239,68,68,.12);border-color:#ef4444;color:#ef4444}
-.explica{margin-top:12px;padding:11px 12px;background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.1);border-radius:10px;font-size:11px;color:var(--sepia);line-height:1.6;display:none;font-weight:200}
+.explica{margin-top:12px;padding:11px 12px;background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.1);border-radius:10px;font-size:11px;color:var(--sepia);line-height:1.6;display:none}
 .btn-next{background:var(--ouro);color:#121212;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer;display:none;font-size:11px;margin-top:12px}
+.board-wrap{position:relative;overflow:hidden;border-radius:18px;padding:14px;margin:14px 0 6px;border:2px solid #eebc6c;background:#2a2113}
+.board-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #eebc6c;border-radius:20px;padding:8px 10px;margin-bottom:10px}
+.board-top span{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.12em;color:#ffe08a;font-weight:700}
+.board-top b{font-size:10px;background:#eebc6c;color:#121212;padding:4px 8px;border-radius:12px}
+.board-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%}
+.board-cell{aspect-ratio:1/1;border-radius:12px;border:1px dashed rgba(238,188,108,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000;min-width:0;overflow:hidden;padding-top:12px}
+.board-cell small{font-size:7px;letter-spacing:.05em;color:#d8c9a8;margin-top:8px;font-weight:700;text-align:center}
+.board-cell.done{background:rgba(34,197,94,.2);border:1px solid #22c55e;border-style:solid}
+.board-cell.current{background:#eebc6c;border:2px solid #fff}
+.board-cell.current small{color:#121212}
+.board-cell.treasure{background:linear-gradient(180deg,#ffe08a,#b8860b);border:2px solid #fff}
+.board-cell.treasure small{color:#121212}
+.board-legend{position:relative;z-index:2;display:flex;justify-content:space-between;gap:4px;margin-top:12px;font-size:7px;color:#ffe08a;font-family:'Cinzel',serif;background:#000;padding:7px 8px;border-radius:10px;text-align:center}
+.lock{width:18px;height:14px;background:#eebc6c;border-radius:2px;position:relative;flex-shrink:0}
+.lock::before{content:"";position:absolute;top:-9px;left:2px;width:14px;height:12px;border:3px solid #eebc6c;border-bottom:0;border-radius:9px 9px 0 0;box-sizing:border-box}
+.lock::after{content:"";position:absolute;top:3px;left:50%;transform:translateX(-50%);width:3px;height:5px;background:#000;border-radius:2px}
+.lock-open{width:18px;height:14px;background:#22c55e;border-radius:2px;position:relative;flex-shrink:0}
+.lock-open::before{content:"";position:absolute;top:-9px;left:7px;width:14px;height:12px;border:3px solid #22c55e;border-bottom:0;border-radius:9px 9px 0 0;box-sizing:border-box}
+.lock-open::after{content:"";position:absolute;top:3px;left:50%;transform:translateX(-50%);width:3px;height:5px;background:#000;border-radius:2px}
+.voce-dot{width:22px;height:22px;background:#121212;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;color:#fff;flex-shrink:0}
 #prismaFooter{background:#0A0A0A;border-top:1px solid var(--borda);margin-top:50px}
 #prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;padding:36px 4% 0 4%}
 #prismaFooter .footer-grid{display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 1fr;gap:28px}
-#prismaFooter .footer-logo{font-family:'Cormorant Garamond';font-size:20px;letter-spacing:0.16em;font-weight:300}
+#prismaFooter .footer-logo{font-family:'Cormorant Garamond';font-size:20px;letter-spacing:0.16em}
 #prismaFooter .footer-logo span{color:var(--ouro)}
-#prismaFooter .footer-desc{opacity:.6;font-size:11px;line-height:1.6;margin-top:10px;font-weight:200;color:var(--sepia)}
+#prismaFooter .footer-desc{opacity:.6;font-size:11px;line-height:1.6;margin-top:10px;color:var(--sepia)}
 #prismaFooter .footer-col h4{color:var(--ouro);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:14px;font-family:'Cinzel',serif}
-#prismaFooter .footer-col a{display:block;color:#F5F5F0;opacity:.5;text-decoration:none;font-size:11px;margin-bottom:8px;font-weight:200}
-#prismaFooter .footer-col a:hover{opacity:1;color:var(--ouro)}
+#prismaFooter .footer-col a{display:block;color:#F5F5F0;opacity:.5;text-decoration:none;font-size:11px;margin-bottom:8px}
 .footer-buy-btn{background:var(--ouro)!important;color:#0D0D0B!important;padding:8px 14px!important;font-size:8px!important;font-family:'Cinzel',serif;font-weight:700!important;border-radius:30px!important;display:inline-flex!important;width:auto!important;text-decoration:none!important}
 #prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);margin-top:28px;padding:14px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:8px;opacity:.4}
 @media(max-width:768px){.prisma-menu-links{width:100%;max-width:100vw}#prismaFooter .footer-grid{grid-template-columns:1fr 1fr}#prismaFooter .footer-bottom{flex-direction:column;text-align:center}body{padding-top:60px}.quiz-box{padding:14px}}
@@ -65,208 +77,140 @@ body{padding-top:68px}
 </style>
 </head>
 <body>
-
 <nav class="prisma-nav" id="prismaNav">
   <div class="prisma-logo"><span>Prisma</span> Histórico</div>
   <div style="display:flex;align-items:center;gap:10px">
     <div class="lang-switch">
-      <button id="btn-pt-BR" data-lang="pt-BR" class="active">PT</button>
-      <button id="btn-en" data-lang="en">EN</button>
-      <button id="btn-es" data-lang="es">ES</button>
-      <button id="btn-fr" data-lang="fr">FR</button>
+      <button data-lang="pt-BR" class="active">PT</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+      <button data-lang="fr">FR</button>
     </div>
     <button type="button" class="prisma-menu-hamburguer" id="hambBtn"><span></span><span></span><span></span></button>
   </div>
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span><span data-pt-BR="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span><span data-pt-BR="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span><span data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span><span data-pt-BR="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span><span data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span><span data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
-    <li><a href="banca.html"><span class="material-icons">gavel</span><span data-pt-BR="BANCA" data-en="EXAM BOARD" data-es="JUNTA" data-fr="JURY">BANCA</span></a></li>
-    <li style="margin-top:20px;border-top:1px solid rgba(238,188,108,0.1);padding-top:15px"><span class="prisma-data" id="dataMenuQuiz">PRISMA HISTÓRICO • QUIZ</span><span id="dataLocalizadaMenu" style="font-family:'Cinzel',serif;font-size:7px;color:#d8c9a8"></span></li>
+    <li><a href="../index.html"><span class="material-icons">home</span><span>INÍCIO</span></a></li>
+    <li><a href="sobre.html"><span class="material-icons">info</span><span>SOBRE</span></a></li>
+    <li><a href="afiliados.html"><span class="material-icons">handshake</span><span>AFILIADOS</span></a></li>
+    <li><a href="artigos.html"><span class="material-icons">article</span><span>ARTIGOS</span></a></li>
+    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span>CURIOSIDADES</span></a></li>
+    <li><a href="quiz.html"><span class="material-icons">quiz</span><span>QUIZ</span></a></li>
+    <li><a href="ebook.html"><span class="material-icons">menu_book</span><span>E-BOOK</span></a></li>
+    <li><a href="loja.html"><span class="material-icons">store</span><span>LOJA</span></a></li>
+    <li><a href="turismo.html"><span class="material-icons">public</span><span>TURISMO COLONIAL</span></a></li>
+    <li><a href="banca.html"><span class="material-icons">gavel</span><span>BANCA</span></a></li>
   </ul>
 </nav>
-
 <div class="hero">
-  <h1 data-i18n="titulo">3 Missões → 50 Mapas Mentais</h1>
-  <p data-i18n="sub" data-pt-BR="ZEROU 15/15 E GANHOU O PDF COM 50 MAPAS" data-en="GET 15/15 AND WIN THE 50 MAPS PDF" data-es="HAZ 15/15 Y GANA EL PDF CON 50 MAPAS" data-fr="FAITES 15/15 ET GAGNEZ LE PDF DE 50 CARTES" style="font-weight:700; font-size:13px; color:var(--ouro); letter-spacing:0.12em; opacity:1;">ZEROU, GANHOU O PDF COM 50 MAPAS</p>
-
-  <div style="max-width:680px; margin:18px auto 0 auto; background: rgba(26,26,26,0.9); border:1px solid rgba(238,188,108,0.18); border-left:3px solid var(--ouro); border-radius:10px; padding:16px 18px; font-size:11.5px; line-height:1.65; color:var(--sepia); text-align:left; font-weight:300;">
-    <p style="margin:0 0 8px 0; color:var(--creme);" data-pt-BR="Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo." data-en="The mind maps in this file are mixed contents on each page, organized illustratively to preview the full eBook." data-es="Los mapas mentales de este archivo son contenidos mezclados en cada página, organizados de forma ilustrativa para observar el eBook completo." data-fr="Les cartes mentales de ce fichier sont des contenus mélangés sur chaque page, organisés à titre illustratif pour prévisualiser l'eBook complet."><strong style="color:var(--ouro);">Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo.</strong></p>
-    <p style="margin:0 0 8px 0;" data-pt-BR="Este arquivo contém apenas uma AMOSTRA com 50 mapas mentais, selecionados dos nossos acervos de Colônia, Império e Primeira República." data-en="This file contains only a SAMPLE with 50 mind maps, selected from our Colonial, Empire and First Republic collections." data-es="Este archivo contiene solo una MUESTRA con 50 mapas mentales, seleccionados de nuestros acervos de Colonia, Imperio y Primera República." data-fr="Ce fichier ne contient qu'un ÉCHANTILLON de 50 cartes mentales, sélectionnées dans nos collections Colonie, Empire et Première République.">Este arquivo contém apenas uma <strong style="color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;">AMOSTRA com 50 mapas mentais</strong>, selecionados dos nossos acervos de Colônia, Império e Primeira República.</p>
-    <p style="margin:0;" data-pt-BR="O eBook completo e oficial do Prisma Histórico contém MAIS DE 250 imagens, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos, com conteúdo aprofundado e 100% organizado para estudo." data-en="The official complete eBook from Prisma Histórico contains MORE THAN 250 images, including mind maps, historical maps, timelines and exclusive infographics." data-es="El eBook completo y oficial de Prisma Histórico contiene MÁS DE 250 imágenes, incluyendo mapas mentales, mapas históricos, líneas de tiempo e infografías exclusivas." data-fr="L'eBook complet et officiel de Prisma Histórico contient PLUS DE 250 images, dont des cartes mentales, des cartes historiques, des chronologies et des infographies exclusives.">O eBook completo e oficial do <strong style="color:var(--ouro);">Prisma Histórico</strong> contém <strong style="color:var(--creme);">MAIS DE 250 imagens</strong>, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos, com conteúdo aprofundado e 100% organizado para estudo.</p>
+  <h1>3 Missões → 50 Mapas Mentais</h1>
+  <p style="font-weight:700; font-size:13px; color:var(--ouro); letter-spacing:0.12em;">ZEROU, GANHOU O PDF COM 50 MAPAS</p>
+  <div style="max-width:680px; margin:18px auto 0 auto; background: rgba(26,26,26,0.9); border:1px solid rgba(238,188,108,0.18); border-left:3px solid var(--ouro); border-radius:10px; padding:16px 18px; font-size:11.5px; line-height:1.65; color:var(--sepia); text-align:left;">
+    <p style="margin:0 0 8px 0; color:var(--creme);"><strong style="color:var(--ouro);">Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo.</strong></p>
+    <p style="margin:0 0 8px 0;">Este arquivo contém apenas uma <strong style="color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;">AMOSTRA com 50 mapas mentais</strong>, selecionados dos nossos acervos de Colônia, Império e Primeira República.</p>
+    <p style="margin:0;">O eBook completo e oficial do <strong style="color:var(--ouro);">Prisma Histórico</strong> contém <strong style="color:var(--creme);">MAIS DE 250 imagens</strong>, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos.</p>
   </div>
-
   <p id="dataHoje" style="font-size:9px;opacity:.4;margin-top:14px;font-family:'Cinzel',serif;letter-spacing:0.12em"></p>
   <div class="missao-path"><div class="missao-dot ativa" id="d1">1</div><div class="missao-dot" id="d2">2</div><div class="missao-dot" id="d3">3</div></div>
-
   <div id="downloadHero" style="margin-top:18px;display:none">
-    <a href="https://drive.google.com/file/d/17mWJGX4UxdE6NPSNEjdyEGB5Jtk3-iVW/view?usp=sharing" download style="background:var(--ouro);color:#121212;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:11px;display:inline-flex;align-items:center;gap:6px">📥 <span data-pt-BR="BAIXAR 50 MAPAS MENTAIS - PDF" data-en="DOWNLOAD 50 MIND MAPS - PDF" data-es="DESCARGAR 50 MAPAS MENTALES - PDF" data-fr="TÉLÉCHARGER 50 CARTES MENTALES - PDF">BAIXAR 50 MAPAS MENTAIS - PDF</span></a>
-    <p style="font-size:8px;opacity:.4;margin-top:8px;font-family:'Cinzel',serif" data-pt-BR="Liberado após 15/15 • 51 páginas" data-en="Unlocked after 15/15 • 51 pages" data-es="Desbloqueado tras 15/15 • 51 páginas" data-fr="Débloqué après 15/15 • 51 pages">Liberado após 15/15 • 51 páginas</p>
+    <a href="https://drive.google.com/file/d/17mWJGX4UxdE6NPSNEjdyEGB5Jtk3-iVW/view?usp=sharing" download style="background:var(--ouro);color:#121212;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:11px;display:inline-flex;align-items:center;gap:6px">BAIXAR 50 MAPAS MENTAIS - PDF</a>
   </div>
-
   <div id="ctaHero" style="margin-top:18px">
-    <a href="https://pay.hotmart.com/S107552304I" target="_blank" style="background:transparent;border:1px solid rgba(238,188,108,0.2);color:var(--ouro);padding:10px 18px;border-radius:30px;text-decoration:none;font-size:9px;font-family:'Cinzel',serif;letter-spacing:0.15em;display:inline-flex"><span data-pt-BR="MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90" data-en="MAPS ARE FREE WITH 15/15 → FULL E-BOOK IS PREMIUM $19.90" data-es="MAPAS GRATIS CON 15/15 → E-BOOK COMPLETO PREMIUM" data-fr="CARTES GRATUITES AVEC 15/15 → E-BOOK COMPLET PREMIUM">MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90</span></a>
-    <p style="font-size:7px;opacity:.35;margin-top:6px;font-family:'Inter',sans-serif;letter-spacing:0.05em" data-pt-BR="50 mapas = bônus grátis. E-book = 140 páginas | + infógrafos | + mapas mentais | + diagramas | + imagens com análise profunda." data-en="50 maps = free bonus. E-book = 51 extra pages with deep analysis." data-es="50 mapas = bono gratis. E-book = 51 páginas extra con análisis profundo." data-fr="50 cartes = bonus gratuit. E-book = 51 pages supplémentaires avec analyse approfondie.">50 mapas = bônus grátis. E-book = 140 páginas extras com análise profunda.</p>
+    <a href="https://pay.hotmart.com/S107552304I" target="_blank" style="background:transparent;border:1px solid rgba(238,188,108,0.2);color:var(--ouro);padding:10px 18px;border-radius:30px;text-decoration:none;font-size:9px;font-family:'Cinzel',serif;letter-spacing:0.15em;display:inline-flex">MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90</a>
   </div>
 </div>
-
-<div class="container"><div class="quiz-box" id="quizBox"></div></div>
-
+<div class="container">
+  <div class="board-wrap">
+    <div class="board-top"><span>MAPA DO TESOURO</span><b id="boardStatus">CASA 1 / 15</b></div>
+    <div class="board-grid" id="boardGrid"></div>
+    <div class="board-legend"><span>ABERTO = ACERTOU</span><span>TRAVADO = FALTA</span><span>VOCE ESTA AQUI</span></div>
+  </div>
+  <div class="quiz-box" id="quizBox"></div>
+</div>
 <footer id="prismaFooter"><div class="footer-wrap"><div class="footer-grid">
-<div>
-  <div class="footer-logo"><span>Prisma</span> Histórico</div>
-  <p class="footer-desc" data-pt-BR="Abordagem analítica da História do Brasil. Do Brasil Colônia ao Império, com lógica cirúrgica." data-en="Analytical approach to Brazilian History. From Colonial Brazil to Empire." data-es="Enfoque analítico de la Historia de Brasil." data-fr="Approche analytique de l'Histoire du Brésil.">Abordagem analítica da História do Brasil. Do Brasil Colônia ao Império, com lógica cirúrgica.</p>
-  <span class="prisma-data" id="dataFooterQuiz" style="margin-top:12px;display:block"></span>
-</div>
-<div class="footer-col">
-  <h4 data-pt-BR="NAVEGAR" data-en="NAVIGATE" data-es="NAVEGAR" data-fr="NAVIGUER">NAVEGAR</h4>
-  <a href="../index.html"><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a>
-  <a href="sobre.html"><span data-pt-BR="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a>
-  <a href="afiliados.html"><span data-pt-BR="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a>
-  <a href="artigos.html"><span data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a>
-  <a href="curiosidades.html"><span data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a>
-  <a href="quiz.html"><span data-pt-BR="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a>
-  <a href="ebook.html"><span data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a>
-  <a href="loja.html"><span data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a>
-  <a href="turismo.html"><span data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a>
-  <a href="banca.html"><span data-pt-BR="BANCA" data-en="EXAM BOARD" data-es="JUNTA" data-fr="JURY">BANCA</span></a>
-</div>
-<div class="footer-col">
-  <h4 data-pt-BR="PRODUTOS" data-en="PRODUCTS" data-es="PRODUCTOS" data-fr="PRODUITS">PRODUTOS</h4>
-  <a href="ebook.html">📘 E-book R$69,90</a>
-  <a href="loja.html" data-pt-BR="Loja Oficial" data-en="Official Shop" data-es="Tienda Oficial" data-fr="Boutique Officielle">Loja Oficial</a>
-  <a href="../index.html" data-pt-BR="Artigos Premium" data-en="Premium Articles" data-es="Artículos Premium" data-fr="Articles Premium">Artigos Premium</a>
-  <a href="turismo.html" data-pt-BR="Turismo Colonial" data-en="Colonial Tourism" data-es="Turismo Colonial" data-fr="Tourisme Colonial">Turismo Colonial</a>
-  <a href="quiz.html" data-pt-BR="Quiz 50 Mapas" data-en="Quiz 50 Maps" data-es="Quiz 50 Mapas" data-fr="Quiz 50 Cartes">Quiz 50 Mapas</a>
-</div>
-<div class="footer-col">
-  <h4 data-pt-BR="AFILIADO 40%" data-en="AFFILIATE 40%" data-es="AFILIADO 40%" data-fr="AFFILIÉ 40%">AFILIADO 40%</h4>
-  <div style="background:#121212;border:1px solid var(--borda);border-radius:12px;padding:12px;margin-top:10px">
-    <p style="opacity:.6;font-size:11px;line-height:1.5" data-pt-BR="Ganhe 40% por venda na Hotmart. E-book R$69,90." data-en="Earn 40% per sale on Hotmart. E-book $19.90." data-es="Gana 40% por venta en Hotmart." data-fr="Gagnez 40% par vente sur Hotmart.">Ganhe 40% por venda. Hotmart. E-book R$69,90.</p>
-    <a href="afiliados.html" class="footer-buy-btn" style="margin-top:10px" data-pt-BR="QUERO SER AFILIADO 40% →" data-en="I WANT TO BE AFFILIATE 40% →" data-es="QUIERO SER AFILIADO 40% →" data-fr="JE VEUX ÊTRE AFFILIÉ 40% →">QUERO SER AFILIADO 40% →</a>
-    <a href="https://pay.hotmart.com/W107939791Y?checkoutMode=10" target="_blank" class="footer-buy-btn" style="margin-top:8px;background:transparent!important;color:var(--ouro)!important;border:1px solid var(--borda)!important" data-pt-BR="COMPRAR E-BOOK ↓" data-en="BUY E-BOOK ↓" data-es="COMPRAR E-BOOK ↓" data-fr="ACHETER E-BOOK ↓">COMPRAR E-BOOK ↓</a>
-  </div>
-</div>
-</div>
-<div class="footer-bottom">
-  <span id="footerAno">© 2026 Prisma Histórico • Todos os direitos reservados</span>
-  <span id="dataLocalizada" style="font-family:'Cinzel',serif;letter-spacing:0.12em"></span>
-</div>
-</div></footer>
-
+<div><div class="footer-logo"><span>Prisma</span> Histórico</div><p class="footer-desc">Abordagem analítica da História do Brasil.</p></div>
+<div class="footer-col"><h4>NAVEGAR</h4><a href="../index.html">INÍCIO</a><a href="quiz.html">QUIZ</a><a href="ebook.html">E-BOOK</a></div>
+<div class="footer-col"><h4>PRODUTOS</h4><a href="ebook.html">E-book R$69,90</a><a href="loja.html">Loja Oficial</a></div>
+<div class="footer-col"><h4>AFILIADO 40%</h4><a href="afiliados.html" class="footer-buy-btn">QUERO SER AFILIADO 40% →</a></div>
+</div><div class="footer-bottom"><span>© 2026 Prisma Histórico</span><span id="dataLocalizada"></span></div></div></footer>
 <script>
-const i18n={
-"pt-BR":{titulo:"3 Missões → 50 Mapas Mentais",sub:"ZEROU 15/15 E GANHOU O PDF COM 50 MAPAS",prox:"PRÓXIMA →",data:"Atualizado em",errou:"ERROU! FIM DE JOGO",acertou:"ACERTOU!"},
-"en":{titulo:"3 Missions → 50 Mind Maps",sub:"GET 15/15 AND WIN 50 MAPS PDF",prox:"NEXT →",data:"Updated on",errou:"WRONG! GAME OVER",acertou:"CORRECT!"},
-"es":{titulo:"3 Misiones → 50 Mapas Mentales",sub:"HAZ 15/15 Y GANA 50 MAPAS",prox:"SIGUIENTE →",data:"Actualizado el",errou:"¡ERROR! FIN DEL JUEGO",acertou:"¡ACIERTO!"},
-"fr":{titulo:"3 Missions → 50 Cartes Mentales",sub:"FAITES 15/15 ET GAGNEZ 50 CARTES",prox:"SUIVANT →",data:"Mis à jour le",errou:"FAUX! GAME OVER",acertou:"CORRECT!"}
-};
+const i18n={"pt-BR":{prox:"PRÓXIMA →",errou:"ERROU! FIM DE JOGO",acertou:"ACERTOU!"},"en":{prox:"NEXT →",errou:"WRONG! GAME OVER",acertou:"CORRECT!"},"es":{prox:"SIGUIENTE →",errou:"¡ERROR! FIN DEL JUEGO",acertou:"¡ACIERTO!"},"fr":{prox:"SUIVANT →",errou:"FAUX! GAME OVER",acertou:"CORRECT!"}};
 function shuffle(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
-
 const missoes=[
 { nome:"1ª Missão - Colônia", fases:[
-{q:'[1610] Por que Angola dominou 70% do tráfico?',opts:[{t:'Angolanos eram mais fortes',c:false},{t:'Tordesilhas proibiu o porto de Mina',c:false},{t:'Guerra interna + rota curta de 35 dias',c:true},{t:'Portos angolanos mais bonitos',c:false},{t:'Holanda bloqueou Mina até 1654',c:false}],ex:'1610: prisioneiro barato + frete curto.'},
-{q:'[1693] Por que ouro gerou fissiparidade?',opts:[{t:'D. João V era fraco e ausente',c:false},{t:'Ouro pulverizado em 500km de rios',c:true},{t:'Bandeirantes eram republicanos',c:false},{t:'Ouro era pouco e irrelevante',c:false},{t:'Igreja apoiou separatismo local',c:false}],ex:'1693: impossível cercar 500km.'},
-{q:'[1603] O que era direito regateado?',opts:[{t:'Escravo sem direito escrito algum',c:false},{t:'Só senhor podia regatear preço',c:false},{t:'Lei igual mas pena comprável',c:true},{t:'Direito de regatear na feira',c:false},{t:'Escravo podia comprar liberdade',c:false}],ex:'1603: justiça à venda.'},
-{q:'[1750] Por que ama negra amamentava?',opts:[{t:'Por caridade cristã dos senhores',c:false},{t:'Leite negro era tido como forte',c:false},{t:'Faltavam amas brancas no Brasil',c:false},{t:'Tradição africana de adoção',c:false},{t:'Criava vínculo que legitimava posse',c:true}],ex:'1750: dominação pela afetividade.'},
-{q:'[1808] Preço oculto da proteção inglesa?',opts:[{t:'Inglaterra exigiu 2 ton de ouro',c:false},{t:'Portugal entregou a Amazônia',c:false},{t:'D. João entregou princesas',c:false},{t:'Tarifa 15% inglesa vs 24% local',c:true},{t:'Inglaterra ficou com Maranhão',c:false}],ex:'1808: submissão econômica até 1844.'},
+{q:'[1610] Por que Angola passou a dominar 70% do tráfico de escravizados?',opts:[{t:'Os angolanos eram mais fortes',c:false},{t:'O Tratado de Tordesilhas proibiu o porto de Mina',c:false},{t:'Guerra interna em Angola + rota curta de 35 dias até o Brasil',c:true},{t:'Os portos angolanos eram mais bonitos',c:false},{t:'A Holanda bloqueou Mina até 1654',c:false}],ex:'1610: prisioneiro barato + frete curto.'},
+{q:'[1693] Por que o ouro gerou fragmentação política?',opts:[{t:'D. João V era fraco e ausente',c:false},{t:'O ouro estava espalhado por 500 km de rios',c:true},{t:'Os bandeirantes eram republicanos',c:false},{t:'O ouro era pouco e irrelevante',c:false},{t:'A Igreja apoiou o separatismo local',c:false}],ex:'1693: era impossível cercar 500 km de rios.'},
+{q:'[1603] O que era o direito regateado?',opts:[{t:'Escravizado sem nenhum direito escrito',c:false},{t:'Só o senhor podia regatear o preço',c:false},{t:'Lei igual para todos, mas pena que podia ser comprada',c:true},{t:'Direito de regatear preço na feira',c:false},{t:'O escravizado podia comprar a própria liberdade',c:false}],ex:'1603: justiça à venda.'},
+{q:'[1750] Por que a ama negra amamentava o filho do senhor?',opts:[{t:'Por caridade cristã dos senhores',c:false},{t:'Porque o leite negro era considerado mais forte',c:false},{t:'Porque faltavam amas brancas no Brasil',c:false},{t:'Por tradição africana de adoção',c:false},{t:'Porque criava um vínculo que legitimava a posse',c:true}],ex:'1750: dominação pela afetividade.'},
+{q:'[1808] Qual foi o preço oculto da proteção inglesa?',opts:[{t:'A Inglaterra exigiu 2 toneladas de ouro',c:false},{t:'Portugal entregou a Amazônia',c:false},{t:'D. João entregou as princesas',c:false},{t:'Tarifa de 15% para ingleses contra 24% para os locais',c:true},{t:'A Inglaterra ficou com o Maranhão',c:false}],ex:'1808: submissão econômica até 1844.'},
 ]},
 { nome:"2ª Missão - Império", fases:[
-{q:'[1825] Por que independência custou 3 mi?',opts:[{t:'Dívida de jogo de D. Pedro I',c:false},{t:'Para construir palácios no Rio',c:false},{t:'Indenização a Portugal via Londres',c:true},{t:'Para comprar armas inglesas',c:false},{t:'Propina para nobreza lusa',c:false}],ex:'1825: Brasil comprou reconhecimento.'},
-{q:'[1864] Por que Paraguai lutou até 60% morrer?',opts:[{t:'Exército brasileiro era fraco',c:false},{t:'López era louco e suicida',c:false},{t:'Paraguai esperava Argentina',c:false},{t:'Estado-quartel em guerra total',c:true},{t:'Guerra durou só 3 meses',c:false}],ex:'1864-70: cada casa era fábrica.'},
-{q:'[1896] Por que Canudos prova farsa abolição?',opts:[{t:'Canudos queria volta da monarquia',c:false},{t:'Antônio traficava armas no sertão',c:false},{t:'Canudos era rico em ouro oculto',c:false},{t:'Sem-terra ocupou latifúndio vazio',c:true},{t:'Era movimento só religioso',c:false}],ex:'1896: liberdade sem terra.'},
-{q:'[1904] Por que vacina gerou revolta?',opts:[{t:'Povo antivacina por ignorância',c:false},{t:'Vacina matava quem tomava',c:false},{t:'Igreja proibiu vacina em 1904',c:false},{t:'Só ricos podiam tomar vacina',c:false},{t:'Brigada entrava e despia mulheres',c:true}],ex:'1904: invasão de domicílio.'},
-{q:'[1910] Estopim real da Chibata?',opts:[{t:'Soldos atrasados em 3 meses',c:false},{t:'Comida estragada todo santo dia',c:false},{t:'Falta de férias para marujos',c:false},{t:'Horário excessivo de trabalho',c:false},{t:'Marinheiro morto com 250 chibatas',c:true}],ex:'1910: 250 chibatadas = morte.'},
+{q:'[1825] Por que a Independência custou 3 milhões?',opts:[{t:'Dívida de jogo de D. Pedro I',c:false},{t:'Para construir palácios no Rio',c:false},{t:'Indenização a Portugal paga via Londres',c:true},{t:'Para comprar armas inglesas',c:false},{t:'Propina para a nobreza portuguesa',c:false}],ex:'1825: o Brasil comprou o reconhecimento.'},
+{q:'[1864] Por que o Paraguai lutou até perder 60% da população?',opts:[{t:'O Exército brasileiro era fraco',c:false},{t:'López era louco e suicida',c:false},{t:'O Paraguai esperava ajuda da Argentina',c:false},{t:'Era um Estado-quartel em guerra total',c:true},{t:'A guerra durou só 3 meses',c:false}],ex:'1864-70: cada casa era uma fábrica.'},
+{q:'[1896] Por que Canudos prova que a Abolição foi uma farsa?',opts:[{t:'Canudos queria a volta da monarquia',c:false},{t:'Antônio Conselheiro traficava armas no sertão',c:false},{t:'Canudos era rico em ouro escondido',c:false},{t:'Sem-terra ocuparam um latifúndio vazio',c:true},{t:'Era um movimento só religioso',c:false}],ex:'1896: liberdade sem terra.'},
+{q:'[1904] Por que a vacina gerou a Revolta?',opts:[{t:'O povo era antivacina por ignorância',c:false},{t:'A vacina matava quem tomava',c:false},{t:'A Igreja proibiu a vacina em 1904',c:false},{t:'Só os ricos podiam tomar a vacina',c:false},{t:'A brigada entrava nas casas e despia as mulheres',c:true}],ex:'1904: invasão de domicílio.'},
+{q:'[1910] Qual foi o estopim real da Revolta da Chibata?',opts:[{t:'Soldos atrasados por 3 meses',c:false},{t:'Comida estragada todos os dias',c:false},{t:'Falta de férias para os marinheiros',c:false},{t:'Jornada excessiva de trabalho',c:false},{t:'Um marinheiro morto com 250 chibatadas',c:true}],ex:'1910: 250 chibatadas = morte.'},
 ]},
 { nome:"3ª Missão - República", fases:[
-{q:'[1925] Por que Coluna andou 25 mil km?',opts:[{t:'Prestes era covarde na hora H',c:false},{t:'Sem base urbana + sem estradas',c:true},{t:'Faltou munição no meio',c:false},{t:'Traição de Juarez Távora',c:false},{t:'EUA interveio com aviões',c:false}],ex:'1925: andavam pra não serem cercados.'},
-{q:'[1880] Por que dormir deitado era tabu?',opts:[{t:'Camas eram pequenas demais',c:false},{t:'Calor excessivo no sertão',c:false},{t:'Preguiça de fazer a cama',c:false},{t:'Deitado = defunto, espírito puxa pé',c:true},{t:'Só influência indígena',c:false}],ex:'Até 1880: medo de morte + cobras.'},
-{q:'[1550] O que mais matava nos tumbeiros?',opts:[{t:'Fome por falta de feijoada',c:false},{t:'Frio no porão do navio',c:false},{t:'Briga entre os escravos',c:false},{t:'Suicídio coletivo no mar',c:false},{t:'Angu com areia + água podre',c:true}],ex:'1550: 40% morriam, areia pra peso.'},
-{q:'[1590] Por que palmatória tinha furo?',opts:[{t:'Para ser mais leve na mão',c:false},{t:'Para assoviar e assustar',c:false},{t:'Para pendurar na parede',c:false},{t:'Furo criava vácuo e arrancava pele',c:true},{t:'Era defeito de fabricação',c:false}],ex:'1590: engenharia da dor.'},
-{q:'[1500] Lógica que une tudo no mapa?',opts:[{t:'Culpa exclusiva de Portugal',c:false},{t:'Culpa da Igreja Católica',c:false},{t:'Falta de líderes bons',c:false},{t:'Clima tropical preguiçoso',c:false},{t:'Recurso escasso + coerção',c:true}],ex:'1500-2026: sistema, não erro.'},
+{q:'[1925] Por que a Coluna Prestes andou 25 mil km?',opts:[{t:'Prestes era covarde na hora H',c:false},{t:'Sem base urbana e sem estradas',c:true},{t:'Faltou munição no meio do caminho',c:false},{t:'Traição de Juarez Távora',c:false},{t:'Os EUA intervieram com aviões',c:false}],ex:'1925: andavam para não serem cercados.'},
+{q:'[1880] Por que dormir deitado era tabu no sertão?',opts:[{t:'As camas eram pequenas demais',c:false},{t:'Calor excessivo no sertão',c:false},{t:'Preguiça de arrumar a cama',c:false},{t:'Deitado = defunto, o espírito puxava o pé',c:true},{t:'Só por influência indígena',c:false}],ex:'Até 1880: medo de morte + cobras.'},
+{q:'[1550] O que mais matava nos navios tumbeiros?',opts:[{t:'Fome por falta de feijoada',c:false},{t:'Frio no porão do navio',c:false},{t:'Briga entre os escravizados',c:false},{t:'Suicídio coletivo no mar',c:false},{t:'Angu com areia + água podre',c:true}],ex:'1550: 40% morriam, areia para dar peso.'},
+{q:'[1590] Por que a palmatória tinha um furo?',opts:[{t:'Para ser mais leve na mão',c:false},{t:'Para assoviar e assustar',c:false},{t:'Para pendurar na parede',c:false},{t:'O furo criava vácuo e arrancava a pele',c:true},{t:'Era defeito de fabricação',c:false}],ex:'1590: engenharia da dor.'},
+{q:'[1500] Qual é a lógica que une tudo neste mapa?',opts:[{t:'Culpa exclusiva de Portugal',c:false},{t:'Culpa da Igreja Católica',c:false},{t:'Falta de bons líderes',c:false},{t:'Clima tropical preguiçoso',c:false},{t:'Recurso escasso + coerção',c:true}],ex:'1500-2026: sistema, não erro.'},
 ]}
 ];
-
 let langAtual=localStorage.getItem('prisma_lang')||'pt-BR';
 let missaoAtual=0,faseAtual=0,pontos=0,faseEmbaralhada=null,gameOver=false;
+function renderBoard(){
+  const grid=document.getElementById('boardGrid'); if(!grid) return;
+  const pos=Math.min(pontos,15);
+  const status=document.getElementById('boardStatus');
+  if(status) status.textContent=(pontos>=15&&!gameOver)?'TESOURO ABERTO!':gameOver?'GAME OVER - VOLTA PRO INICIO':'CASA '+(pos+1)+' / 15';
+  let html='';
+  for(let i=0;i<15;i++){
+    if(i===14){ const aberto=pontos>=15&&!gameOver; html+=`<div class="board-cell treasure ${aberto?'done':''}">${aberto?'<div class="lock-open"></div>':'<div class="lock"></div>'}<small>TESOURO</small></div>`; }
+    else if(i<pos){ html+=`<div class="board-cell done"><div class="lock-open"></div><small>CASA ${i+1}</small></div>`; }
+    else if(i===pos&&!gameOver){ html+=`<div class="board-cell current"><div class="voce-dot">VOCE</div><small>VOCE AQUI</small></div>`; }
+    else{ html+=`<div class="board-cell"><div class="lock"></div><small>CASA ${i+1}</small></div>`; }
+  }
+  grid.innerHTML=html;
+}
 function render(){
  const box=document.getElementById('quizBox');
  const downloadHero=document.getElementById('downloadHero');
  const ctaHero=document.getElementById('ctaHero');
+ renderBoard();
  if(downloadHero) downloadHero.style.display=(missaoAtual>=missoes.length&&pontos>=15&&!gameOver)?'block':'none';
  if(ctaHero) ctaHero.style.display=(missaoAtual>=missoes.length&&pontos>=15&&!gameOver)?'none':'block';
  if(missaoAtual>=missoes.length){
-  if(pontos<15||gameOver){
-   box.innerHTML=`<div style="text-align:center;padding:24px 0"><h2 style="font-family:'Cormorant Garamond';font-size:24px;color:#ef4444">VOCÊ FALHOU - ${pontos}/15</h2><p style="font-size:10px;opacity:.5;margin-top:6px">1 erro = perde tudo</p><button onclick="location.reload()" style="background:var(--ouro);color:#121212;padding:12px 20px;border-radius:30px;border:0;font-weight:800;margin-top:16px;width:100%;max-width:260px;cursor:pointer">🔄 RECOMEÇAR</button></div>`; return;
-  }
-  box.innerHTML=`<div style="text-align:center;padding:18px 0"><h2 style="font-family:'Cormorant Garamond';font-size:26px">3 MISSÕES CONCLUÍDAS! 15/15!</h2><a href="50_mapas_mentais_prisma.pdf" download style="background:var(--ouro);color:#121212;padding:12px 18px;border-radius:30px;display:inline-flex;margin-top:14px;text-decoration:none;font-weight:800">📥 BAIXAR PDF 50 MAPAS</a><br><a href="https://pay.hotmart.com/W107939791Y?checkoutMode=10" target="_blank" style="color:var(--ouro);font-size:10px;margin-top:12px;display:inline-block">+ E-book completo R$69,90 →</a></div>`; return;
+  if(pontos<15||gameOver){ box.innerHTML=`<div style="text-align:center;padding:24px 0"><h2 style="font-family:'Cormorant Garamond';font-size:24px;color:#ef4444">VOCÊ FALHOU - ${pontos}/15</h2><p style="font-size:10px;opacity:.5;margin-top:6px">1 erro = perde tudo</p><button onclick="location.reload()" style="background:var(--ouro);color:#121212;padding:12px 20px;border-radius:30px;border:0;font-weight:800;margin-top:16px;width:100%;max-width:260px;cursor:pointer">RECOMEÇAR</button></div>`; return; }
+  box.innerHTML=`<div style="text-align:center;padding:18px 0"><h2 style="font-family:'Cormorant Garamond';font-size:26px">3 MISSÕES CONCLUÍDAS! 15/15!</h2><a href="50_mapas_mentais_prisma.pdf" download style="background:var(--ouro);color:#121212;padding:12px 18px;border-radius:30px;display:inline-flex;margin-top:14px;text-decoration:none;font-weight:800">BAIXAR PDF 50 MAPAS</a><br><a href="https://pay.hotmart.com/W107939791Y?checkoutMode=10" target="_blank" style="color:var(--ouro);font-size:10px;margin-top:12px;display:inline-block">+ E-book completo R$69,90 →</a></div>`; return;
  }
- const missao=missoes[missaoAtual];
- const f=missao.fases[faseAtual];
- if(!faseEmbaralhada||faseEmbaralhada.index!==`${missaoAtual}-${faseAtual}`){
-   faseEmbaralhada={index:`${missaoAtual}-${faseAtual}`,q:f.q,ano:f.ano,opts:shuffle(f.opts),ex:f.ex};
- }
+ const missao=missoes[missaoAtual]; const f=missao.fases[faseAtual];
+ if(!faseEmbaralhada||faseEmbaralhada.index!==`${missaoAtual}-${faseAtual}`){ faseEmbaralhada={index:`${missaoAtual}-${faseAtual}`,q:f.q,opts:shuffle(f.opts),ex:f.ex}; }
  document.getElementById('d1').className='missao-dot'+(missaoAtual===0?' ativa':missaoAtual>0?' ok':'');
  document.getElementById('d2').className='missao-dot'+(missaoAtual===1?' ativa':missaoAtual>1?' ok':'');
  document.getElementById('d3').className='missao-dot'+(missaoAtual===2?' ativa':'');
- box.innerHTML=`
-  <div style="display:flex;justify-content:space-between"><span style="font-size:9px;color:var(--ouro)">${missao.nome.toUpperCase()} • ${faseAtual+1}/5</span><span style="font-size:9px;opacity:.4">${pontos} PTS</span></div>
-  <div class="progress"><span style="width:${((missaoAtual*5+faseAtual)/15)*100}%"></span></div>
-  <div style="margin:14px 0 8px 0;display:flex;gap:8px;align-items:center">
-    <span style="background:rgba(238,188,108,0.15);border:1px solid rgba(238,188,108,0.3);color:var(--ouro);font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.15em;padding:4px 10px;border-radius:20px">${faseEmbaralhada.ano}</span>
-    <span style="font-size:8px;opacity:.35;font-family:'Inter',sans-serif;letter-spacing:0.1em">PERÍODO HISTÓRICO</span>
-  </div>
-  <h2 style="font-family:'Cormorant Garamond';font-size:20px;line-height:1.3;margin:8px 0 16px 0">${faseEmbaralhada.q}</h2>
-  <div id="ops">${faseEmbaralhada.opts.map((o,i)=>`<div class="opcao" data-c="${o.c}"><b>${String.fromCharCode(65+i)}</b><span>${o.t}</span></div>`).join('')}</div>
-  <div class="explica" id="exp"></div>
-  <button class="btn-next" id="nextBtn">${i18n[langAtual].prox}</button>`;
+ box.innerHTML=`<div style="display:flex;justify-content:space-between"><span style="font-size:9px;color:var(--ouro)">${missao.nome.toUpperCase()} • ${faseAtual+1}/5</span><span style="font-size:9px;opacity:.4">${pontos} PTS</span></div><div class="progress"><span style="width:${((missaoAtual*5+faseAtual)/15)*100}%"></span></div><h2 style="font-family:'Cormorant Garamond';font-size:20px;line-height:1.3;margin:8px 0 16px 0">${faseEmbaralhada.q}</h2><div id="ops">${faseEmbaralhada.opts.map((o,i)=>`<div class="opcao" data-c="${o.c}"><b>${String.fromCharCode(65+i)}</b><span>${o.t}</span></div>`).join('')}</div><div class="explica" id="exp"></div><button class="btn-next" id="nextBtn">${i18n[langAtual].prox}</button>`;
  document.querySelectorAll('.opcao').forEach(el=>el.addEventListener('click',()=>{
    if(gameOver) return;
    const isCorrect=el.dataset.c==='true';
    document.querySelectorAll('.opcao').forEach(op=>{op.style.pointerEvents='none'; if(op.dataset.c==='true') op.classList.add('certa');});
    document.getElementById('exp').style.display='block';
-   if(isCorrect){
-     el.classList.add('certa'); pontos++;
-     document.getElementById('exp').innerHTML=`<strong style="color:#22c55e">✅ ${i18n[langAtual].acertou}</strong> ${faseEmbaralhada.ex}`;
-     document.getElementById('nextBtn').style.display='inline-block';
-   }else{
-     el.classList.add('errada'); gameOver=true;
-     document.getElementById('exp').innerHTML=`<strong style="color:#ef4444">❌ ${i18n[langAtual].errou}</strong> ${faseEmbaralhada.ex}`;
-     setTimeout(()=>{document.getElementById('quizBox').innerHTML+=`<button onclick="location.reload()" style="background:#ef4444;color:#fff;border:0;padding:11px;border-radius:8px;font-weight:800;width:100%;margin-top:12px;cursor:pointer">🔄 RECOMEÇAR DO ZERO</button>`},400);
-   }
+   if(isCorrect){ el.classList.add('certa'); pontos++; renderBoard(); document.getElementById('exp').innerHTML=`<strong style="color:#22c55e">${i18n[langAtual].acertou}</strong> ${faseEmbaralhada.ex}`; document.getElementById('nextBtn').style.display='inline-block'; }
+   else{ el.classList.add('errada'); gameOver=true; renderBoard(); document.getElementById('exp').innerHTML=`<strong style="color:#ef4444">${i18n[langAtual].errou}</strong> ${faseEmbaralhada.ex}`; setTimeout(()=>{document.getElementById('quizBox').innerHTML+=`<button onclick="location.reload()" style="background:#ef4444;color:#fff;border:0;padding:11px;border-radius:8px;font-weight:800;width:100%;margin-top:12px;cursor:pointer">RECOMEÇAR DO ZERO</button>`},400); }
  }));
  document.getElementById('nextBtn')?.addEventListener('click',()=>{faseAtual++; faseEmbaralhada=null; if(faseAtual>=missao.fases.length){missaoAtual++; faseAtual=0;} render();});
 }
-
 function aplicarIdioma(l){
  langAtual=l; localStorage.setItem('prisma_lang',l);
  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));
- document.querySelectorAll('[data-pt-BR]').forEach(el=>{const t=el.getAttribute('data-'+l)||el.getAttribute('data-pt-BR'); if(t) el.textContent=t;});
- document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n; if(i18n[l]&&i18n[l][k]) el.textContent=i18n[l][k];});
- const hoje=new Date();
- const map={'pt-BR':'pt-BR','en':'en-US','es':'es-ES','fr':'fr-FR'};
- const tz={'pt-BR':'America/Sao_Paulo','en':'America/New_York','es':'Europe/Madrid','fr':'Europe/Paris'};
- try{
-  const fmtLong=new Intl.DateTimeFormat(map[l],{dateStyle:'long',timeZone:tz[l]}).format(hoje);
-  const fmtFull=new Intl.DateTimeFormat(map[l],{dateStyle:'full',timeZone:tz[l]}).format(hoje);
-  document.getElementById('dataHoje').textContent=`📅 ${i18n[l].data} ${fmtLong}`;
-  document.getElementById('dataLocalizadaMenu').textContent=fmtFull;
-  document.getElementById('dataLocalizada').textContent=fmtFull;
-  document.getElementById('dataFooterQuiz').textContent=fmtLong;
-  document.getElementById('dataMenuQuiz').textContent=`PRISMA HISTÓRICO • ${fmtLong.toUpperCase()}`;
-  document.getElementById('footerAno').textContent=`© ${hoje.getFullYear()} Prisma Histórico • ${fmtLong}`;
- }catch(e){}
+ document.getElementById('dataHoje').textContent=new Date().toLocaleDateString('pt-BR',{dateStyle:'long'});
+ try{document.getElementById('dataLocalizada').textContent=new Date().toLocaleDateString('pt-BR',{dateStyle:'full'});}catch(e){}
  render();
 }
 const nav=document.getElementById('prismaNav');
-document.getElementById('hambBtn').addEventListener('click',e=>{e.stopPropagation(); nav.classList.toggle('menu-aberto'); document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
-document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('menu-aberto'); document.body.style.overflow=''}});
+document.getElementById('hambBtn').addEventListener('click',e=>{e.stopPropagation(); nav.classList.toggle('menu-aberto');});
+document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');}});
 document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>aplicarIdioma(b.dataset.lang)));
 aplicarIdioma(langAtual);
 </script>

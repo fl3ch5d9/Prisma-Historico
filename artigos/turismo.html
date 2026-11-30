@@ -6,17 +6,11 @@
 <title>Turismo Colonial - Prisma Histórico</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&family=Material+Icons&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
-<!--codigo Adsense-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
-     crossorigin="anonymous"></script>
-
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 <style>
 :root{--ouro:#eebc6c;--preto:#121212;--preto2:#1A1A1A;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,0.12)}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{overflow-x:hidden;width:100%;max-width:100vw;background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:78px;box-sizing:border-box}
-
-/* NAV FINAL - NÃO SAI DA TELA */
 .prisma-nav{position:fixed;top:0;left:0;width:100%;max-width:100vw;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:#121212;border-bottom:1px solid var(--borda);gap:8px;box-sizing:border-box;overflow:hidden}
 .prisma-logo{font-family:'Cormorant Garamond';font-size:18px;letter-spacing:0.18em;z-index:10002;font-weight:300;flex-shrink:1;white-space:nowrap}
 .prisma-logo span{color:var(--ouro);font-weight:400}
@@ -33,430 +27,165 @@ html,body{overflow-x:hidden;width:100%;max-width:100vw;background:var(--preto);c
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
 .prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7;font-weight:200}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
-
 .hero-tur{max-width:1250px;margin:0 auto;padding:60px 5% 40px;text-align:center;width:100%;box-sizing:border-box}
-.hero-tur.tag{font-size:9px;letter-spacing:0.24em;text-transform:uppercase;color:var(--ouro);background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.15);padding:8px 18px;border-radius:100px;font-weight:300;display:inline-block;margin-bottom:18px}
+.hero-tur .tag{font-size:9px;letter-spacing:0.24em;text-transform:uppercase;color:var(--ouro);background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.15);padding:8px 18px;border-radius:100px;font-weight:300;display:inline-block;margin-bottom:18px}
 .hero-tur h1{font-family:'Cormorant Garamond';font-size:clamp(32px,6vw,68px);line-height:0.9;font-weight:300;letter-spacing:-0.02em}
 .hero-tur h1 span{color:var(--ouro);font-style:italic}
 .hero-tur p{max-width:680px;margin:18px auto 0;opacity:0.45;line-height:1.9;font-size:15px;font-weight:200}
-
-.tur-grid{
-  align-items:start !important;
-}
-
-.mapa-card{
-  height:520px !important;
-  min-height:520px !important;
-  max-height:520px !important;
-  align-self:start !important;
-}
-
-.rota-card{
-  flex:0 0 auto !important;
-  height:auto !important;
-}
-
-
-
+.tur-grid{max-width:1180px;margin:28px auto 0;padding:0 5%;display:grid;grid-template-columns:1fr;gap:24px}
+.mapa-card{background:#171410;border:1px solid rgba(238,188,108,.2);border-radius:16px;overflow:hidden;height:520px;display:flex;flex-direction:column}
 .mapa-head{padding:18px 22px;border-bottom:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center}
 .mapa-head b{font-family:'Cormorant Garamond';font-size:18px;font-weight:400}
 .mapa-head span{font-size:10px;letter-spacing:0.14em;opacity:0.4;font-weight:200}
 .mapa-img{flex:1;background:radial-gradient(600px 300px at 30% 20%, rgba(238,188,108,0.12), transparent), linear-gradient(180deg,#151515,#0E0E0E);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.mapa-img::before{content:'🗺️ SÃO ROQUE • OURO PRETO • PARATY • OLINDA';position:absolute;font-size:10px;letter-spacing:0.2em;color:var(--ouro);opacity:0.3;transform:rotate(-8deg);border:1px dashed rgba(238,188,108,0.2);padding:12px 20px;border-radius:100px}
+.mapa-img::before{content:'🗺️ SÃO ROQUE • OURO PRETO • PARATY • OLINDA • SALVADOR • SÃO LUÍS';position:absolute;font-size:10px;letter-spacing:0.2em;color:var(--ouro);opacity:0.3;transform:rotate(-8deg);border:1px dashed rgba(238,188,108,0.2);padding:12px 20px;border-radius:100px;text-align:center}
 .pin{position:absolute;width:10px;height:10px;background:var(--ouro);border-radius:50%;box-shadow:0 0 12px var(--ouro);animation:pulse 2s infinite}
 @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.4);opacity:0.6}100%{transform:scale(1)}}
-.roteiros{display:flex;flex-direction:column;gap:16px;height:600px;overflow-y:auto;padding-right:6px}
-.rota-card{background:var(--preto2);border:1px solid rgba(255,255,255,0.05);border-radius:16px;padding:22px;transition:0.3s}
-.rota-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.roteiros{max-width:1180px;margin:28px auto 0;padding:0 5%;display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.rota-card{background:#171410;border:1px solid rgba(212,175,55,0.14);border-left:2px solid #D4AF37;border-radius:0 16px 16px 0;overflow:hidden;display:flex;flex-direction:column}
+.rota-card img{width:100%;height:180px;object-fit:cover}
+.rota-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.rota-top{display:flex;justify-content:space-between;align-items:center;color:#D4AF37;font-size:11px}
 .rota-top i{font-size:9px;letter-spacing:0.18em;color:var(--ouro);background:rgba(238,188,108,0.08);border:1px solid rgba(238,188,108,0.12);padding:5px 10px;border-radius:100px;font-style:normal;text-transform:uppercase}
 .rota-top b{font-size:11px;opacity:0.3;font-weight:200}
-.rota-card h3{font-family:'Cormorant Garamond';font-size:20px;font-weight:400;margin-bottom:6px}
+.rota-card h3{font-family:'Cormorant Garamond';font-size:20px;font-weight:400}
 .rota-card p{font-size:12.5px;opacity:0.45;line-height:1.7;font-weight:200}
-.rota-meta{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.rota-meta{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
 .rota-meta span{font-size:10px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);padding:6px 10px;border-radius:100px;color:var(--sepia)}
-.sep{margin:12px 0 0;padding:12px 14px;background:rgba(238,188,108,0.04);border-left:1px solid var(--ouro);border-radius:0 10px 10px 0;font-size:11.5px;color:var(--sepia);line-height:1.6}
-
+.sep{border-top:1px dashed rgba(212,175,55,0.2);padding-top:12px;color:#D6D1C7;font-size:13px;line-height:1.6}
 .cta-tur{max-width:1250px;margin:50px auto;padding:40px 5%;text-align:center;background:linear-gradient(180deg,#1A1A1A,#121212);border:1px solid var(--borda);border-radius:18px;width:92%;box-sizing:border-box}
 .cta-tur h3{font-family:'Cormorant Garamond';font-size:28px;font-weight:300;margin-bottom:10px}
 .cta-tur p{opacity:0.4;font-weight:200;font-size:14px;margin-bottom:18px}
 .btn-tur{background:var(--ouro);color:#121212;padding:14px 28px;border-radius:100px;text-decoration:none;font-weight:400;font-size:12px;letter-spacing:0.1em;display:inline-block}
-
-/*footer*/
-/* FOOTER CORRIGIDO - SELETOR COM ESPAÇO */
-#prismaFooter{
-  background:#0A0A0A;
-  border-top:1px solid rgba(238,188,108,0.12);
-  margin-top:80px;
-  width:100%;
-  max-width:100vw;
-  box-sizing:border-box;
-  overflow:hidden;
-}
-#prismaFooter .footer-wrap{
-  max-width:1280px;
-  margin:0 auto;
-  padding:70px 6% 0;
-  width:100%;
-  box-sizing:border-box;
-}
-#prismaFooter .footer-grid{
-  display:grid;
-  grid-template-columns:1.6fr 0.8fr 0.8fr 1.1fr;
-  gap:60px;
-  align-items:start;
-  width:100%;
-}
-#prismaFooter .footer-logo{
-  font-family:'Cormorant Garamond',serif;
-  font-size:30px;
-  letter-spacing:0.18em;
-  color:#F5F5F0;
-  line-height:0.9;
-  font-weight:300;
-}
-#prismaFooter .footer-logo span{
-  color:var(--ouro);
-  font-weight:400;
-  display:block;
-}
-#prismaFooter .footer-desc{
-  opacity:0.35;
-  font-size:13px;
-  line-height:1.8;
-  margin-top:18px;
-  max-width:320px;
-  color:#F5F5F0;
-  font-weight:200;
-}
-#prismaFooter .footer-col h4{
-  color:var(--ouro);
-  font-size:10px;
-  letter-spacing:0.22em;
-  text-transform:uppercase;
-  margin-bottom:22px;
-  font-weight:400;
-}
-#prismaFooter .footer-col a{
-  display:block;
-  color:#F5F5F0;
-  opacity:0.4;
-  text-decoration:none;
-  font-size:13px;
-  margin-bottom:14px;
-  font-weight:200;
-  transition:0.2s;
-}
-#prismaFooter .footer-col a:hover{
-  opacity:1;
-  color:var(--ouro);
-  transform:translateX(4px);
-}
-#prismaFooter .footer-news-card{
-  background:#121212;
-  border:1px solid rgba(238,188,108,0.10);
-  border-radius:14px;
-  padding:22px;
-}
-#prismaFooter .footer-news-card p{
-  opacity:0.35;
-  font-size:12px;
-  margin-bottom:14px;
-  line-height:1.6;
-  color:#F5F5F0;
-  font-weight:200;
-}
-#prismaFooter .footer-news-card input{
-  background:#1E1E1E;
-  border:1px solid rgba(238,188,108,0.15);
-  color:#fff;
-  padding:13px 14px;
-  border-radius:10px;
-  width:100%;
-  font-size:13px;
-  margin-bottom:10px;
-  outline:none;
-}
-#prismaFooter .footer-news-card button{
-  background:var(--ouro);
-  color:#121212;
-  border:0;
-  padding:13px 18px;
-  border-radius:10px;
-  width:100%;
-  cursor:pointer;
-  font-size:12px;
-}
-#prismaFooter .footer-bottom{
-  border-top:1px solid rgba(255,255,255,0.06);
-  margin-top:60px;
-  padding:22px 0;
-  display:flex;
-  justify-content:space-between;
-  gap:20px;
-  font-size:10px;
-  opacity:0.25;
-  color:#F5F5F0;
-  font-weight:200;
-  flex-wrap:wrap;
-}
-
-/* MOBILE - 2 COLUNAS ALINHADO */
-@media(max-width:600px){
-  #prismaFooter .footer-wrap{
-    padding:40px 5% 0;
-  }
-  #prismaFooter .footer-grid{
-    grid-template-columns:1fr 1fr !important;
-    gap:28px 16px !important;
-  }
-  #prismaFooter .footer-grid > div:first-child{
-    grid-column:1 / -1 !important;
-  }
-  #prismaFooter .footer-grid > div:last-child{
-    grid-column:1 / -1 !important;
-  }
-  #prismaFooter .footer-bottom{
-    flex-direction:column;
-    align-items:center;
-    text-align:center;
-  }
-}
-
-
-
-
-
-
+.prisma-cred-date{display:inline-block;margin-top:18px;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ouro);background:rgba(238,188,108,0.08);border:1px solid rgba(238,188,108,0.14);padding:6px 10px;border-radius:100px;opacity:0.8}
+#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,0.12);margin-top:80px;width:100%;max-width:100vw;box-sizing:border-box;overflow:hidden}
+#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;padding:70px 6% 0;width:100%;box-sizing:border-box}
+#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.8fr 0.8fr 1.1fr;gap:60px;align-items:start;width:100%}
+#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:0.18em;color:#F5F5F0;line-height:0.9;font-weight:300}
+#prismaFooter .footer-logo span{color:var(--ouro);font-weight:400;display:block}
+#prismaFooter .footer-desc{opacity:0.35;font-size:13px;line-height:1.8;margin-top:18px;max-width:320px;color:#F5F5F0;font-weight:200}
+#prismaFooter .footer-col h4{color:var(--ouro);font-size:10px;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:22px;font-weight:400}
+#prismaFooter .footer-col a{display:block;color:#F5F5F0;opacity:0.4;text-decoration:none;font-size:13px;margin-bottom:14px;font-weight:200;transition:0.2s}
+#prismaFooter .footer-col a:hover{opacity:1;color:var(--ouro);transform:translateX(4px)}
+#prismaFooter .footer-news-card{background:#121212;border:1px solid rgba(238,188,108,0.10);border-radius:14px;padding:22px}
+#prismaFooter .footer-news-card p{opacity:0.35;font-size:12px;margin-bottom:14px;line-height:1.6;color:#F5F5F0;font-weight:200}
+#prismaFooter .footer-news-card input{background:#1E1E1E;border:1px solid rgba(238,188,108,0.15);color:#fff;padding:13px 14px;border-radius:10px;width:100%;font-size:13px;margin-bottom:10px;outline:none}
+#prismaFooter .footer-news-card button{background:var(--ouro);color:#121212;border:0;padding:13px 18px;border-radius:10px;width:100%;cursor:pointer;font-size:12px}
+#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);margin-top:60px;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:10px;opacity:0.25;color:#F5F5F0;font-weight:200;flex-wrap:wrap}
+@media(max-width:850px){.roteiros{grid-template-columns:1fr}.mapa-card{height:420px}}
+@media(max-width:600px){#prismaFooter .footer-wrap{padding:40px 5% 0}#prismaFooter .footer-grid{grid-template-columns:1fr 1fr!important;gap:28px 16px!important}#prismaFooter .footer-grid>div:first-child{grid-column:1 / -1!important}#prismaFooter .footer-grid>div:last-child{grid-column:1 / -1!important}#prismaFooter .footer-bottom{flex-direction:column;align-items:center;text-align:center}}
 </style>
 </head>
 <body>
 <nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
+  <div class="prisma-logo"><span>Prisma</span> <span>Histórico</span></div>
   <div class="nav-right">
-    <div class="lang-switch">
-      <button data-lang="pt" id="btn-pt" class="active">PT</button>
-      <button data-lang="en" id="btn-en">EN</button>
-      <button data-lang="es" id="btn-es">ES</button>
-      <button data-lang="fr" id="btn-fr">FR</button>
-    </div>
+    <div class="lang-switch"><button data-lang="pt" class="active">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="fr">FR</button></div>
     <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
   </div>
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span> <span data-pt="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span> <span data-pt="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span> <span data-pt="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span> <span data-pt="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span> <span data-pt="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span> QUIZ</a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span> E-BOOK</a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span> <span data-pt="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span> <span data-pt="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
+    <li><a href="../index.html">INÍCIO</a></li>
+    <li><a href="sobre.html">SOBRE</a></li>
+    <li><a href="artigos.html">ARTIGOS</a></li>
+    <li><a href="turismo.html">TURISMO COLONIAL</a></li>
   </ul>
 </nav>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- NOVA SECTION - GUIA CREDENCIADO + CADASTUR -->
-<style>
- .prisma-cred-section{background:var(--preto); padding:70px 5%; max-width:1250px; margin:0 auto; width:100%; box-sizing:border-box;}
- .prisma-cred-title{color:var(--ouro); font-family:'Cormorant Garamond'; font-size:clamp(28px,4vw,42px); font-weight:500; text-align:center; letter-spacing:0.04em; margin-bottom:8px;}
- .prisma-cred-sub{color:var(--ouro); width:60px; height:2px; background:var(--ouro); margin:0 auto 45px auto; opacity:0.6;}
- .prisma-cred-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:22px;}
- .prisma-cred-card{background:var(--preto2); border:1px solid rgba(255,255,255,0.06); border-left:3px solid var(--ouro); border-radius:16px; padding:28px 26px; transition:0.3s;}
- .prisma-cred-card:hover{border-color:rgba(238,188,108,0.2); transform:translateY(-3px);}
- .prisma-cred-card h3{color:var(--ouro); font-family:'Cormorant Garamond'; font-size:22px; font-weight:400; margin-bottom:16px;}
- .prisma-cred-card p{color:#FFFFFF; font-weight:200; font-size:13.5px; line-height:1.9; opacity:0.9;}
- .prisma-cred-card p strong{font-weight:400; color:#fff;}
- .prisma-cred-list{list-style:none; padding:0; margin-top:18px;}
- .prisma-cred-list li{display:flex; gap:10px; margin-bottom:11px; font-size:12.5px; font-weight:200; line-height:1.6; color:#fff;}
- .prisma-cred-list li::before{content:'●'; color:var(--ouro); font-size:8px; margin-top:6px; flex-shrink:0;}
- .prisma-cred-list li b{color:var(--ouro); font-weight:400;}
- .prisma-cred-date{display:inline-block; margin-top:18px; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ouro); background:rgba(238,188,108,0.08); border:1px solid rgba(238,188,108,0.14); padding:6px 10px; border-radius:100px; opacity:0.8;}
- .prisma-cred-quote{background:#121212; border:1px dashed rgba(238,188,108,0.18); border-radius:10px; padding:14px; margin-top:18px; text-align:center; color:var(--sepia); font-size:12px; font-style:italic; font-weight:200;}
-</style>
-
-<section class="prisma-cred-section">
-  <h2 class="prisma-cred-title" data-pt="Por que um Guia Credenciado?" data-en="Why a Certified Guide?" data-es="¿Por qué un Guía Acreditado?" data-fr="Pourquoi un Guide Agréé?">Por que um Guia Credenciado?</h2>
-  <div class="prisma-cred-sub"></div>
-
-  <div class="prisma-cred-grid">
-
-    <div class="prisma-cred-card">
-      <h3 data-pt="O Guia de Verdade" data-en="The Real Guide" data-es="El Guía de Verdad" data-fr="Le Vrai Guide">O Guia de Verdade</h3>
-      <p data-pt="Viajar não é só tirar foto. É entender a história por trás de cada rua. O Guia de Turismo credenciado pelo Ministério do Turismo, regulamentado pela Lei nº 8.623/93, não te leva só até o lugar. Ele te faz enxergar o lugar com lógica cirúrgica." data-en="Traveling is not just taking photos. It is understanding the history behind each street. The certified guide does not just take you to the place, he makes you see it." data-es="Viajar no es solo tomar fotos. Es entender la historia detrás de cada calle. El guía acreditado no solo te lleva al lugar, te hace ver el lugar." data-fr="Voyager ce n'est pas que prendre des photos. C'est comprendre l'histoire derrière chaque rue. Le guide agréé ne vous amène pas seulement au lieu, il vous le fait voir.">Viajar não é só tirar foto. É entender a história por trás de cada rua. O Guia de Turismo credenciado pelo Ministério do Turismo, regulamentado pela <strong>Lei nº 8.623/93</strong>, não te leva só até o lugar. Ele te faz enxergar o lugar com lógica cirúrgica.</p>
-      <ul class="prisma-cred-list">
-        <li><span><b>Segurança:</b> Conhece roteiro, riscos, atalhos e melhores horários. Você não cai em cilada.</span></li>
-        <li><span><b>História Real:</b> Nada de fake da internet. É fonte, documento e pesquisa</span></li>
-        <li><span><b>Experiência Viva:</b> Transforma caminhada em viagem no tempo com Floreamento que prende.</span></li>
-      </ul>
-      <span class="prisma-cred-date" data-date="guia">Atualizado em: 09/10/2026</span>
+<!-- DESTAQUE SALVADOR - ÚNICO, SEM REPETIR -->
+<section style="background:#121212;padding:0 5% 60px;max-width:1250px;margin:0 auto;width:100%;box-sizing:border-box">
+  <div style="background:#171410;border:1px solid rgba(212,175,55,0.14);border-left:2px solid #D4AF37;border-radius:0 16px 16px 0;overflow:hidden">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg/1200px-Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg" alt="Salvador Bahia Pelourinho Colonial" style="width:100%;height:280px;object-fit:cover;display:block">
+    <div style="padding:28px 24px;display:flex;flex-direction:column;gap:14px">
+      <span>📍 Salvador • Bahia - 1549 • Primeira Capital</span>
+      <h3 style="font-family:'Cormorant Garamond';font-size:32px;font-weight:400">Salvador - Onde o Brasil Nasceu</h3>
+      <p>Primeira capital do Brasil. Pelourinho com 800 casarões, Igreja do Rosário dos Pretos, acarajé, capoeira, candomblé e axé. Patrimônio UNESCO.</p>
+      <div>Dica: Desembarca 8h, sobe o Elevador Lacerda antes da fila e vai direto pro Pelourinho.</div>
     </div>
-
-    <div class="prisma-cred-card">
-      <h3 data-pt="A Força do CADASTUR" data-en="The Power of CADASTUR" data-es="La Fuerza del CADASTUR" data-fr="La Force du CADASTUR">A Força do CADASTUR</h3>
-      <p data-pt="O CADASTUR é o Cadastro de Prestadores de Serviços Turísticos do Ministério do Turismo. É o CRM do médico, a OAB do advogado. Sem ele, o exercício é ilegal. Com ele, é garantia de que você está com um profissional de verdade." data-en="CADASTUR is the official registry of the Ministry of Tourism. Without it, the activity is illegal. With it, you have a guarantee of a real professional." data-es="CADASTUR es el registro oficial del Ministerio de Turismo. Sin él, la actividad es ilegal. Con él, es garantía de profesional real." data-fr="CADASTUR est le registre officiel du Ministère du Tourisme. Sans lui, l'activité est illégale. Avec lui, garantie de vrai professionnel.">O <strong>CADASTUR é o Cadastro de Prestadores de Serviços Turísticos do Ministério do Turismo</strong>. É o CRM do médico, a OAB do advogado. Sem ele, o exercício é ilegal. Com ele, é garantia de que você está com um profissional de verdade.</p>
-      <ul class="prisma-cred-list">
-        <li><span><b>Garantia Federal:</b> Formação técnica comprovada e registro ativo que pode ser consultado no site oficial.</span></li>
-        <li><span><b>Segurança Jurídica:</b> Passeio com seguro, respaldo e sem risco de ser interrompido por fiscalização.</span></li>
-          <li><span><b>Profissionalismo:</b> Valoriza o especialista que cumpre as regulamentações, dedica-se ao estudo contínuo e vive legitimamente da atividade turística.</span></li>
-  
-      
-      </ul>
-      <span class="prisma-cred-date" data-date="cadastur">Registro verificado em: 09/10/2026</span>
-    </div>
-
-    <div class="prisma-cred-card">
-      <h3 data-pt="Nativo vs Professor vs Guia" data-en="Native vs Teacher vs Guide" data-es="Nativo vs Profesor vs Guía" data-fr="Natif vs Prof vs Guide">Nativo vs Professor vs Guia</h3>
-      <p data-pt="Muita gente confunde. Vamos com respeito:" data-en="Many people confuse it. Let's be respectful:" data-es="Mucha gente se confunde. Vamos con respeto:" data-fr="Beaucoup confondent. Avec respect :"><span style="opacity:0.6">Muita gente confunde. Vamos com respeito:</span></p>
-      <ul class="prisma-cred-list">
-        <li><span><b>Nativo:</b> Ama a cidade e conta causos ótimos, mas sem técnica de condução, primeiros socorros e roteirização.</span></li>
-        <li><span><b>Professor:</b> Conhecimento acadêmico incrível, mas formação para sala de aula, não para 3h no sol conduzindo 15 turistas.</span></li>
-        <li><span><b>Guia Credenciado Prisma:</b> Une os dois mundos + técnica, lei, CADASTUR e 6 meses de pesquisa só de Sorocaba. Sabe a história e COMO te fazer viver ela.</span></li>
-      </ul>
-      <div class="prisma-cred-quote" data-pt-BR="A paixão local acolhe, o ensino fundamenta, mas é a técnica do guia credenciado que conduz você a uma imersão histórica real." data-en="Local passion welcomes, teaching grounds, but it is the certified guide's technique that leads you to a true historical immersion." data-es="La pasión local acoge, la enseñanza fundamenta, pero es la técnica del guía acreditado la que te conduce a una inmersión histórica real." data-fr="La passion locale accueille, l'enseignement donne les bases, mais c'est la technique du guide agréé qui vous conduit à une véritable immersion historique.">A paixão local acolhe, o ensino fundamenta, mas é a técnica do guia credenciado que conduz você a uma imersão histórica real.</div>
-
-      
-      
-      <span class="prisma-cred-date" data-date="comparativo">Análise publicada em: 09/10/2026</span>
-    </div>
-
   </div>
 </section>
 
-
-
-
-<script>
-// Atualiza as datas automaticamente com data localizada
-document.querySelectorAll('[data-date]').forEach(el=>{
-  const lang = localStorage.getItem('prisma_lang') || 'pt';
-  const hoje = new Date();
-  const fmt = new Intl.DateTimeFormat(lang==='pt'?'pt-BR':lang, {day:'2-digit', month:'2-digit', year:'numeric', timeZone:'America/Sao_Paulo'});
-  const prefix = {pt: el.textContent.split(':')[0]+': ', en: 'Updated on: ', es: 'Actualizado en: ', fr: 'Mis à jour le: '}[lang] || '';
-  el.textContent = prefix + fmt.format(hoje);
-});
-</script>
-
-
-
-
-
-
-
-
-
 <div class="hero-tur">
-  <span class="tag" data-pt-BR="Roteiros secretos • Investigação Histórica" data-en="Secret routes • Historical Investigation" data-es="Rutas secretas • Investigación Histórica" data-fr="Itinéraires secrets • Enquête Historique">Roteiros secretos • Investigação Histórica</span>
-  <h1 data-pt-BR="Turismo <span>Colonial</span>" data-en="Colonial <span>Tourism</span>" data-es="Turismo <span>Colonial</span>" data-fr="Tourisme <span>Colonial</span>">Turismo <span>Colonial</span></h1>
-  <p data-pt-BR="Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica." data-en="No memorization. Only the real Brazil traditional manuals don't tell you. From economic cycles to the architecture of power, with surgical logic." data-es="Sin memorización. Solo el Brasil real que los manuales tradicionales no cuentan. De los ciclos económicos a la arquitectura del poder." data-fr="Pas de par cœur. Seulement le vrai Brésil que les manuels traditionnels ne racontent pas. Des cycles économiques à l'architecture du pouvoir.">Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica.</p>
+  <span class="tag">16 Roteiros • 4 Idiomas • Guia Credenciado • Para o Mundo Todo</span>
+  <h1>Turismo <span>Colonial</span></h1>
+  <p>Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica.</p>
 </div>
-
 
 <div class="tur-grid">
   <div class="mapa-card">
-    <div class="mapa-head"><b data-pt="Mapa Colonial Interativo" data-en="Interactive Colonial Map" data-es="Mapa Colonial Interactivo" data-fr="Carte Coloniale Interactive">Mapa Colonial Interativo</b><span>12 rotas • 4 estados</span></div>
-    <div class="mapa-img">
-      <div class="pin" style="top:30%;left:45%"></div>
-      <div class="pin" style="top:50%;left:60%"></div>
-      <div class="pin" style="top:65%;left:40%"></div>
-      <div class="pin" style="top:20%;left:70%"></div>
-    </div>
+    <div class="mapa-head"><b>Mapa Colonial Interativo</b><span>16 rotas • 8 estados</span></div>
+    <div class="mapa-img"><div class="pin" style="top:30%;left:45%"></div><div class="pin" style="top:50%;left:60%"></div><div class="pin" style="top:65%;left:40%"></div><div class="pin" style="top:20%;left:70%"></div><div class="pin" style="top:45%;left:80%"></div></div>
   </div>
-  
-
-<style>
-.roteiros{
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 32px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
-}
-.rota-card{
-  background: #171410;
-  border: 1px solid rgba(212,175,55,0.14);
-  border-left: 2px solid #D4AF37;
-  border-radius: 0 16px 16px 0;
-  padding: 28px 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.rota-top{ display:flex; justify-content:space-between; color:#D4AF37; font-size:11px; }
-.rota-meta{ display:flex; gap:12px; margin-top:auto; color:#A99B85; font-size:12px; }
-.sep{ border-top:1px dashed rgba(212,175,55,0.2); padding-top:12px; color:#D6D1C7; font-size:13px; }
-@media(max-width:850px){ .roteiros{ grid-template-columns:1fr; } }
-</style>
-
-<div class="roteiros">
-    <div class="rota-card">
-      <div class="rota-top"><i>📍 São Roque</i><b>2h de SP</b></div>
-      <h3 data-pt="Brasital e Vinícolas do Café" data-en="Brasital and Coffee Wineries" data-es="Brasital y Viñedos del Café" data-fr="Brasital et Vignobles du Café">Brasital e Vinícolas do Café</h3>
-      <p data-pt="O que era centro têxtil e virou vinho. Por que São Roque foi laboratório da imigração italiana." data-en="What was a textile center and became wine. Why São Roque was a laboratory of Italian immigration." data-es="Lo que era centro textil y se volvió vino. Por qué São Roque fue laboratorio de inmigración italiana." data-fr="Ce qui était centre textile et devenu vin. Pourquoi São Roque fut laboratoire de l'immigration italienne.">O que era centro têxtil e virou vinho. Por que São Roque foi laboratório da imigração italiana.</p>
-      <div class="rota-meta"><span data-pt="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span>💰 Grátis</span><span>📜 1889</span></div>
-      <div class="sep" data-pt="Dica do detetive: Vai na Brasital 8h da manhã, luz sépia perfeita pra foto." data-en="Detective tip: Go to Brasital at 8am, perfect sepia light for photos." data-es="Tip del detective: Ve a Brasital a las 8am, luz sepia perfecta." data-fr="Astuce du détective: Allez à Brasital à 8h, lumière sépia parfaite.">Dica do detetive: Vai na Brasital 8h da manhã, luz sépia perfeita pra foto.</div>
-    </div>
-    <div class="rota-card">
-      <div class="rota-top"><i>📍 Ouro Preto • MG</i><b data-pt="Patrimônio" data-en="Heritage" data-es="Patrimonio" data-fr="Patrimoine">Patrimônio</b></div>
-      <h3 data-pt="Minas do Ouro com 5º do ouro" data-en="Gold Mines with Royal Fifth" data-es="Minas de Oro con Quinto Real" data-fr="Mines d'Or avec Cinquième Royal">Minas do Ouro com 5º do ouro</h3>
-      <p data-pt="Como 20% de imposto financiou Lisboa e Londres. Igrejas com ouro que você pode tocar." data-en="How 20% tax financed Lisbon and London. Churches with gold you can touch." data-es="Cómo 20% de impuesto financió Lisboa y Londres. Iglesias con oro que puedes tocar." data-fr="Comment 20% d'impôt a financé Lisbonne et Londres. Églises avec or que vous pouvez toucher.">Como 20% de imposto financiou Lisboa e Londres. Igrejas com ouro que você pode tocar.</p>
-      <div class="rota-meta"><span data-pt="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span>⛏ Mina</span><span>📜 1720</span></div>
-      <div class="sep" data-pt="Roteiro secreto: Mina Chico Rei + Aleijadinho sem fila, chega 7h." data-en="Secret route: Chico Rei Mine + Aleijadinho no queue, arrive 7am." data-es="Ruta secreta: Mina Chico Rei + Aleijadinho sin cola, llega 7h." data-fr="Itinéraire secret: Mine Chico Rei + Aleijadinho sans file, arrivez 7h.">Roteiro secreto: Mina Chico Rei + Aleijadinho sem fila, chega 7h.</div>
-    </div>
 </div>
 
+<div class="roteiros">
 
+<!-- 1 SALVADOR - JÁ ESTÁ NO DESTAQUE, NÃO REPETE. COMEÇA AQUI OLINDA -->
 
+<!-- 2 OLINDA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Olinda%2C_Pernambuco%2C_Brasil.jpg?width=1200" alt="Olinda PE"><div class="rota-body"><div class="rota-top"><i>📍 Olinda • PE</i><b>1535</b></div><h3>Olinda - Brasil Holandês</h3><p>Capitania mais rica do açúcar. Invasão holandesa 1630-1654, Maurício de Nassau, igrejas barrocas e ladeiras coloridas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Porto Recife</span><span>📜 Holandês</span></div><div class="sep">Roteiro: Alto da Sé 7h, vista do Atlântico + Recife, sem turista.</div></div></div>
 
+<!-- 3 OURO PRETO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ouro_Preto%2C_Minas_Gerais%2C_Brasil_2.JPG?width=1200" alt="Ouro Preto MG"><div class="rota-body"><div class="rota-top"><i>📍 Ouro Preto • MG</i><b>1698</b></div><h3>Ouro Preto - Ciclo do Ouro</h3><p>20% do ouro ia pra Coroa - o quinto. Aleijadinho, Igreja do Pilar, Mina Chico Rei e Inconfidência 1789.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>⛏ Mina</span><span>📜 Ouro</span></div><div class="sep">Chega 7h na Mina Chico Rei, sem fila.</div></div></div>
 
+<!-- 4 PARATY -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paraty%20Historic%20Centre.jpg?width=1200" alt="Paraty RJ"><div class="rota-body"><div class="rota-top"><i>📍 Paraty • RJ</i><b>1720</b></div><h3>Paraty - Porto do Ouro</h3><p>O ouro de Minas descia a serra e embarcava aqui pra Lisboa. Centro histórico intacto, mar e cachaça.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>⛏ Caminho do Ouro</span></div><div class="sep">Maré alta alaga o centro - vai de bota, foto fica monstra.</div></div></div>
 
+<!-- 5 RIO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pa%C3%A7o_Imperial_Rio_de_Janeiro.jpg?width=1200" alt="Rio RJ Paço Imperial"><div class="rota-body"><div class="rota-top"><i>📍 Rio • RJ</i><b>1763</b></div><h3>Rio - Capital do Império</h3><p>Vira capital por causa do ouro. Paço Imperial, Arco do Teles, 1808 chegada da Corte. Do Pier Mauá a pé.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Pier Mauá</span></div><div class="sep">Começa no Boulevard Olímpico 7h, termina no Mosteiro de São Bento.</div></div></div>
+
+<!-- 6 SÃO ROQUE -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasital_S%C3%A3o_Roque.jpg?width=1200" alt="São Roque SP Brasital"><div class="rota-body"><div class="rota-top"><i>📍 São Roque • SP</i><b>1889</b></div><h3>São Roque - Brasital e Vinho</h3><p>Centro têxtil que virou vinho. Laboratório da imigração italiana, Brasital e vinícolas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>💰 Grátis</span></div><div class="sep">Vai na Brasital 8h, luz sépia perfeita pra foto.</div></div></div>
+
+<!-- 7 SANTOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Museu_do_Caf%C3%A9_Santos.jpg?width=1200" alt="Santos SP Museu do Café"><div class="rota-body"><div class="rota-top"><i>📍 Santos • SP</i><b>1892</b></div><h3>Santos - Porto do Café</h3><p>Maior porto da América Latina. Museu do Café, bondinho e centro histórico do café.</p><div class="rota-meta"><span>⏱ 4h</span><span>🛳️ Porto Santos</span></div><div class="sep">Desembarcou 8h, vai direto pro Museu do Café antes dos ônibus.</div></div></div>
+
+<!-- 8 BÚZIOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios_RJ.jpg?width=1200" alt="Búzios RJ"><div class="rota-body"><div class="rota-top"><i>📍 Búzios • RJ</i><b>1740</b></div><h3>Búzios - Descanso dos Navios</h3><p>Parada clássica de cruzeiro. Rua das Pedras, praia e o mar que os navios viram.</p><div class="rota-meta"><span>⏱ 6h</span><span>🛳️ Tender Boat</span></div><div class="sep">Desce de tender 8h, vai pra Ferradura antes de lotar.</div></div></div>
+
+<!-- 9 DIAMANTINA - AGORA BRASIL, NÃO MARROCOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diamantina_MG_Brasil_-_Rua_da_Quitanda_-_panoramio_%283%29.jpg?width=1200" alt="Diamantina MG Rua da Quitanda - Brasil"><div class="rota-body"><div class="rota-top"><i>📍 Diamantina • MG</i><b>1729</b></div><h3>Diamantina - Terra de Chica da Silva</h3><p>Capital do diamante. Chica da Silva, seresta, casarões e a Vesperata com música nas janelas.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>💎 Diamante</span></div><div class="sep">Vesperata sábado à noite, chega 18h pra pegar lugar.</div></div></div>
+
+<!-- 10 TIRADENTES -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiradentes_MG_Brasil.jpg?width=1200" alt="Tiradentes MG"><div class="rota-body"><div class="rota-top"><i>📍 Tiradentes • MG</i><b>1718</b></div><h3>Tiradentes - Inconfidência</h3><p>Cidade de Tiradentes, Maria Fumaça, Matriz de Santo Antônio e rua de pedra mais fotogênica de Minas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚂 Maria Fumaça</span></div><div class="sep">Pega Maria Fumaça 8h Tiradentes → São João del Rei.</div></div></div>
+
+<!-- 11 CONGONHAS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Santu%C3%A1rio_de_Bom_Jesus_de_Matosinhos_Congonhas.jpg?width=1200" alt="Congonhas MG Profetas"><div class="rota-body"><div class="rota-top"><i>📍 Congonhas • MG</i><b>1757</b></div><h3>Congonhas - Profetas de Aleijadinho</h3><p>12 Profetas em pedra-sabão, obra-prima de Aleijadinho. Patrimônio UNESCO, o maior museu a céu aberto do Brasil.</p><div class="rota-meta"><span>⏱ 4h</span><span>⛪ Santuário</span></div><div class="sep">Vai no pôr do sol, os profetas ficam dourados.</div></div></div>
+
+<!-- 12 SÃO LUÍS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Hist%C3%B3rico_de_S%C3%A3o_Lu%C3%ADs_MA.jpg?width=1200" alt="São Luís MA"><div class="rota-body"><div class="rota-top"><i>📍 São Luís • MA</i><b>1612</b></div><h3>São Luís - Azulejos Franceses</h3><p>Única capital fundada por franceses no Brasil. 3.500 casarões com azulejos portugueses, reggae e Bumba Meu Boi.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>🇫🇷 França</span></div><div class="sep">Visita de manhã, calor de 30° à tarde é pesado.</div></div></div>
+
+<!-- 13 ALCÂNTARA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alc%C3%A2ntara_Maranh%C3%A3o_Brasil.jpg?width=1200" alt="Alcântara MA"><div class="rota-body"><div class="rota-top"><i>📍 Alcântara • MA</i><b>1612</b></div><h3>Alcântara - Cidade Fantasma</h3><p>Cidade que era rica e virou ruína. Casarões abandonados, pelourinho e vista pro mar. Viagem de barco de São Luís.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚢 Barco</span></div><div class="sep">Barco 8h São Luís → Alcântara, volta 17h.</div></div></div>
+
+<!-- 14 GOIÁS VELHO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cidade_de_Goi%C3%A1s_GO.jpg?width=1200" alt="Goiás Velho GO"><div class="rota-body"><div class="rota-top"><i>📍 Goiás Velho • GO</i><b>1727</b></div><h3>Goiás Velho - Cora Coralina</h3><p>Primeira capital de Goiás, terra de Cora Coralina. Rio Vermelho, ponte, becos e pamonha.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🏛️ UNESCO</span></div><div class="sep">Visita a casa de Cora Coralina, museu da poetisa.</div></div></div>
+
+<!-- 15 RECIFE - AGORA BRASIL, NÃO MARROCOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rua_do_Bom_Jesus_-_Recife_Antigo_-_Recife%2C_Pernambuco%2C_Brasil.jpg?width=1200" alt="Recife PE Rua do Bom Jesus"><div class="rota-body"><div class="rota-top"><i>📍 Recife • PE</i><b>1537</b></div><h3>Recife Antigo - Marco Zero</h3><p>Marco Zero, Rua do Bom Jesus com a primeira sinagoga das Américas, Paço do Frevo e porto.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Porto Recife</span></div><div class="sep">Domingo é grátis no Paço do Frevo, vai cedo.</div></div></div>
+
+<!-- 16 MARIANA - FOTO DIFERENTE DE OURO PRETO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_da_S%C3%A9_de_Mariana.jpg?width=1200" alt="Mariana MG Catedral da Sé"><div class="rota-body"><div class="rota-top"><i>📍 Mariana • MG</i><b>1696</b></div><h3>Mariana - Primeira Capital de Minas</h3><p>Primeira capital de Minas Gerais. Catedral da Sé, minas de ouro e a cidade mais velha de Minas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>📜 1696</span></div><div class="sep">Faz Mariana + Ouro Preto no mesmo dia, são 15km.</div></div></div>
+
+<!-- 17 SÃO JOÃO DEL REI - NOVA, PRA FECHAR 16 SEM REPETIR SALVADOR -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A3o_Jo%C3%A3o_del_Rei_MG.jpg?width=1200" alt="São João del Rei MG"><div class="rota-body"><div class="rota-top"><i>📍 São João del Rei • MG</i><b>1713</b></div><h3>São João del Rei - Maria Fumaça</h3><p>Fim da linha da Maria Fumaça vindo de Tiradentes. Igrejas barrocas, sino que fala e centro histórico vivo.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚂 Maria Fumaça</span></div><div class="sep">Desce em São João, volta de Maria Fumaça 10h pra Tiradentes.</div></div></div>
+
+</div>
 
 <div class="cta-tur">
-  <h3 data-pt="Quer o mapa completo com GPS offline?" data-en="Want the full map with offline GPS?" data-es="¿Quieres el mapa completo con GPS offline?" data-fr="Vous voulez la carte complète avec GPS offline?">Quer o mapa completo com GPS offline?</h3>
-  <p data-pt="12 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística." data-en="12 routes with coordinates, audio history and where to eat without tourist traps." data-es="12 rutas con coordenadas, historia en audio y dónde comer sin trampas turísticas." data-fr="12 itinéraires avec coordonnées, histoire audio et où manger sans pièges à touristes.">12 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística.</p>
-  <a href="ebook.html" class="btn-tur" data-pt="Baixar roteiros no e-book →" data-en="Download routes in e-book →" data-es="Descargar rutas en e-book →" data-fr="Télécharger itinéraires en e-book →">Baixar roteiros no e-book →</a>
+  <h3>Quer o mapa completo com GPS offline?</h3>
+  <p>16 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística. Em 4 idiomas.</p>
+  <a href="ebook.html" class="btn-tur">Baixar roteiros no e-book →</a>
 </div>
 
 <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
-      <div>
-        <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc" data-pt="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to Brazilian History. From gold mines to colonial tourism, breaking rote learning." data-es="Enfoque analítico de la Historia de Brasil. De las minas de oro al turismo colonial." data-fr="Approche analytique de l'Histoire du Brésil. Des mines d'or au tourisme colonial.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
-      </div>
-      <div class="footer-col">
-        <h4 data-pt="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
-        <a href="../index.html" data-pt="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
-        <a href="sobre.html" data-pt="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
-        <a href="artigos.html" data-pt="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
-        <a href="quiz.html">Quiz</a>
-      </div>
-      <div class="footer-col">
-        <h4 data-pt="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
-        <a href="ebook.html">📘 E-book</a>
-        <a href="loja.html" data-pt="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
-        <a href="afiliados.html">🤝 Afiliados</a>
-      </div>
-      
+      <div><div class="footer-logo"><span>Prisma</span> <span>Histórico</span></div><p class="footer-desc">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p></div>
+      <div class="footer-col"><h4>Navegação</h4><a href="../index.html">Início</a><a href="sobre.html">Sobre</a><a href="artigos.html">Artigos</a><a href="quiz.html">Quiz</a></div>
+      <div class="footer-col"><h4>Produtos</h4><a href="ebook.html">📘 E-book</a><a href="loja.html">🛒 Loja</a><a href="afiliados.html">🤝 Afiliados</a></div>
+      <div><div class="footer-news-card"><h4>Receba roteiros</h4><p>Novos roteiros coloniais direto no seu e-mail.</p><input type="email" placeholder="Seu e-mail"><button>Assinar</button></div></div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="anoAtual">2026</span> Prisma Histórico</span>
-      <span id="dataLocalizada" data-pt="Feito com ☕ " data-en="Made with ☕" data-es="Hecho con ☕ " data-fr="Fait avec ☕ ">Feito com ☕ </span>
-    </div>
+    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada">Feito com ☕ e 4h de sono em São Paulo • 25 de novembro de 2026</span></div>
   </div>
 </footer>
 
@@ -465,33 +194,8 @@ const nav=document.getElementById('prismaNav');
 const btnMenu=document.getElementById('btnMenu');
 btnMenu.addEventListener('click',(e)=>{e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
 document.addEventListener('click',(e)=>{if(nav.classList.contains('menu-aberto')&&!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow=''}});
-
-function atualizarDataFooter(lang){
-  const agora=new Date();
-  document.getElementById('anoAtual').textContent=agora.getFullYear();
-  const localeMap={pt:'pt-BR',en:'en-US',es:'es-ES',fr:'fr-FR'};
-  const tzMap={pt:'America/Sao_Paulo',en:'America/New_York',es:'Europe/Madrid',fr:'Europe/Paris'};
-  try{
-    const fmt=new Intl.DateTimeFormat(localeMap[lang]||'pt-BR',{dateStyle:'long',timeZone:tzMap[lang]||'America/Sao_Paulo'});
-    const el=document.getElementById('dataLocalizada');
-    const base=fmt.format(agora);
-    const prefix={pt:'Feito com ☕ e 4h de sono em ',en:'Made with ☕ in ',es:'Hecho con ☕ en ',fr:'Fait avec ☕ à '}[lang]||'';
-    // Se for PT mantém frase original, se não usa data localizada
-    if(lang==='pt'){ el.textContent='Feito com ☕ e 4h de sono em São Paulo'; }
-    else { el.textContent=prefix + base; }
-  }catch(e){}
-}
-
-function setLang(l){
-  localStorage.setItem('prisma_lang',l);
-  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b.dataset.lang===l));
-  document.querySelectorAll('[data-pt]').forEach(el=>{
-    const txt=el.getAttribute('data-'+l)||el.getAttribute('data-pt');
-    if(txt) el.innerHTML=txt;
-  });
-  atualizarDataFooter(l);
-}
-document.querySelectorAll('.lang-switch button').forEach(b=> b.addEventListener('click', ()=> setLang(b.dataset.lang)));
+function setLang(l){localStorage.setItem('prisma_lang',l);document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));}
+document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 setLang(localStorage.getItem('prisma_lang')||'pt');
 </script>
 </body>
