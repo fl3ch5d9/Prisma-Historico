@@ -508,7 +508,300 @@
       <label data-pt-BR="MAPA" data-en="MAP" data-es="MAPA" data-fr="CARTE">MAPA</label><div class="box" data-pt-BR="Carta de Marear • 1500" data-en="Nautical Chart • 1500" data-es="Carta Náutica • 1500" data-fr="Carte Marine • 1500">Carta de Marear • 1500</div>
       <label data-pt-BR="ORIGEM" data-en="ORIGIN" data-es="ORIGEN" data-fr="ORIGINE">ORIGEM</label><div class="box" data-pt-BR="Caravelas Portuguesas" data-en="Portuguese Caravels" data-es="Carabelas Portuguesas" data-fr="Caravelles Portugaises">Caravelas Portuguesas</div>
     </aside>
+
+   
 </main>
+
+ <!-- =====================================================================
+     DOSSIÊ INVESTIGATIVO: TECNOLOGIA NÁUTICA (PRÉ-CABRAL -> COLÔNIA)
+     Prisma Histórico • Metodologia Dr. Watson
+     ===================================================================== -->
+
+<style>
+  .ph-dossier-wrap {
+    max-width: 1120px;
+    margin: 48px auto;
+    padding: 0 20px;
+    color: var(--creme);
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+  }
+
+  /* Cabeçalho Técnico do Caso */
+  .ph-case-header {
+    background: var(--preto);
+    border: 1px solid var(--borda);
+    border-top: 2px solid var(--ouro);
+    border-radius: 6px;
+    padding: 28px 32px;
+    margin-bottom: 36px;
+  }
+
+  .ph-case-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 14px;
+  }
+
+  .ph-case-meta span {
+    background: rgba(238, 188, 108, 0.06);
+    border: 1px solid var(--borda);
+    padding: 4px 10px;
+    border-radius: 3px;
+  }
+
+  .ph-case-title {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 300;
+    color: var(--creme);
+    margin: 0 0 12px 0;
+  }
+
+  .ph-case-subtitle {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--sepia);
+    margin: 0;
+  }
+
+  /* Linha do Tempo Investigativa (3 Fases) */
+  .ph-timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+
+  .ph-phase-card {
+    background: linear-gradient(180deg, var(--preto2) 0%, var(--preto) 100%);
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .ph-phase-tag {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 8px;
+  }
+
+  .ph-phase-card h3 {
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--creme);
+    margin: 0 0 16px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .ph-evidence-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 14px;
+  }
+
+  .ph-evidence-list li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--creme);
+  }
+
+  .ph-evidence-list li strong {
+    color: var(--ouro);
+    font-weight: 400;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .ph-phase-footer {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--borda);
+    font-size: 12px;
+    color: var(--sepia);
+  }
+
+  /* Caixa de Laudo Forense (Pegadinha de Banca) */
+  .ph-forensic-box {
+    background: var(--preto);
+    border: 1px solid var(--borda);
+    border-left: 3px solid var(--ouro);
+    border-radius: 6px;
+    padding: 26px 30px;
+  }
+
+  .ph-forensic-title {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 14px;
+  }
+
+  .ph-forensic-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .ph-forensic-item {
+    background: #0E0E0E;
+    border: 1px solid var(--borda);
+    padding: 16px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .ph-forensic-item span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: var(--sepia);
+  }
+
+  .ph-forensic-item.truth span {
+    color: var(--ouro);
+  }
+
+  @media (max-width: 920px) {
+    .ph-timeline-grid {
+      grid-template-columns: 1fr;
+    }
+    .ph-forensic-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<section class="ph-dossier-wrap">
+
+  <!-- 1. FICHA DE ABERTURA DO CASO -->
+  <header class="ph-case-header">
+    <div class="ph-case-meta">
+      <span>DOSSIÊ Nº PH-1500</span>
+      <span>EIXO: ENGENHARIA NÁUTICA & TERRITÓRIO</span>
+      <span>BANCAS: FGV • CEBRASPE • CESGRANRIO</span>
+    </div>
+    <h2 class="ph-case-title">Do Planejamento Atlântico à Defesa Colonial (Séc. XV – XVIII)</h2>
+    <p class="ph-case-subtitle">
+      A chegada portuguesa em 1500 não foi um acidente climático. Sob a lente da <strong>Metodologia Dr. Watson</strong>, cada inovação náutica funciona como uma evidência de como Portugal mapeou, patrulhou e transformou o litoral brasileiro em infraestrutura imperial.
+    </p>
+  </header>
+
+  <!-- 2. AS TRÊS FASES DA INVESTIGAÇÃO -->
+  <div class="ph-timeline-grid">
+
+    <!-- FASE 1: PRÉ-CABRAL -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 01 • SÉCULO XV</div>
+        <h3>Pré-Cabral: A Engenharia da Descoberta</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Escola de Sagres (Rede de Inteligência)</strong>
+            Não foi uma universidade física com prédios, mas um centro articulado pelo Infante D. Henrique reunindo cartógrafos árabes, judeus e genoveses.
+          </li>
+          <li>
+            <strong>Caravela & Vela Latina</strong>
+            A vela triangular permitia <em>bolinar</em> (navegar em zigue-zague contra o vento), vencendo o Cabo Bojador (1434) e o Cabo da Boa Esperança (1488).
+          </li>
+          <li>
+            <strong>A "Volta do Mar" & Tordesilhas (1494)</strong>
+            O domínio dos ventos alísios exigia abrir rota a oeste. D. João II exigiu 370 léguas em Tordesilhas porque já havia indícios técnicos de terras no Atlântico Sul.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Tratado de Tordesilhas (1494)
+      </div>
+    </article>
+
+    <!-- FASE 2: PRÉ-COLÔNIA -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 02 • 1500 – 1530</div>
+        <h3>Pré-Colônia: Reconhecimento & Guarda-Costas</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Expedições Exploradoras (1501 e 1503)</strong>
+            Comandadas por Gaspar de Lemos e Gonçalo Coelho (com Américo Vespúcio). Mapearam a costa, nomearam acidentes geográficos e provaram ser um continente.
+          </li>
+          <li>
+            <strong>Feitorias & Escambo</strong>
+            Entrepostos fortificados no litoral (Cabo Frio e Pernambuco) usados para estocar pau-brasil antes do embarque nas naus.
+          </li>
+          <li>
+            <strong>Expedições Guarda-Costas (1516 e 1526)</strong>
+            Lideradas por Cristóvão Jacques contra corsários franceses. O litoral extenso inviabilizou a defesa apenas naval, forçando a colonização em 1530.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Fracasso da patrulha exclusivamente naval
+      </div>
+    </article>
+
+    <!-- FASE 3: PERÍODO COLONIAL -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 03 • A PARTIR DE 1530</div>
+        <h3>Colônia: Logística & Estaleiros Imperiais</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Naus e Galeões Artilhados</strong>
+            Substituíram as caravelas leves no transporte pesado de açúcar, ouro e escravizados, defendendo a carga contra piratas ingleses e holandeses.
+          </li>
+          <li>
+            <strong>Ribeira das Naus (Estaleiros Locais)</strong>
+            Arsenais instalados em Salvador e no Rio de Janeiro usavam madeiras nobres brasileiras (peroba e jacarandá) para construir e reparar navios da Coroa.
+          </li>
+          <li>
+            <strong>Cartografia Militar & Fortes</strong>
+            Mapeamento preciso de baías e correntes para erguer fortalezas (São Marcelo, Santa Cruz) com fogo cruzado na entrada dos portos.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Arsenais de Marinha em Salvador e RJ
+      </div>
+    </article>
+
+  </div>
+
+  <!-- 3. LAUDO FORENSE DR. WATSON -->
+  <div class="ph-forensic-box">
+    <div class="ph-forensic-title">🔍 Laudo Médico-Forense (Metodologia Dr. Watson) — Eliminação de Anacronismo</div>
+    <div class="ph-forensic-grid">
+      <div class="ph-forensic-item">
+        <span>❌ Pista Falsificada pela Banca (Mito)</span>
+        Afirmar que a esquadra de Pedro Álvares Cabral chegou ao Brasil por mero acaso após uma tempestade desviar os navios da rota para as Índias, ou que a Escola de Sagres era uma academia formal de náutica.
+      </div>
+      <div class="ph-forensic-item truth">
+        <span>✦ Dedução Lógica para a Prova (Fato)</span>
+        O conhecimento previo dos ventos alísios (<em>Volta do Mar</em>) e a assinatura do <strong>Tratado de Tordesilhas seis anos antes (1494)</strong> comprovam planejamento geopolítico e domínio técnico português.
+      </div>
+    </div>
+  </div>
+
+</section>
+
 
 
 <!-- =====================================================================
