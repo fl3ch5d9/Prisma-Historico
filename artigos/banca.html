@@ -189,6 +189,270 @@ html,body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-se
   </div>
 </section>
 
+
+
+
+<!-- INFOGRÁFICO INTERATIVO • METODOLOGIA DR. WATSON -->
+<section id="infografico-watson" class="watson-infographic">
+  <div class="watson-header">
+    <span class="watson-tag">PERÍCIA INTERATIVA • PRISMA HISTÓRICO</span>
+    <h2>Fluxograma da Investigação Forense na Prova</h2>
+    <p>Selecione uma banca abaixo para ver como aplicar a lógica dedutiva no enunciado:</p>
+    
+    <!-- Seletor de Bancas (JS) -->
+    <div class="banca-tabs" role="tablist">
+      <button class="banca-btn active" data-banca="fgv">FGV (Documentos & Leis)</button>
+      <button class="banca-btn" data-banca="cebraspe">CEBRASPE (Certo/Errado)</button>
+      <button class="banca-btn" data-banca="cesgranrio">CESGRANRIO (Dados & IBGE)</button>
+    </div>
+  </div>
+
+  <!-- Diagrama de 4 Etapas Conectadas -->
+  <div class="forensic-pipeline">
+    <div class="forensic-step" data-step="1">
+      <div class="step-badge">ETAPA 01</div>
+      <div class="step-icon"><span class="material-symbols-outlined">search</span></div>
+      <h3>1. Cena do Crime</h3>
+      <p id="step1-desc">Isole o recorte temporal, o espaço geográfico e os agentes políticos citados no texto-base.</p>
+      <div class="clue-box" id="step1-clue"><strong>Alvo FGV:</strong> Vocabulário jurídico e tratados (ex: Tordesilhas, Constituições).</div>
+    </div>
+
+    <div class="pipeline-arrow">➔</div>
+
+    <div class="forensic-step" data-step="2">
+      <div class="step-badge">ETAPA 02</div>
+      <div class="step-icon"><span class="material-symbols-outlined">biotech</span></div>
+      <h3>2. Exame de Evidências</h3>
+      <p id="step2-desc">Cruze a pista do enunciado com fatos materiais comprovados daquele século.</p>
+      <div class="clue-box" id="step2-clue"><strong>Prova Material:</strong> Astrolábio e Volta do Mar provam planejamento técnico em 1500.</div>
+    </div>
+
+    <div class="pipeline-arrow">➔</div>
+
+    <div class="forensic-step" data-step="3">
+      <div class="step-badge">ETAPA 03</div>
+      <div class="step-icon"><span class="material-symbols-outlined">gavel</span></div>
+      <h3>3. Quebra de Álibi</h3>
+      <p id="step3-desc">Elimine alternativas com anacronismos, generalizações ou inversão de causa e efeito.</p>
+      <div class="clue-box danger" id="step3-clue"><strong>Armadilha FGV:</strong> Afirmar que Cabral chegou ao Brasil por "acaso climático".</div>
+    </div>
+
+    <div class="pipeline-arrow">➔</div>
+
+    <div class="forensic-step verdict" data-step="4">
+      <div class="step-badge">VEREDITO</div>
+      <div class="step-icon"><span class="material-symbols-outlined">verified</span></div>
+      <h3>4. Laudo Final</h3>
+      <p id="step4-desc">Valide a única alternativa que sobrevive à perícia documental sem contradições.</p>
+      <div class="clue-box success" id="step4-clue"><strong>Conclusão:</strong> Expansão marítima como projeto geopolítico da Coroa.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .watson-infographic {
+    background: #121518;
+    color: #f1f5f9;
+    padding: 3rem 1.5rem;
+    border-radius: 14px;
+    border: 1px solid #2a3038;
+    max-width: 1140px;
+    margin: 2.5rem auto;
+    font-family: inherit;
+  }
+
+  .watson-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .watson-tag {
+    display: inline-block;
+    background: rgba(212, 175, 55, 0.15);
+    color: #e5c158;
+    border: 1px solid #d4af37;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.8rem;
+  }
+
+  .watson-header h2 {
+    font-size: 1.85rem;
+    margin: 0.4rem 0 0.6rem;
+    color: #ffffff;
+  }
+
+  .watson-header p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 1.4rem;
+  }
+
+  /* Botões das Bancas */
+  .banca-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .banca-btn {
+    background: #1e2329;
+    color: #cbd5e1;
+    border: 1px solid #333b45;
+    padding: 0.55rem 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+  }
+
+  .banca-btn:hover {
+    border-color: #d4af37;
+    color: #fff;
+  }
+
+  .banca-btn.active {
+    background: #d4af37;
+    color: #121518;
+    border-color: #d4af37;
+  }
+
+  /* Grid do Fluxograma */
+  .forensic-pipeline {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+
+  .forensic-step {
+    flex: 1;
+    background: #1a1f24;
+    border: 1px solid #2d343d;
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+
+  .forensic-step:hover {
+    transform: translateY(-4px);
+    border-color: #d4af37;
+  }
+
+  .forensic-step.verdict {
+    background: linear-gradient(180deg, #1f2219 0%, #171a16 100%);
+    border-color: #d4af37;
+  }
+
+  .step-badge {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #d4af37;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.6rem;
+  }
+
+  .step-icon {
+    color: #e5c158;
+    margin-bottom: 0.4rem;
+  }
+
+  .forensic-step h3 {
+    font-size: 1.1rem;
+    margin: 0 0 0.6rem;
+    color: #fff;
+  }
+
+  .forensic-step p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+    flex-grow: 1;
+    margin-bottom: 1rem;
+  }
+
+  .clue-box {
+    background: #121518;
+    border-left: 3px solid #d4af37;
+    padding: 0.65rem 0.8rem;
+    font-size: 0.8rem;
+    color: #e2e8f0;
+    border-radius: 0 6px 6px 0;
+  }
+
+  .clue-box.danger { border-left-color: #ef4444; }
+  .clue-box.success { border-left-color: #22c55e; }
+
+  .pipeline-arrow {
+    display: flex;
+    align-items: center;
+    color: #d4af37;
+    font-size: 1.3rem;
+    font-weight: bold;
+  }
+
+  /* Responsivo para Celular */
+  @media (max-width: 900px) {
+    .forensic-pipeline {
+      flex-direction: column;
+    }
+    .pipeline-arrow {
+      justify-content: center;
+      transform: rotate(90deg);
+      padding: 0.3rem 0;
+    }
+  }
+</style>
+
+<script>
+  const dadosBancas = {
+    fgv: {
+      s1: "<strong>Alvo FGV:</strong> Vocabulário jurídico, cartas régias e tratados (ex: Tordesilhas, Constituições).",
+      s2: "<strong>Prova Material:</strong> Astrolábio e Volta do Mar provam planejamento técnico em 1500.",
+      s3: "<strong>Armadilha FGV:</strong> Afirmar que Cabral chegou ao Brasil por 'acaso climático'.",
+      s4: "<strong>Conclusão:</strong> Expansão marítima como projeto geopolítico da Coroa."
+    },
+    cebraspe: {
+      s1: "<strong>Alvo Cebraspe:</strong> Palavras absolutas ('exclusivamente', 'somente') e relação de causa/efeito.",
+      s2: "<strong>Prova Material:</strong> Expedições Guarda-Costas (1516/1526) não bastaram para conter franceses.",
+      s3: "<strong>Armadilha Cebraspe:</strong> Inverter a ordem: dizer que as Capitanias vieram antes do escambo.",
+      s4: "<strong>Conclusão:</strong> Item ERRADO sempre que houver extrapolação temporal."
+    },
+    cesgranrio: {
+      s1: "<strong>Alvo Cesgranrio:</strong> Séries históricas, gráficos econômicos, PIB, IBGE e infraestrutura.",
+      s2: "<strong>Prova Material:</strong> Estaleiros em Salvador/RJ usavam madeira local para logística imperial.",
+      s3: "<strong>Armadilha Cesgranrio:</strong> Confundir ciclo da borracha/café com dados industriais da Era Vargas.",
+      s4: "<strong>Conclusão:</strong> Cruzamento exato entre o gráfico apresentado e o contexto histórico."
+    }
+  };
+
+  document.querySelectorAll('.banca-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.banca-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const banca = btn.getAttribute('data-banca');
+      const info = dadosBancas[banca];
+
+      document.getElementById('step1-clue').innerHTML = info.s1;
+      document.getElementById('step2-clue').innerHTML = info.s2;
+      document.getElementById('step3-clue').innerHTML = info.s3;
+      document.getElementById('step4-clue').innerHTML = info.s4;
+    });
+  });
+</script>
+
+
+
+
 <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">

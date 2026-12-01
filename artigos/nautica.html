@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artigos | Prisma Histórico</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!--codigo Adsense-->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
+     crossorigin="anonymous"></script>
+
+  
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
+body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
+.prisma-logo span{color:var(--ouro);font-weight:400}
+.lang-switch{display:flex;gap:6px;align-items:center;z-index:10001}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
+.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
+.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
+.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:.28s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda)}
+.prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
+.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
+.prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+
+/* HERO */
+.hero{background:linear-gradient(rgba(14,14,14,.4),rgba(14,14,14,.92)),url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1400');background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px;width:100vw;margin-left:calc(-50vw + 50%)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,68px);color:var(--creme);line-height:.9;font-weight:300}
+.hero p{color:var(--ouro);margin:18px 0 30px;font-weight:200;letter-spacing:.06em;opacity:.8}
+.hero span{font-size:9px;opacity:.4;letter-spacing:.3em;font-weight:200;text-transform:uppercase}
+
+/* CONTEUDO */
+.conteudo{max-width:1280px;margin:60px auto;display:flex;gap:50px;padding:0 5%;align-items:flex-start}
+.texto-principal{flex:1.8;min-width:0}
+.texto-principal h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,38px);margin-bottom:14px;font-weight:300;line-height:1.1}
+.texto-principal h3{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--ouro);margin:32px 0 12px;font-weight:300}
+.texto-principal p{margin:20px 0;line-height:1.9;opacity:.6;font-weight:200;font-size:15px;text-align:justify}
+.tag{border:1px solid rgba(238,188,108,.18);background:rgba(238,188,108,.06);display:inline-block;padding:7px 16px;border-radius:100px;font-size:9px;color:var(--ouro);margin-bottom:22px;letter-spacing:.2em}
+.ficha{flex:0 0 340px;border:1px solid var(--borda);padding:28px;border-radius:16px;height:fit-content;position:sticky;top:90px;background:var(--preto2)}
+.ficha h4{color:var(--ouro);margin-bottom:18px;font-size:10px;letter-spacing:.22em;font-weight:400}
+.ficha label{font-size:9px;color:var(--ouro);display:block;margin:18px 0 6px;letter-spacing:.18em;opacity:.7;font-weight:300}
+.box{background:rgba(245,245,240,.06);border:1px solid rgba(255,255,255,.06);color:var(--sepia);padding:12px 14px;border-radius:10px;font-size:13px;font-weight:200;word-break:break-word}
+blockquote{border-left:1px solid var(--ouro);padding-left:22px;margin:36px 0;font-style:italic;color:var(--sepia);font-size:19px;font-family:'Cormorant Garamond';font-weight:300;line-height:1.5;opacity:.8}
+.btn-topo{position:fixed;bottom:28px;right:28px;z-index:9998;width:48px;height:48px;border-radius:50%;background:#1E1E1E;border:1px solid rgba(238,188,108,.25);color:var(--ouro);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(20px);transition:.35s}
+.btn-topo.mostrar{opacity:1;visibility:visible;transform:translateY(0)}
+
+/* FOOTER */
+#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,.14);padding:70px 5% 26px}
+#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;width:100%}
+#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.85fr 0.95fr 1.15fr;gap:52px}
+#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;color:#F5F5F0;line-height:.85;font-weight:300}
+#prismaFooter .footer-logo span{color:var(--ouro);display:block;font-weight:400}
+#prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia);margin-top:18px;max-width:310px;font-weight:300;opacity:.8}
+#prismaFooter .footer-col h4{font-size:10px;letter-spacing:.24em;color:var(--ouro);margin-bottom:20px;font-weight:600;text-transform:uppercase}
+#prismaFooter .footer-col a{font-size:13px;color:var(--sepia);text-decoration:none;display:block;margin-bottom:13px;font-weight:300;opacity:.75;transition:.2s}
+#prismaFooter .footer-col a:hover{color:var(--ouro);opacity:1;transform:translateX(4px)}
+#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#prismaFooter .footer-bottom span{font-size:10.5px;color:var(--sepia);opacity:.4;font-weight:300;letter-spacing:.04em}
+
+/* RESPONSIVO */
+@media(max-width:1024px){
+  #prismaFooter .footer-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+  .conteudo{flex-direction:column;gap:28px}
+  .ficha{flex:1;width:100%;position:relative;top:0}
+}
+@media(max-width:600px){
+  #prismaFooter{padding:44px 5% 20px}
+  #prismaFooter .footer-grid{grid-template-columns:1fr;gap:28px}
+  .conteudo{padding:0 4%;margin:30px auto}
+  .hero{padding:110px 16px 50px}
+}
+
+
+</style>
+  
+</head>
+<body>
+
+    <nav class="prisma-nav" id="prismaNav">
+    <div class="prisma-logo"><span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico</div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div class="lang-switch"><button id="btn-pt-BR" class="active">PT</button><button id="btn-en">EN</button><button id="btn-es">ES</button><button id="btn-fr">FR</button></div>
+      <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+    </div>
+    <ul class="prisma-menu-links">
+      <li>
+  <a href="../index.html">
+    <span class="material-icons">home</span>
+    <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/sobre.html">
+    <span class="material-icons">badge</span>
+    <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/artigos.html">
+    <span class="material-icons">folder_special</span>
+    <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/colonia_imperio.html">
+    <span class="material-icons">history_edu</span>
+    <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/relaidade.html">
+    <span class="material-icons">analytics</span>
+    <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/curiosidades.html">
+    <span class="material-icons">search</span>
+    <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/quiz.html">
+    <span class="material-icons">psychology</span>
+    <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/turismo.html">
+    <span class="material-icons">explore</span>
+    <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/ebook.html">
+    <span class="material-icons">menu_book</span>
+    <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/loja.html">
+    <span class="material-icons">inventory_2</span>
+    <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/afiliados.html">
+    <span class="material-icons">handshake</span>
+    <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/doacao.html">
+    <span class="material-icons">volunteer_activism</span>
+    <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+  </a>
+</li>
+
+    
+    </ul>
+  </nav>
+
+
+
+<section class="hero">
+    <h1 data-pt-BR="Tecnologia Náutica" data-en="Nautical Technology" data-es="Tecnología Náutica" data-fr="Technologie Nautique">Tecnologia Náutica</h1>
+    <p data-pt-BR="A ciência dos ventos, astrolábio e carta de marear nas caravelas de 1500 • Portugal" data-en="The science of winds, astrolabe and nautical chart on 1500 caravels • Portugal" data-es="La ciencia de los vientos, astrolabio y carta de marear en las carabelas de 1500 • Portugal" data-fr="La science des vents, astrolabe et carte marine sur les caravelles de 1500 • Portugal">A ciência dos ventos, astrolábio e carta de marear nas caravelas de 1500 • Portugal</p>
+    <span data-pt-BR="REPORTAGEM TÉCNICA • PRISMA HISTÓRICO" data-en="TECHNICAL REPORT • HISTORICAL PRISM" data-es="REPORTAJE TÉCNICO • PRISMA HISTÓRICO" data-fr="REPORTAGE TECHNIQUE • PRISME HISTORIQUE">REPORTAGEM TÉCNICA • PRISMA HISTÓRICO</span>
+</section>
+
+<main class="conteudo">
+    <div class="texto-principal">
+      <div class="tag" data-pt-BR="TECNOLOGIA NÁUTICA • CARAVELAS • 1500" data-en="NAUTICAL TECHNOLOGY • CARAVELS • 1500" data-es="TECNOLOGÍA NÁUTICA • CARABELAS • 1500" data-fr="TECHNOLOGIE NAUTIQUE • CARAVELLES • 1500">TECNOLOGIA NÁUTICA • CARAVELAS • 1500</div>
+      <h2 data-pt-BR="Como funcionava a tecnologia náutica que cruzou o Atlântico" data-en="How the nautical technology that crossed the Atlantic worked" data-es="Cómo funcionaba la tecnología náutica que cruzó el Atlántico" data-fr="Comment fonctionnait la technologie nautique qui a traversé l'Atlantique">Como funcionava a tecnologia náutica que cruzou o Atlântico</h2>
+      
+      <p data-pt-BR="A tecnologia náutica das caravelas de 1500 era a tecnologia de ponta da época. Para cruzar o Atlântico sem GPS, os portugueses criaram um conjunto de 4 instrumentos que funcionavam juntos: o astrolábio para medir a altura das estrelas, o quadrante para medir a altura do Sol, a bússola para manter a direção e a carta de marear, que era o mapa com as rotas e os ventos." data-en="The nautical technology of the 1500s caravels was the cutting-edge technology of the time. To cross the Atlantic without GPS, the Portuguese created a set of 4 instruments that worked together: the astrolabe to measure star height, the quadrant to measure sun height, the compass to maintain direction, and the nautical chart." data-es="La tecnología náutica de las carabelas de 1500 era la tecnología punta de la época. Para cruzar el Atlántico sin GPS, los portugueses crearon un conjunto de 4 instrumentos: astrolabio, cuadrante, brújula y carta náutica." data-fr="La technologie nautique des caravelles de 1500 était la technologie de pointe de l'époque. Pour traverser l'Atlantique sans GPS, les Portugais ont créé un ensemble de 4 instruments: astrolabe, quadrant, boussole et carte marine.">A tecnologia náutica das caravelas de 1500 era a tecnologia de ponta da época. Para cruzar o Atlântico sem GPS, os portugueses criaram um conjunto de 4 instrumentos que funcionavam juntos: o astrolábio para medir a altura das estrelas, o quadrante para medir a altura do Sol, a bússola para manter a direção e a carta de marear, que era o mapa com as rotas e os ventos.</p>
+
+      <blockquote data-pt-BR="“ Sem astrolábio, não há rota. Sem carta, não há retorno.” — Regimento Náutico Português, 1500" data-en="“ Without astrolabe, there is no route. Without chart, there is no return.” — Portuguese Nautical Regiment, 1500" data-es="“ Sin astrolabio, no hay ruta. Sin carta, no hay retorno.” — Regimiento Náutico Portugués, 1500" data-fr="“ Sans astrolabe, pas de route. Sans carte, pas de retour.” — Régiment Nautique Portugais, 1500">“ Sem astrolábio, não há rota. Sem carta, não há retorno.” — Regimento Náutico Português, 1500</blockquote>
+
+      <h3 data-pt-BR="Os 4 pilares da tecnologia náutica" data-en="The 4 pillars of nautical technology" data-es="Los 4 pilares de la tecnología náutica" data-fr="Les 4 piliers de la technologie nautique">Os 4 pilares da tecnologia náutica</h3>
+
+      <p data-pt-BR="1. Astrolábio: Media a altura da Estrela Polar para saber a latitude. Era de bronze e pesado para não balançar no mar. 2. Bússola: Apontava o norte magnético. 3. Quadrante: Mais simples que o astrolábio, media o Sol ao meio-dia. 4. Carta de Marear: Não era um mapa qualquer, era um banco de dados de ventos, correntes e portos." data-en="1. Astrolabe: Measured the height of the North Star to know latitude. 2. Compass: Pointed to magnetic north. 3. Quadrant: Simpler than astrolabe, measured the sun at noon. 4. Nautical Chart: It was a database of winds, currents and ports." data-es="1. Astrolabio: Medía la altura de la Estrella Polar. 2. Brújula: Apuntaba al norte. 3. Cuadrante: Medía el Sol al mediodía. 4. Carta Náutica: Era una base de datos de vientos y corrientes." data-fr="1. Astrolabe: Mesurait la hauteur de l'étoile polaire. 2. Boussole: Indiquait le nord. 3. Quadrant: Mesurait le Soleil à midi. 4. Carte Marine: C'était une base de données de vents et courants.">1. Astrolábio: Media a altura da Estrela Polar para saber a latitude. Era de bronze e pesado para não balançar no mar. 2. Bússola: Apontava o norte magnético. 3. Quadrante: Mais simples que o astrolábio, media o Sol ao meio-dia. 4. Carta de Marear: Não era um mapa qualquer, era um banco de dados de ventos, correntes e portos.</p>
+    </div>
+
+    <aside class="ficha">
+      <h4 data-pt-BR="FICHA TÉCNICA • TECNOLOGIA NÁUTICA" data-en="TECHNICAL SHEET • NAUTICAL TECHNOLOGY" data-es="FICHA TÉCNICA • TECNOLOGÍA NÁUTICA" data-fr="FICHE TECHNIQUE • TECHNOLOGIE NAUTIQUE">FICHA TÉCNICA • TECNOLOGIA NÁUTICA</h4>
+      <label data-pt-BR="INSTRUMENTOS" data-en="INSTRUMENTS" data-es="INSTRUMENTOS" data-fr="INSTRUMENTS">INSTRUMENTOS</label><div class="box" data-pt-BR="Astrolábio, Quadrante, Bússola" data-en="Astrolabe, Quadrant, Compass" data-es="Astrolabio, Cuadrante, Brújula" data-fr="Astrolabe, Quadrant, Boussole">Astrolábio, Quadrante, Bússola</div>
+      <label data-pt-BR="MAPA" data-en="MAP" data-es="MAPA" data-fr="CARTE">MAPA</label><div class="box" data-pt-BR="Carta de Marear • 1500" data-en="Nautical Chart • 1500" data-es="Carta Náutica • 1500" data-fr="Carte Marine • 1500">Carta de Marear • 1500</div>
+      <label data-pt-BR="ORIGEM" data-en="ORIGIN" data-es="ORIGEN" data-fr="ORIGINE">ORIGEM</label><div class="box" data-pt-BR="Caravelas Portuguesas" data-en="Portuguese Caravels" data-es="Carabelas Portuguesas" data-fr="Caravelles Portugaises">Caravelas Portuguesas</div>
+    </aside>
+
+   
+</main>
+
+ <!-- =====================================================================
+     DOSSIÊ INVESTIGATIVO: TECNOLOGIA NÁUTICA (PRÉ-CABRAL -> COLÔNIA)
+     Prisma Histórico • Metodologia Dr. Watson
+     ===================================================================== -->
+
+<style>
+  .ph-dossier-wrap {
+    max-width: 1120px;
+    margin: 48px auto;
+    padding: 0 20px;
+    color: var(--creme);
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+  }
+
+  /* Cabeçalho Técnico do Caso */
+  .ph-case-header {
+    background: var(--preto);
+    border: 1px solid var(--borda);
+    border-top: 2px solid var(--ouro);
+    border-radius: 6px;
+    padding: 28px 32px;
+    margin-bottom: 36px;
+  }
+
+  .ph-case-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 14px;
+  }
+
+  .ph-case-meta span {
+    background: rgba(238, 188, 108, 0.06);
+    border: 1px solid var(--borda);
+    padding: 4px 10px;
+    border-radius: 3px;
+  }
+
+  .ph-case-title {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 300;
+    color: var(--creme);
+    margin: 0 0 12px 0;
+  }
+
+  .ph-case-subtitle {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--sepia);
+    margin: 0;
+  }
+
+  /* Linha do Tempo Investigativa (3 Fases) */
+  .ph-timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+
+  .ph-phase-card {
+    background: linear-gradient(180deg, var(--preto2) 0%, var(--preto) 100%);
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .ph-phase-tag {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 8px;
+  }
+
+  .ph-phase-card h3 {
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--creme);
+    margin: 0 0 16px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .ph-evidence-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 14px;
+  }
+
+  .ph-evidence-list li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--creme);
+  }
+
+  .ph-evidence-list li strong {
+    color: var(--ouro);
+    font-weight: 400;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .ph-phase-footer {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--borda);
+    font-size: 12px;
+    color: var(--sepia);
+  }
+
+  /* Caixa de Laudo Forense (Pegadinha de Banca) */
+  .ph-forensic-box {
+    background: var(--preto);
+    border: 1px solid var(--borda);
+    border-left: 3px solid var(--ouro);
+    border-radius: 6px;
+    padding: 26px 30px;
+  }
+
+  .ph-forensic-title {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 14px;
+  }
+
+  .ph-forensic-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .ph-forensic-item {
+    background: #0E0E0E;
+    border: 1px solid var(--borda);
+    padding: 16px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .ph-forensic-item span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: var(--sepia);
+  }
+
+  .ph-forensic-item.truth span {
+    color: var(--ouro);
+  }
+
+  @media (max-width: 920px) {
+    .ph-timeline-grid {
+      grid-template-columns: 1fr;
+    }
+    .ph-forensic-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<section class="ph-dossier-wrap">
+
+  <!-- 1. FICHA DE ABERTURA DO CASO -->
+  <header class="ph-case-header">
+    <div class="ph-case-meta">
+      <span>DOSSIÊ Nº PH-1500</span>
+      <span>EIXO: ENGENHARIA NÁUTICA & TERRITÓRIO</span>
+      <span>BANCAS: FGV • CEBRASPE • CESGRANRIO</span>
+    </div>
+    <h2 class="ph-case-title">Do Planejamento Atlântico à Defesa Colonial (Séc. XV – XVIII)</h2>
+    <p class="ph-case-subtitle">
+      A chegada portuguesa em 1500 não foi um acidente climático. Sob a lente da <strong>Metodologia Dr. Watson</strong>, cada inovação náutica funciona como uma evidência de como Portugal mapeou, patrulhou e transformou o litoral brasileiro em infraestrutura imperial.
+    </p>
+  </header>
+
+  <!-- 2. AS TRÊS FASES DA INVESTIGAÇÃO -->
+  <div class="ph-timeline-grid">
+
+    <!-- FASE 1: PRÉ-CABRAL -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 01 • SÉCULO XV</div>
+        <h3>Pré-Cabral: A Engenharia da Descoberta</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Escola de Sagres (Rede de Inteligência)</strong>
+            Não foi uma universidade física com prédios, mas um centro articulado pelo Infante D. Henrique reunindo cartógrafos árabes, judeus e genoveses.
+          </li>
+          <li>
+            <strong>Caravela & Vela Latina</strong>
+            A vela triangular permitia <em>bolinar</em> (navegar em zigue-zague contra o vento), vencendo o Cabo Bojador (1434) e o Cabo da Boa Esperança (1488).
+          </li>
+          <li>
+            <strong>A "Volta do Mar" & Tordesilhas (1494)</strong>
+            O domínio dos ventos alísios exigia abrir rota a oeste. D. João II exigiu 370 léguas em Tordesilhas porque já havia indícios técnicos de terras no Atlântico Sul.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Tratado de Tordesilhas (1494)
+      </div>
+    </article>
+
+    <!-- FASE 2: PRÉ-COLÔNIA -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 02 • 1500 – 1530</div>
+        <h3>Pré-Colônia: Reconhecimento & Guarda-Costas</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Expedições Exploradoras (1501 e 1503)</strong>
+            Comandadas por Gaspar de Lemos e Gonçalo Coelho (com Américo Vespúcio). Mapearam a costa, nomearam acidentes geográficos e provaram ser um continente.
+          </li>
+          <li>
+            <strong>Feitorias & Escambo</strong>
+            Entrepostos fortificados no litoral (Cabo Frio e Pernambuco) usados para estocar pau-brasil antes do embarque nas naus.
+          </li>
+          <li>
+            <strong>Expedições Guarda-Costas (1516 e 1526)</strong>
+            Lideradas por Cristóvão Jacques contra corsários franceses. O litoral extenso inviabilizou a defesa apenas naval, forçando a colonização em 1530.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Fracasso da patrulha exclusivamente naval
+      </div>
+    </article>
+
+    <!-- FASE 3: PERÍODO COLONIAL -->
+    <article class="ph-phase-card">
+      <div>
+        <div class="ph-phase-tag">FASE 03 • A PARTIR DE 1530</div>
+        <h3>Colônia: Logística & Estaleiros Imperiais</h3>
+        <ul class="ph-evidence-list">
+          <li>
+            <strong>Naus e Galeões Artilhados</strong>
+            Substituíram as caravelas leves no transporte pesado de açúcar, ouro e escravizados, defendendo a carga contra piratas ingleses e holandeses.
+          </li>
+          <li>
+            <strong>Ribeira das Naus (Estaleiros Locais)</strong>
+            Arsenais instalados em Salvador e no Rio de Janeiro usavam madeiras nobres brasileiras (peroba e jacarandá) para construir e reparar navios da Coroa.
+          </li>
+          <li>
+            <strong>Cartografia Militar & Fortes</strong>
+            Mapeamento preciso de baías e correntes para erguer fortalezas (São Marcelo, Santa Cruz) com fogo cruzado na entrada dos portos.
+          </li>
+        </ul>
+      </div>
+      <div class="ph-phase-footer">
+        <strong>Evidência-chave:</strong> Arsenais de Marinha em Salvador e RJ
+      </div>
+    </article>
+
+  </div>
+
+  <!-- 3. LAUDO FORENSE DR. WATSON -->
+  <div class="ph-forensic-box">
+    <div class="ph-forensic-title">🔍 Laudo Médico-Forense (Metodologia Dr. Watson) — Eliminação de Anacronismo</div>
+    <div class="ph-forensic-grid">
+      <div class="ph-forensic-item">
+        <span>❌ Pista Falsificada pela Banca (Mito)</span>
+        Afirmar que a esquadra de Pedro Álvares Cabral chegou ao Brasil por mero acaso após uma tempestade desviar os navios da rota para as Índias, ou que a Escola de Sagres era uma academia formal de náutica.
+      </div>
+      <div class="ph-forensic-item truth">
+        <span>✦ Dedução Lógica para a Prova (Fato)</span>
+        O conhecimento previo dos ventos alísios (<em>Volta do Mar</em>) e a assinatura do <strong>Tratado de Tordesilhas seis anos antes (1494)</strong> comprovam planejamento geopolítico e domínio técnico português.
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+  <footer id="prismaFooter">
+  <div class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span>Prisma</span> Histórico</div>
+        <p class="footer-desc" data-pt-BR="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to Brazilian History." data-es="Enfoque analítico de la Historia de Brasil." data-fr="Approche analytique de l'Histoire du Brésil.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
+        <a href="../index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
+        <a href="/artigos/sobre.html" data-pt-BR="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
+        <a href="/artigos/artigos.html" data-pt-BR="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
+        <a href="/artigos/curiosidades.html" data-pt-BR="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
+        <a href="/artigos/quiz.html">Quiz</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
+        <a href="/artigos/ebook.html">📘 E-book</a>
+        <a href="/artigos/loja.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
+        <a href="/artigos/afiliados.html" data-pt-BR="🤝 Afiliados 40%" data-en="🤝 Affiliates 40%">🤝 Afiliados 40%</a>
+        <a href="/artigos/doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation">💰 Doação</a>
+        <a href="/artigos/privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy">🔒 Privacidade</a>
+        <a href="/artigos/termos.html" data-pt-BR="📄 Termos" data-en="📄 Terms">📄 Termos</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Comprar Agora" data-en="Buy Now" data-es="Comprar Ahora" data-fr="Acheter Maintenant">Comprar Agora</h4>
+        <div class="footer-news-card">
+          <p data-pt-BR=" 250 páginas premium com mapas mentais exclusivos. Acesso imediato." data-en="250 premium pages with exclusive mind maps. Instant access." data-es="250 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="250 pages premium avec cartes exclusives. Accès immédiat.">250 páginas premium com mapas mentais exclusivos. Acesso imediato.</p>
+          <a href="/artigos/ebook.html" class="footer-buy-btn" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;width:100%;margin-top:10px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada"></span></div>
+  </div>
+</footer>
+
+
+  <button class="btn-topo" id="btnTopo"><span class="material-icons">arrow_upward</span></button>
+
+<script>
+    function aplicarTraducao(l){
+      localStorage.setItem('prisma_lang',l);
+      document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.remove('active'));
+      var b=document.getElementById('btn-'+l);if(b)b.classList.add('active');
+      document.querySelectorAll('[data-pt-BR]').forEach(function(e){var t=e.getAttribute('data-'+l)||e.getAttribute('data-pt-BR');if(!t)return;e.textContent=t});
+      var m={'pt-BR':'pt-BR',en:'en-US',es:'es-ES',fr:'fr-FR'},z={'pt-BR':'America/Sao_Paulo',en:'America/New_York',es:'Europe/Madrid',fr:'Europe/Paris'};
+      try{var f=new Intl.DateTimeFormat(m[l],{dateStyle:'long',timeZone:z[l]});document.getElementById('dataLocalizada').textContent=f.format(new Date())}catch(e){}
+      document.getElementById('anoAtual').textContent=new Date().getFullYear()
+    }
+    const nav=document.getElementById('prismaNav');
+    document.getElementById('btnMenu').addEventListener('click',()=>{nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
+    document.addEventListener('click',function(e){if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow=''}});
+    document.querySelectorAll('.lang-switch button').forEach(function(b){b.addEventListener('click',function(){aplicarTraducao(b.id.replace('btn-',''))})});
+    document.getElementById('btnTopo').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    window.addEventListener('scroll',()=>{document.getElementById('btnTopo').classList.toggle('mostrar',window.scrollY>100)});
+    aplicarTraducao(localStorage.getItem('prisma_lang')||'pt-BR');
+</script>
+

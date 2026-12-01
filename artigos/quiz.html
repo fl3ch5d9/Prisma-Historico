@@ -126,12 +126,7 @@ body{padding-top:68px}
   </div>
   <div class="quiz-box" id="quizBox"></div>
 </div>
-<footer id="prismaFooter"><div class="footer-wrap"><div class="footer-grid">
-<div><div class="footer-logo"><span>Prisma</span> Histórico</div><p class="footer-desc">Abordagem analítica da História do Brasil.</p></div>
-<div class="footer-col"><h4>NAVEGAR</h4><a href="../index.html">INÍCIO</a><a href="quiz.html">QUIZ</a><a href="ebook.html">E-BOOK</a></div>
-<div class="footer-col"><h4>PRODUTOS</h4><a href="ebook.html">E-book R$69,90</a><a href="loja.html">Loja Oficial</a></div>
-<div class="footer-col"><h4>AFILIADO 40%</h4><a href="afiliados.html" class="footer-buy-btn">QUERO SER AFILIADO 40% →</a></div>
-</div><div class="footer-bottom"><span>© 2026 Prisma Histórico</span><span id="dataLocalizada"></span></div></div></footer>
+
 <script>
 const i18n={"pt-BR":{prox:"PRÓXIMA →",errou:"ERROU! FIM DE JOGO",acertou:"ACERTOU!"},"en":{prox:"NEXT →",errou:"WRONG! GAME OVER",acertou:"CORRECT!"},"es":{prox:"SIGUIENTE →",errou:"¡ERROR! FIN DEL JUEGO",acertou:"¡ACIERTO!"},"fr":{prox:"SUIVANT →",errou:"FAUX! GAME OVER",acertou:"CORRECT!"}};
 function shuffle(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
@@ -213,6 +208,316 @@ document.getElementById('hambBtn').addEventListener('click',e=>{e.stopPropagatio
 document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');}});
 document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>aplicarIdioma(b.dataset.lang)));
 aplicarIdioma(langAtual);
+
 </script>
+
+<section id="simulador-forense">
+  <div class="sf-header">
+    <span class="sf-badge">LABORATÓRIO DE DEDUÇÃO • MÉTODO DR. WATSON</span>
+    <h2>🕵️‍♂️ Simulador de Perícia Histórica</h2>
+    <p>Clique nas <strong>pistas com lupa</strong> dentro do dossiê para eliminar as pegadinhas da banca:</p>
+
+    <div class="sf-tabs">
+      <button class="sf-tab active" data-caso="colonia">📁 CASO 01: COLÔNIA</button>
+      <button class="sf-tab" data-caso="imperio">📁 CASO 02: IMPÉRIO</button>
+      <button class="sf-tab" data-caso="republica">📁 CASO 03: 1ª REPÚBLICA</button>
+    </div>
+  </div>
+
+  <div class="sf-board">
+    <div class="sf-panel">
+      <div class="sf-top">
+        <span id="sf-case-id">ARQUIVO #1763</span>
+        <span id="sf-progress">Pistas: 0/3</span>
+      </div>
+      <h3>📜 Cena do Crime (Enunciado)</h3>
+      <div class="sf-prompt" id="sf-prompt"></div>
+      <div class="sf-lupa-box">
+        <span class="sf-lupa-icon">🔍</span>
+        <p id="sf-mag-text">Clique nas pistas douradas acima para periciar o documento.</p>
+      </div>
+    </div>
+
+    <div class="sf-panel">
+      <div class="sf-top">
+        <span>⚖️ SUSPEITOS (ALTERNATIVAS)</span>
+        <button id="sf-reset-btn">↻ Reiniciar</button>
+      </div>
+      <div class="sf-options" id="sf-options-list"></div>
+      <div class="sf-verdict" id="sf-verdict-banner" style="display:none;"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#simulador-forense {
+  background: #121518;
+  color: #f1f5f9;
+  padding: 2.5rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid #2e3640;
+  max-width: 1120px;
+  margin: 2.5rem auto;
+}
+#simulador-forense * { box-sizing: border-box; }
+#simulador-forense .sf-header { text-align: center; margin-bottom: 2rem; }
+#simulador-forense .sf-badge {
+  background: rgba(212, 175, 55, 0.15);
+  color: #e5c158;
+  border: 1px solid #d4af37;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+#simulador-forense h2 { color: #fff; margin: 0.6rem 0; font-size: 1.8rem; }
+#simulador-forense .sf-header p { color: #94a3b8; margin-bottom: 1.2rem; }
+#simulador-forense .sf-tabs { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; }
+#simulador-forense .sf-tab {
+  background: #1b2026;
+  color: #cbd5e1;
+  border: 1px solid #333c47;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+#simulador-forense .sf-tab.active { background: #d4af37; color: #121518; border-color: #d4af37; }
+#simulador-forense .sf-board { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.4rem; }
+#simulador-forense .sf-panel {
+  background: #181d23;
+  border: 1px solid #2b333c;
+  border-radius: 12px;
+  padding: 1.4rem;
+}
+#simulador-forense .sf-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #d4af37;
+  border-bottom: 1px dashed #2e3742;
+  padding-bottom: 0.7rem;
+  margin-bottom: 1rem;
+}
+#simulador-forense .sf-prompt {
+  background: #1f252d;
+  border-left: 4px solid #d4af37;
+  padding: 1.1rem;
+  line-height: 1.75;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 1rem;
+}
+#simulador-forense .clue-trigger {
+  background: rgba(212, 175, 55, 0.2);
+  color: #facc15;
+  border: 1px dashed #d4af37;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#simulador-forense .clue-trigger.analyzed {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  border-color: #22c55e;
+}
+#simulador-forense .sf-lupa-box {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  background: #111418;
+  border: 1px solid #333c47;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: #e2e8f0;
+}
+#simulador-forense .sf-lupa-icon { font-size: 1.5rem; }
+#simulador-forense .sf-options { display: flex; flex-direction: column; gap: 0.7rem; }
+#simulador-forense .sf-option {
+  text-align: left;
+  background: #1f252d;
+  border: 1px solid #303944;
+  color: #e2e8f0;
+  padding: 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+#simulador-forense .sf-option:hover:not(.eliminated) { border-color: #d4af37; }
+#simulador-forense .sf-option.eliminated {
+  opacity: 0.55;
+  border-color: #991b1b;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+#simulador-forense .stamp-err {
+  display: inline-block;
+  margin-top: 4px;
+  background: #991b1b;
+  color: #fecaca;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+#simulador-forense .sf-option.correct-choice {
+  background: rgba(20, 83, 45, 0.4);
+  border: 2px solid #22c55e;
+  color: #fff;
+}
+#simulador-forense .sf-verdict {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+#simulador-forense #sf-reset-btn {
+  background: none;
+  border: 1px solid #3b4450;
+  color: #94a3b8;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 2px 8px;
+}
+@media (max-width: 820px) {
+  #simulador-forense .sf-board { grid-template-columns: 1fr; }
+}
+</style>
+
+<script>
+const casosForenses = {
+  colonia: {
+    id: "ARQUIVO #1763 • BRASIL COLÔNIA (FGV)",
+    enunciado: `No século XVIII, para evitar o contrabando do ouro, a Coroa instituiu a <button class="clue-trigger" data-clue="0">🔍 Intendência das Minas</button>, aplicou a cobrança da <button class="clue-trigger" data-clue="1">🔍 Derrama</button> e determinou a <button class="clue-trigger" data-clue="2">🔍 mudança da capital para o Rio de Janeiro (1763)</button>.`,
+    pistas: [
+      { laudo: "PISTA 01: A Intendência respondia direto a Lisboa, tirando poder dos jesuítas. Elimina a A!", elimina: 0, motivo: "ÁLIBI QUEBRADO: Controle era da Coroa." },
+      { laudo: "PISTA 02: A Derrama era cobrança forçada de impostos atrasados, não isenção. Elimina a B!", elimina: 1, motivo: "ÁLIBI QUEBRADO: Houve arrocho fiscal." },
+      { laudo: "PISTA 03: A capital foi para o Rio de Janeiro vigiar o porto do ouro, nunca para SP. Elimina a D!", elimina: 3, motivo: "ANACRONISMO: Capital foi o RJ." }
+    ],
+    alternativas: [
+      "A) Delegou a cobrança do quinto exclusivamente às missões jesuíticas.",
+      "B) Concedeu isenção tributária às vilas mineradoras.",
+      "C) Centralizou a fiscalização metropolitana e aproximou a capital dos portos de escoamento.",
+      "D) Transferiu a sede do Vice-Reino de Salvador para São Paulo."
+    ],
+    correta: 2,
+    veredito: "⚖️ CASO ENCERRADO (Gabarito C): Todas as pistas foram cruzadas com sucesso!"
+  },
+  imperio: {
+    id: "ARQUIVO #1850 • SEGUNDO REINADO (CEBRASPE)",
+    enunciado: `A <button class="clue-trigger" data-clue="0">🔍 Lei Eusébio de Queirós (1850)</button> proibiu o tráfico atlântico, gerando intenso <button class="clue-trigger" data-clue="1">🔍 tráfico interprovincial</button> e impulsionando a <button class="clue-trigger" data-clue="2">🔍 imigração europeia</button> no café.`,
+    pistas: [
+      { laudo: "PISTA 01: A Lei de 1850 acabou apenas com o tráfico externo; a escravidão durou até 1888. Elimina a A!", elimina: 0, motivo: "ÁLIBI QUEBRADO: Não aboliu a escravidão." },
+      { laudo: "PISTA 02: Os escravizados foram vendidos do Nordeste para o Sudeste cafeeiro. Elimina a C!", elimina: 2, motivo: "INVERSÃO: Fluxo foi Nordeste -> Sudeste." },
+      { laudo: "PISTA 03: Imigrantes europeus chegaram décadas antes da Lei Áurea. Elimina a D!", elimina: 3, motivo: "ANACRONISMO: Precedeu 1888." }
+    ],
+    alternativas: [
+      "A) Libertou imediatamente todos os escravizados do Império em 1850.",
+      "B) Encareceu a mão de obra cativa e acelerou a transição para o trabalho imigrante no Oeste Paulista.",
+      "C) Provocou migração de escravizados do Sudeste para o Nordeste.",
+      "D) Impediu a entrada de europeus até a assinatura da Lei Áurea."
+    ],
+    correta: 1,
+    veredito: "⚖️ CASO ENCERRADO (Gabarito B): Você desarmou todas as pegadinhas do Segundo Reinado!"
+  },
+  republica: {
+    id: "ARQUIVO #1898 • PRIMEIRA REPÚBLICA (CESGRANRIO)",
+    enunciado: `A estabilidade oligárquica baseou-se na <button class="clue-trigger" data-clue="0">🔍 Política dos Governadores</button>, na <button class="clue-trigger" data-clue="1">🔍 Comissão Verificadora ("degola")</button> e no <button class="clue-trigger" data-clue="2">🔍 voto de cabresto</button>.`,
+    pistas: [
+      { laudo: "PISTA 01: Era um pacto de elite entre Presidente e Governadores, sem participação popular. Elimina a B!", elimina: 1, motivo: "ÁLIBI QUEBRADO: Pacto oligárquico." },
+      { laudo: "PISTA 02: A 'degola' barrava deputados da oposição eleitos. Elimina a C!", elimina: 2, motivo: "ÁLIBI QUEBRADO: Comissão fraudava diplomas." },
+      { laudo: "PISTA 03: O voto era aberto (não secreto) até 1932. Elimina a D!", elimina: 3, motivo: "ANACRONISMO: Voto secreto só em 1932." }
+    ],
+    alternativas: [
+      "A) Garantiu a hegemonia das oligarquias mediante troca de favores, fraude e coerção local.",
+      "B) Democratizou o acesso dos trabalhadores ao Congresso Nacional.",
+      "C) Assegurou a posse de candidatos de oposição fiscalizados pela Comissão.",
+      "D) Consolidou o voto secreto como barreira contra os coronéis."
+    ],
+    correta: 0,
+    veredito: "⚖️ CASO ENCERRADO (Gabarito A): Você identificou o anacronismo do voto secreto!"
+  }
+};
+
+let casoAtual = "colonia";
+let pistasVistas = new Set();
+
+function iniciarCaso(chave) {
+  casoAtual = chave;
+  pistasVistas.clear();
+  const c = casosForenses[chave];
+  document.getElementById("sf-case-id").textContent = c.id;
+  document.getElementById("sf-progress").textContent = "Pistas: 0/3";
+  document.getElementById("sf-prompt").innerHTML = c.enunciado;
+  document.getElementById("sf-mag-text").textContent = "Clique nas pistas douradas acima para periciar o documento.";
+  document.getElementById("sf-verdict-banner").style.display = "none";
+
+  const lista = document.getElementById("sf-options-list");
+  lista.innerHTML = "";
+  c.alternativas.forEach((alt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "sf-option";
+    btn.dataset.idx = i;
+    btn.innerHTML = alt;
+    btn.onclick = () => checarGabarito(i, btn);
+    lista.appendChild(btn);
+  });
+
+  document.querySelectorAll("#simulador-forense .clue-trigger").forEach(b => {
+    b.onclick = () => {
+      const idx = Number(b.dataset.clue);
+      const p = c.pistas[idx];
+      pistasVistas.add(idx);
+      b.classList.add("analyzed");
+      document.getElementById("sf-progress").textContent = `Pistas: ${pistasVistas.size}/3`;
+      document.getElementById("sf-mag-text").textContent = p.laudo;
+      const alvo = document.querySelector(`#simulador-forense .sf-option[data-idx="${p.elimina}"]`);
+      if (alvo && !alvo.classList.contains("eliminated")) {
+        alvo.classList.add("eliminated");
+        alvo.innerHTML += `<br><span class="stamp-err">❌ ${p.motivo}</span>`;
+      }
+    };
+  });
+}
+
+function checarGabarito(i, btn) {
+  if (btn.classList.contains("eliminated")) return;
+  const c = casosForenses[casoAtual];
+  const banner = document.getElementById("sf-verdict-banner");
+  banner.style.display = "block";
+  if (i === c.correta) {
+    btn.classList.add("correct-choice");
+    banner.style.background = "rgba(34, 197, 94, 0.15)";
+    banner.style.border = "1px solid #22c55e";
+    banner.innerHTML = c.veredito;
+  } else {
+    banner.style.background = "rgba(239, 68, 68, 0.15)";
+    banner.style.border = "1px solid #ef4444";
+    banner.innerHTML = "⚠️ Suspeito incorreto! Clique nas pistas com lupa para eliminar os álibis falsos primeiro.";
+  }
+}
+
+document.querySelectorAll("#simulador-forense .sf-tab").forEach(tab => {
+  tab.onclick = () => {
+    document.querySelectorAll("#simulador-forense .sf-tab").forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+    iniciarCaso(tab.dataset.caso);
+  };
+});
+
+document.getElementById("sf-reset-btn").onclick = () => iniciarCaso(casoAtual);
+iniciarCaso("colonia");
+</script>
+
+<footer id="prismaFooter"><div class="footer-wrap"><div class="footer-grid">
+<div><div class="footer-logo"><span>Prisma</span> Histórico</div><p class="footer-desc">Abordagem analítica da História do Brasil.</p></div>
+<div class="footer-col"><h4>NAVEGAR</h4><a href="../index.html">INÍCIO</a><a href="quiz.html">QUIZ</a><a href="ebook.html">E-BOOK</a></div>
+<div class="footer-col"><h4>PRODUTOS</h4><a href="ebook.html">E-book R$69,90</a><a href="loja.html">Loja Oficial</a></div>
+<div class="footer-col"><h4>AFILIADO 40%</h4><a href="afiliados.html" class="footer-buy-btn">QUERO SER AFILIADO 40% →</a></div>
+</div><div class="footer-bottom"><span>© 2026 Prisma Histórico</span><span id="dataLocalizada"></span></div></div></footer>
+
+
 </body>
 </html>
