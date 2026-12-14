@@ -5,35 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de Privacidade | Prisma Histórico</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&family=Material+Icons&display=swap" rel="stylesheet">
-<!--codigo Adsense-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
-     crossorigin="anonymous"></script>
-
-
-
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 <style>
-:root{ --ouro:#eebc6c; --preto:#121212; --creme:#F5F5F0; --sepia:#d8c9a8; --preto2:#1A1A1A; --borda:rgba(238,188,108,0.12); }
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;line-height:1.8; font-weight:200; -webkit-font-smoothing:antialiased; padding-top:78px;}
-.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(18,18,18,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cormorant Garamond';font-size:26px;letter-spacing:0.18em;z-index:10002; font-weight:300;}
+:root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
+*{box-sizing:border-box}
+body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased;margin:0}
+.prisma-nav{position:fixed;top:0;left:0;width:100%;box-sizing:border-box;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
 .prisma-logo span{color:var(--ouro);font-weight:400}
-.lang-switch{display:flex;gap:4px;z-index:10002;background:rgba(255,255,255,0.04);padding:4px;border-radius:30px;border:1px solid var(--borda);}
-.lang-switch button{background:transparent;border:1px solid transparent;color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:10px;letter-spacing:0.12em;transition:0.3s; font-weight:200;}
-.lang-switch button.active{background:var(--ouro);color:#121212;font-weight:400}
-.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10002;border-radius:50%}
-.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:0.4s;transform-origin:center}
+.lang-switch{display:flex;gap:6px;align-items:center;z-index:10001;margin-left:auto;margin-right:14px}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
+.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
+.prisma-menu-hamburguer{width:52px;height:52px;flex-shrink:0;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
+.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-.prisma-nav.menu-aberto.prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7; font-weight:200;}
+.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
-
 .hero{padding:60px 5% 30px 5%;text-align:center;max-width:800px;margin:auto}
-.hero.tag{color:var(--ouro);font-size:9px;letter-spacing:0.22em;font-weight:300;background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.15);padding:8px 18px;border-radius:100px;display:inline-block;margin-bottom:18px;text-transform:uppercase;}
+.hero .tag{color:var(--ouro);font-size:9px;letter-spacing:0.22em;font-weight:300;background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.15);padding:8px 18px;border-radius:100px;display:inline-block;margin-bottom:18px;text-transform:uppercase;}
 .hero h1{font-family:'Cormorant Garamond';font-size:clamp(36px,5vw,52px);line-height:0.95; font-weight:300; letter-spacing:-0.02em;}
 .hero p{opacity:0.35;margin-top:14px;font-size:12px; font-weight:200; letter-spacing:0.04em;}
 .container{max-width:820px;margin:0 auto;padding:20px 5% 80px 5%}
@@ -45,7 +41,6 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;l
 .card a{color:var(--ouro);text-decoration:none; border-bottom:1px solid rgba(238,188,108,0.2);}
 .card a:hover{border-color:var(--ouro);}
 .box{background:rgba(238,188,108,0.04);border-left:1px solid var(--ouro);padding:14px 18px;border-radius:0 10px 10px 0;margin-top:16px; font-size:12.5px; color:var(--sepia); font-weight:200;}
-
 #prismaFooter{--gold:#eebc6c;--bg:#0A0A0A;--card:#121212;--text:#F5F5F0;background:var(--bg);border-top:1px solid rgba(238,188,108,0.12);margin-top:80px}
 #prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;padding:70px 6% 0 6%}
 #prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.8fr 0.8fr 1.1fr;gap:60px;align-items:start}
@@ -57,37 +52,123 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;l
 #prismaFooter .footer-col a:hover{opacity:1;color:var(--gold);transform:translateX(4px)}
 #prismaFooter .footer-news-card{background:var(--card);border:1px solid rgba(238,188,108,0.10);border-radius:14px;padding:22px}
 #prismaFooter .footer-news-card p{opacity:0.35;font-size:12px;margin-bottom:14px;line-height:1.6;color:var(--text); font-weight:200;}
-#prismaFooter.footer-news-card input{background:#1E1E1E;border:1px solid rgba(238,188,108,0.15);color:#fff;padding:13px 14px;border-radius:10px;width:100%;font-size:13px;margin-bottom:10px;outline:none; font-weight:200;}
+#prismaFooter .footer-news-card input{background:#1E1E1E;border:1px solid rgba(238,188,108,0.15);color:#fff;padding:13px 14px;border-radius:10px;width:100%;font-size:13px;margin-bottom:10px;outline:none; font-weight:200;}
 #prismaFooter .footer-news-card button{background:var(--gold);color:#121212;border:0;padding:13px 18px;border-radius:10px;font-weight:400;width:100%;cursor:pointer;font-size:12px; letter-spacing:0.08em;}
 #prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);margin-top:60px;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:10px;opacity:0.25;color:var(--text); font-weight:200; letter-spacing:0.06em;}
-@media(max-width:1024px){#prismaFooter .footer-grid{grid-template-columns:1.2fr 1fr 1fr;gap:40px}#prismaFooter.footer-grid > div:last-child{grid-column:1/-1;max-width:400px}}
-@media(max-width:650px){#prismaFooter .footer-grid{grid-template-columns:1fr 1fr;gap:32px}#prismaFooter.footer-wrap{padding:50px 5% 0 5%}#prismaFooter.footer-grid > div:first-child{grid-column:1/-1}#prismaFooter.footer-bottom{flex-direction:column}}
+.footer-news-card{background:rgba(255,255,255,0.03);border:1px solid rgba(212,175,55,0.14);padding:14px;border-radius:10px}
+.footer-news-card p{color:#A99B85;font-size:11px;line-height:1.6;margin-bottom:10px}
+.footer-buy-btn{background:#D4AF37 !important;color:#0D0D0B !important;padding:7px 12px !important;font-size:9px !important;font-family:'Cinzel',serif;font-weight:700;letter-spacing:0.08em;border-radius:30px !important;display:inline-flex !important;width:auto !important;text-decoration:none;}
+@media(max-width:1024px){#prismaFooter .footer-grid{grid-template-columns:1.2fr 1fr 1fr;gap:40px}#prismaFooter .footer-grid > div:last-child{grid-column:1/-1;max-width:400px}}
+@media(max-width:650px){#prismaFooter .footer-grid{grid-template-columns:1fr 1fr;gap:32px}#prismaFooter .footer-wrap{padding:50px 5% 0 5%}#prismaFooter .footer-grid > div:first-child{grid-column:1/-1}#prismaFooter .footer-bottom{flex-direction:column}}
 </style>
 </head>
 <body>
-<nav class="prisma-nav" id="prismaNav">
-    <div class="prisma-logo"><span>Prisma</span> Histórico</div>
-    <div style="display:flex;align-items:center;gap:12px">
-      <div class="lang-switch">
-        <button data-lang="pt" id="btn-pt" class="active">PT</button>
-        <button data-lang="en" id="btn-en">EN</button>
-        <button data-lang="es" id="btn-es">ES</button>
-        <button data-lang="fr" id="btn-fr">FR</button>
-      </div>
-      <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+
+ <nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
     </div>
-    <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span> <span data-pt="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-       <li><a href="sobre.html"><span class="material-icons">info</span> <span data-pt="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-       <li><a href="afiliados.html"><span class="material-icons">handshake</span> AFILIADOS</a></li>
-       <li><a href="artigos.html"><span class="material-icons">article</span> ARTIGOS</a></li>
-       <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span> CURIOSIDADES</a></li>
-       <li><a href="quiz.html"><span class="material-icons">quiz</span> QUIZ</a></li>
-       <li><a href="ebook.html"><span class="material-icons">menu_book</span> E-BOOK</a></li>
-       <li><a href="loja.html"><span class="material-icons">store</span> LOJA</a></li>
-       <li><a href="turismo.html"><span class="material-icons">public</span> TURISMO COLONIAL</a></li>
-    </ul>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <ul class="prisma-menu-links">
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
+  </ul>
 </nav>
+
+
 <header class="hero">
     <span class="tag" data-i18n="tag">LGPD • GDPR • Dados seguros</span>
     <h1 data-i18n="h1">Política de Privacidade</h1>
@@ -108,7 +189,7 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;l
 <p data-i18n="c2_p1">Usamos cookies para melhorar sua experiência e lembrar preferências.</p>
 <p data-i18n="c2_p2">Este site usa <b style="font-weight:400;">Google AdSense</b>. O Google, como fornecedor terceirizado, usa cookies (como DoubleClick DART) para exibir anúncios baseados em visitas anteriores a este e outros sites.</p>
 <p data-i18n="c2_p3">Você pode desativar cookies no navegador a qualquer momento.</p>
-<p>Você também pode desativar anúncios personalizados em: <a href="https://adssettings.google.com">adssettings.google.com</a> e saber mais em: <a href="https://policies.google.com/technologies/ads">policies.google.com</a></p>
+<p data-i18n="c2_p4">Você também pode desativar anúncios personalizados em: <a href="https://adssettings.google.com">adssettings.google.com</a> e saber mais em: <a href="https://policies.google.com/technologies/ads">policies.google.com</a></p>
 </div>
 <div class="card">
 <h2 data-i18n="c3_t">3. Para que usamos?</h2>
@@ -130,116 +211,194 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;l
 </div>
 </div>
 
-
-
 <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+        <p class="footer-desc" data-pt="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to the History of Brazil. From gold mines to colonial tourism, breaking rote memorization with surgical logic." data-es="Enfoque analítico de la Historia de Brasil. De las minas de oro al turismo colonial, rompiendo la memorización con lógica quirúrgica." data-fr="Approche analytique de l'Histoire du Brésil. Des mines d'or au tourisme colonial, brisant le par cœur avec une logique chirurgicale.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
       </div>
       <div class="footer-col">
-        <h4>Navegação</h4>
-        <a href="../index.html">Início</a>
-        <a href="sobre.html">Sobre o Projeto</a>
-        <a href="artigos.html">Artigos</a>
-        <a href="curiosidades.html">Curiosidades</a>
-        <a href="quiz.html">Quiz Histórico</a>
-        <a href="turismo-colonial.html" style="color:#eebc6c!important;opacity:0.8!important">🌍 Turismo Colonial</a>
+        <h4 data-pt="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
+        <a href="../index.html" data-pt="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
+        <a href="sobre.html" data-pt="Sobre o Projeto" data-en="About" data-es="Sobre" data-fr="À propos">Sobre o Projeto</a>
+        <a href="artigos.html" data-pt="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
+        <a href="curiosidades.html" data-pt="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
+        <a href="quiz.html" data-pt="Quiz Histórico" data-en="History Quiz" data-es="Quiz Histórico" data-fr="Quiz Historique">Quiz Histórico</a>
+        <a href="turismo-colonial.html" style="color:#eebc6c!important;opacity:0.8!important" data-pt="🌍 Turismo Colonial" data-en="🌍 Colonial Tourism" data-es="🌍 Turismo Colonial" data-fr="🌍 Tourisme Colonial">🌍 Turismo Colonial</a>
       </div>
       <div class="footer-col">
-        <h4>Produtos</h4>
-        <a href="ebook.html">📘 E-book Completo</a>
-        <a href="loja.html">🛒 Loja Oficial</a>
-        <a href="afiliados.html">🤝 Afiliados</a>
-        <a href="doacao.html">💰 Doação PIX / PayPal</a>
-        <a href="privacidade.html">🔒 Privacidade</a>
-        <a href="termos.html">📄 Termos de Uso</a>
+        <h4 data-pt="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
+        <a href="ebook.html" data-pt="📘 E-book Completo" data-en="📘 Full E-book" data-es="📘 E-book Completo" data-fr="📘 E-book Complet">📘 E-book Completo</a>
+        <a href="loja.html" data-pt="🛒 Loja Oficial" data-en="🛒 Official Store" data-es="🛒 Tienda Oficial" data-fr="🛒 Boutique Officielle">🛒 Loja Oficial</a>
+        <a href="afiliados.html" data-pt="🤝 Afiliados" data-en="🤝 Affiliates" data-es="🤝 Afiliados" data-fr="🤝 Affiliés">🤝 Afiliados</a>
+        <a href="doacao.html" data-pt="💰 Doação PIX / PayPal" data-en="💰 Donate" data-es="💰 Donar" data-fr="💰 Faire un don">💰 Doação PIX / PayPal</a>
+        <a href="privacidade.html" data-pt="🔒 Privacidade" data-en="🔒 Privacy" data-es="🔒 Privacidad" data-fr="🔒 Confidentialité">🔒 Privacidade</a>
+        <a href="termos.html" data-pt="📄 Termos de Uso" data-en="📄 Terms of Use" data-es="📄 Términos de Uso" data-fr="📄 Conditions d'Utilisation">📄 Termos de Uso</a>
       </div>
-      <style>
-.footer-news-card{background:rgba(255,255,255,0.03);border:1px solid rgba(212,175,55,0.14);padding:14px;border-radius:10px}
-.footer-news-card p{color:#A99B85;font-size:11px;line-height:1.6;margin-bottom:10px}
-.footer-buy-btn{
-  background:#D4AF37 !important;
-  color:#0D0D0B !important;
-  padding:7px 12px !important;
-  font-size:9px !important;
-  font-family:'Cinzel',serif;
-  font-weight:700;
-  letter-spacing:0.08em;
-  border-radius:30px !important;
-  display:inline-flex !important;
-  width:auto !important;
-  text-decoration:none;
-}
-</style>
-
-<div class="footer-col">
-  <h4>Seja um Afiliado</h4>
-  <div class="footer-news-card">
-    <p>Se cadastre e ganhe 40% do valor do ebook em cada venda. Comissão via Hotmart.</p>
-    <a href="afiliados.html" class="footer-buy-btn">QUERO SER AFILIADO 40% →</a>
+      <div class="footer-col">
+        <h4 data-pt="Seja um Afiliado" data-en="Become an Affiliate" data-es="Sé un Afiliado" data-fr="Devenez Affilié">Seja um Afiliado</h4>
+        <div class="footer-news-card">
+          <p data-pt="Se cadastre e ganhe 40% do valor do ebook em cada venda. Comissão via Hotmart." data-en="Sign up and earn 40% of the ebook value on each sale. Commission via Hotmart." data-es="Regístrate y gana el 40% del valor del ebook en cada venta. Comisión vía Hotmart." data-fr="Inscrivez-vous et gagnez 40% de la valeur de l'ebook à chaque vente. Commission via Hotmart.">Se cadastre e ganhe 40% do valor do ebook em cada venda. Comissão via Hotmart.</p>
+          <a href="afiliados.html" class="footer-buy-btn" data-pt="QUERO SER AFILIADO 40% →" data-en="I WANT TO BE AN AFFILIATE 40% →" data-es="QUIERO SER AFILIADO 40% →" data-fr="JE VEUX ÊTRE AFFILIÉ 40% →">QUERO SER AFILIADO 40% →</a>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
+</footer>
+
 <script>
-const T={
-pt:{
-tag:"LGPD • Dados seguros",h1:"Política de Privacidade",date:"Última atualização: 04 de Agosto de 2026",
-c1_t:"1. Quais dados coletamos?",c1_p:"Coletamos apenas o necessário:",c1_l1:"<b style='font-weight:400; color:var(--sepia);'>Dados de Navegação:</b> IP, navegador, páginas acessadas, tempo de visita. Via Google Analytics, de forma anônima.",c1_l2:"<b style='font-weight:400; color:var(--sepia);'>Dados que você fornece:</b> Nome e e-mail quando entra em contato ou compra o e-book.",c1_l3:"<b style='font-weight:400; color:var(--sepia);'>Doações:</b> PIX (BR) ou PayPal (Internacional) - Não armazenamos dados bancários.",
-c2_t:"2. Uso de Cookies e Google AdSense",c2_p1:"Usamos cookies para melhorar sua experiência e lembrar preferências.",c2_p2:"Este site usa <b style='font-weight:400;'>Google AdSense</b>. O Google, como fornecedor terceirizado, usa cookies (como DoubleClick DART) para exibir anúncios baseados em visitas anteriores a este e outros sites.",c2_p3:"Você pode desativar cookies no navegador a qualquer momento.",
-c3_t:"3. Para que usamos?",c3_l1:"Melhorar conteúdo e navegação",c3_l2:"Responder dúvidas e entregar o e-book",c3_l3:"Gerar estatísticas anônimas",c3_l4:"Manter segurança contra fraudes",
-c4_t:"4. Compartilhamento",c4_p:"<b style='font-weight:400; color:var(--creme);'>Não vendemos, alugamos ou trocamos seus dados.</b> Compartilhamos apenas com Google Analytics/AdSense e Hotmart/PayPal para pagamento seguro.",c4_box:"Seu pagamento é 100% seguro na Hotmart/PayPal, não temos acesso ao seu cartão.",
-c5_t:"5. Seus Direitos - LGPD",c5_p:"Você tem direito a acesso, correção, exclusão, anonimização e portabilidade. É só enviar e-mail para <b style='font-weight:400;'>cronologia.prisma.historico@gmail.com</b> que respondemos em até 48h."
-},
-en:{
-tag:"GDPR • Secure data",h1:"Privacy Policy",date:"Last update: August 04, 2026",
-c1_t:"1. What data do we collect?",c1_p:"We collect only what is necessary:",c1_l1:"<b>Browsing Data:</b> IP, browser, pages visited. Via Google Analytics, anonymously.",c1_l2:"<b>Data you provide:</b> Name and email when you contact or buy the e-book.",c1_l3:"<b>Donations:</b> PayPal / PIX - We do not store banking data.",
-c2_t:"2. Cookies and Google AdSense",c2_p1:"We use cookies to improve your experience.",c2_p2:"This site uses <b>Google AdSense</b>. Google uses cookies to serve ads based on prior visits.",c2_p3:"You can disable cookies in your browser at any time.",
-c3_t:"3. What do we use it for?",c3_l1:"Improve content and navigation",c3_l2:"Answer questions and deliver e-book",c3_l3:"Generate anonymous statistics",c3_l4:"Maintain security",
-c4_t:"4. Sharing",c4_p:"<b>We do not sell, rent or trade your data.</b> We share only with Google Analytics/AdSense and Hotmart/PayPal.",c4_box:"Your payment is 100% secure on Hotmart/PayPal.",
-c5_t:"5. Your Rights - GDPR",c5_p:"You have rights to access, correction, deletion. Just email <b>cronologia.prisma.historico@gmail.com</b> we reply within 48h."
-},
-es:{
-tag:"RGPD • Datos seguros",h1:"Política de Privacidad",date:"Última actualización: 04 de Agosto de 2026",
-c1_t:"1. ¿Qué datos recopilamos?",c1_p:"Recopilamos solo lo necesario:",c1_l1:"<b>Datos de Navegación:</b> IP, navegador, páginas visitadas.",c1_l2:"<b>Datos que proporcionas:</b> Nombre y email.",c1_l3:"<b>Donaciones:</b> PayPal / PIX - No almacenamos datos bancarios.",
-c2_t:"2. Uso de Cookies y Google AdSense",c2_p1:"Usamos cookies para mejorar tu experiencia.",c2_p2:"Este sitio usa <b>Google AdSense</b>. Google usa cookies para mostrar anuncios.",c2_p3:"Puedes desactivar cookies en tu navegador.",
-c3_t:"3. ¿Para qué usamos?",c3_l1:"Mejorar contenido y navegación",c3_l2:"Responder dudas y entregar el e-book",c3_l3:"Generar estadísticas anónimas",c3_l4:"Mantener seguridad",
-c4_t:"4. Compartir",c4_p:"<b>No vendemos, alquilamos ni intercambiamos tus datos.</b> Compartimos solo con Google Analytics/AdSense y Hotmart/PayPal.",c4_box:"Tu pago es 100% seguro en Hotmart/PayPal.",
-c5_t:"5. Tus Derechos - RGPD",c5_p:"Tienes derecho a acceso, corrección, eliminación. Envía email a <b>cronologia.prisma.historico@gmail.com</b>."
-},
-fr:{
-tag:"RGPD • Données sécurisées",h1:"Politique de Confidentialité",date:"Dernière mise à jour: 04 Août 2026",
-c1_t:"1. Quelles données collectons-nous?",c1_p:"Nous ne collectons que le nécessaire:",c1_l1:"<b>Données de Navigation:</b> IP, navigateur, pages visitées.",c1_l2:"<b>Données que vous fournissez:</b> Nom et email.",c1_l3:"<b>Dons:</b> PayPal / PIX - Nous ne stockons pas de données bancaires.",
-c2_t:"2. Utilisation des Cookies et Google AdSense",c2_p1:"Nous utilisons des cookies pour améliorer votre expérience.",c2_p2:"Ce site utilise <b>Google AdSense</b>. Google utilise des cookies pour diffuser des annonces.",c2_p3:"Vous pouvez désactiver les cookies dans votre navigateur.",
-c3_t:"3. À quoi nous l'utilisons?",c3_l1:"Améliorer contenu et navigation",c3_l2:"Répondre aux questions et livrer l'e-book",c3_l3:"Générer statistiques anonymes",c3_l4:"Maintenir sécurité",
-c4_t:"4. Partage",c4_p:"<b>Nous ne vendons, louons ou échangeons pas vos données.</b> Nous partageons uniquement avec Google Analytics/AdSense et Hotmart/PayPal.",c4_box:"Votre paiement est 100% sécurisé sur Hotmart/PayPal.",
-c5_t:"5. Vos Droits - RGPD",c5_p:"Vous avez droit d'accès, correction, suppression. Envoyez email à <b>cronologia.prisma.historico@gmail.com</b>."
-}
+const translations = {
+  pt: {
+    tag: "LGPD • GDPR • Dados seguros",
+    h1: "Política de Privacidade",
+    date: "Última atualização: 04 de Agosto de 2026",
+    c1_t: "1. Quais dados coletamos?",
+    c1_p: "Coletamos apenas o necessário:",
+    c1_l1: "<b>Dados de Navegação:</b> IP, navegador, páginas acessadas, tempo de visita. Via Google Analytics, de forma anônima.",
+    c1_l2: "<b>Dados que você fornece:</b> Nome e e-mail quando entra em contato ou compra o e-book.",
+    c1_l3: "<b>Doações:</b> PIX (BR) ou PayPal (Internacional) - Não armazenamos dados bancários.",
+    c2_t: "2. Uso de Cookies e Google AdSense",
+    c2_p1: "Usamos cookies para melhorar sua experiência e lembrar preferências.",
+    c2_p2: "Este site usa <b>Google AdSense</b>. O Google, como fornecedor terceirizado, usa cookies (como DoubleClick DART) para exibir anúncios baseados em visitas anteriores a este e outros sites.",
+    c2_p3: "Você pode desativar cookies no navegador a qualquer momento.",
+    c2_p4: "Você também pode desativar anúncios personalizados em: <a href='https://adssettings.google.com'>adssettings.google.com</a> e saber mais em: <a href='https://policies.google.com/technologies/ads'>policies.google.com</a>",
+    c3_t: "3. Para que usamos?",
+    c3_l1: "Melhorar conteúdo e navegação",
+    c3_l2: "Responder dúvidas e entregar o e-book",
+    c3_l3: "Gerar estatísticas anônimas",
+    c3_l4: "Manter segurança contra fraudes",
+    c4_t: "4. Compartilhamento",
+    c4_p: "<b>Não vendemos, alugamos ou trocamos seus dados.</b> Compartilhamos apenas com Google Analytics/AdSense e Hotmart/PayPal para pagamento seguro.",
+    c4_box: "Seu pagamento é 100% seguro na Hotmart/PayPal, não temos acesso ao seu cartão.",
+    c5_t: "5. Seus Direitos - LGPD / GDPR",
+    c5_p: "Você tem direito a acesso, correção, exclusão, anonimização e portabilidade (LGPD Brasil e GDPR Europa). É só enviar e-mail para <b>cronologia.prisma.historico@gmail.com</b> que respondemos em até 48h."
+  },
+  en: {
+    tag: "LGPD • GDPR • Secure data",
+    h1: "Privacy Policy",
+    date: "Last update: August 04, 2026",
+    c1_t: "1. What data do we collect?",
+    c1_p: "We collect only what is necessary:",
+    c1_l1: "<b>Browsing data:[STRIPPED] IP, browser, pages visited, visit time. Via Google Analytics, anonymously.",
+    c1_l2: "<b>Data you provide:</b> Name and email when you contact us or buy the e-book.",
+    c1_l3: "<b>Donations:</b> PIX (BR) or PayPal (International) - We do not store banking data.",
+    c2_t: "2. Cookies and Google AdSense",
+    c2_p1: "We use cookies to improve your experience and remember preferences.",
+    c2_p2: "This site uses <b>Google AdSense</b>. Google, as a third-party vendor, uses cookies (such as DoubleClick DART) to show ads based on previous visits to this and other sites.",
+    c2_p3: "You can disable cookies in your browser at any time.",
+    c2_p4: "You can also disable personalized ads at: <a href='https://adssettings.google.com'>adssettings.google.com</a> and learn more at: <a href='https://policies.google.com/technologies/ads'>policies.google.com</a>",
+    c3_t: "3. What do we use it for?",
+    c3_l1: "Improve content and navigation",
+    c3_l2: "Answer questions and deliver the e-book",
+    c3_l3: "Generate anonymous statistics",
+    c3_l4: "Keep security against fraud",
+    c4_t: "4. Sharing",
+    c4_p: "<b>We do not sell, rent or trade your data.</b> We only share with Google Analytics/AdSense and Hotmart/PayPal for secure payment.",
+    c4_box: "Your payment is 100% secure on Hotmart/PayPal, we do not have access to your card.",
+    c5_t: "5. Your Rights - LGPD / GDPR",
+    c5_p: "You have the right to access, correction, deletion, anonymization and portability (LGPD Brazil and GDPR Europe). Just send an email to <b>cronologia.prisma.historico@gmail.com</b> and we will reply within 48h."
+  },
+  es: {
+    tag: "LGPD • GDPR • Datos seguros",
+    h1: "Política de Privacidad",
+    date: "Última actualización: 04 de agosto de 2026",
+    c1_t: "1. ¿Qué datos recopilamos?",
+    c1_p: "Recopilamos solo lo necesario:",
+    c1_l1: "<b>Datos de navegación:</b> IP, navegador, páginas visitadas, tiempo de visita. Vía Google Analytics, de forma anónima.",
+    c1_l2: "<b>Datos que proporcionas:</b> Nombre y correo cuando nos contactas o compras el e-book.",
+    c1_l3: "<b>Donaciones:</b> PIX (BR) o PayPal (Internacional) - No almacenamos datos bancarios.",
+    c2_t: "2. Uso de Cookies y Google AdSense",
+    c2_p1: "Usamos cookies para mejorar tu experiencia y recordar preferencias.",
+    c2_p2: "Este sitio usa <b>Google AdSense</b>. Google, como proveedor externo, usa cookies (como DoubleClick DART) para mostrar anuncios basados en visitas anteriores a este y otros sitios.",
+    c2_p3: "Puedes desactivar las cookies en el navegador en cualquier momento.",
+    c2_p4: "También puedes desactivar anuncios personalizados en: <a href='https://adssettings.google.com'>adssettings.google.com</a> y saber más en: <a href='https://policies.google.com/technologies/ads'>policies.google.com</a>",
+    c3_t: "3. ¿Para qué lo usamos?",
+    c3_l1: "Mejorar contenido y navegación",
+    c3_l2: "Responder dudas y entregar el e-book",
+    c3_l3: "Generar estadísticas anónimas",
+    c3_l4: "Mantener seguridad contra fraudes",
+    c4_t: "4. Compartir",
+    c4_p: "<b>No vendemos, alquilamos ni intercambiamos tus datos.</b> Solo compartimos con Google Analytics/AdSense y Hotmart/PayPal para pago seguro.",
+    c4_box: "Tu pago es 100% seguro en Hotmart/PayPal, no tenemos acceso a tu tarjeta.",
+    c5_t: "5. Tus Derechos - LGPD / GDPR",
+    c5_p: "Tienes derecho a acceso, corrección, eliminación, anonimización y portabilidad (LGPD Brasil y GDPR Europa). Solo envía un correo a <b>cronologia.prisma.historico@gmail.com</b> y respondemos en hasta 48h."
+  },
+  fr: {
+    tag: "LGPD • GDPR • Données sécurisées",
+    h1: "Politique de Confidentialité",
+    date: "Dernière mise à jour : 04 août 2026",
+    c1_t: "1. Quelles données collectons-nous ?",
+    c1_p: "Nous ne collectons que le nécessaire :",
+    c1_l1: "<b>Données de navigation :</b> IP, navigateur, pages visitées, temps de visite. Via Google Analytics, de manière anonyme.",
+    c1_l2: "<b>Données que vous fournissez :</b> Nom et e-mail lorsque vous nous contactez ou achetez l'e-book.",
+    c1_l3: "<b>Dons :</b> PIX (BR) ou PayPal (International) - Nous ne stockons pas de données bancaires.",
+    c2_t: "2. Utilisation des Cookies et Google AdSense",
+    c2_p1: "Nous utilisons des cookies pour améliorer votre expérience et mémoriser vos préférences.",
+    c2_p2: "Ce site utilise <b>Google AdSense</b>. Google, en tant que fournisseur tiers, utilise des cookies (comme DoubleClick DART) pour afficher des annonces basées sur vos visites précédentes sur ce site et d'autres sites.",
+    c2_p3: "Vous pouvez désactiver les cookies dans votre navigateur à tout moment.",
+    c2_p4: "Vous pouvez également désactiver les annonces personnalisées sur : <a href='https://adssettings.google.com'>adssettings.google.com</a> et en savoir plus sur : <a href='https://policies.google.com/technologies/ads'>policies.google.com</a>",
+    c3_t: "3. À quoi ça sert ?",
+    c3_l1: "Améliorer le contenu et la navigation",
+    c3_l2: "Répondre aux questions et livrer l'e-book",
+    c3_l3: "Générer des statistiques anonymes",
+    c3_l4: "Assurer la sécurité contre la fraude",
+    c4_t: "4. Partage",
+    c4_p: "<b>Nous ne vendons, ne louons ni n'échangeons vos données.</b> Nous partageons uniquement avec Google Analytics/AdSense et Hotmart/PayPal pour un paiement sécurisé.",
+    c4_box: "Votre paiement est 100% sécurisé sur Hotmart/PayPal, nous n'avons pas accès à votre carte.",
+    c5_t: "5. Vos Droits - LGPD / GDPR",
+    c5_p: "Vous avez droit à l'accès, la correction, la suppression, l'anonymisation et la portabilité (LGPD Brésil et GDPR Europe). Envoyez simplement un e-mail à <b>cronologia.prisma.historico@gmail.com</b> et nous répondrons sous 48h."
+  }
 };
-function setLang(l){
-  localStorage.setItem('prisma_lang',l);
-  localStorage.setItem('prisma-lang',l);
-  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b.dataset.lang===l));
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const k=el.getAttribute('data-i18n');
-    if(T[l][k]) el.innerHTML=T[l][k];
+
+document.addEventListener('DOMContentLoaded', () => {
+  const nav = document.getElementById('prismaNav');
+  const hamburger = document.getElementById('btnMenu');
+  const btnMap = { 'btn-pt-BR': 'pt', 'btn-en': 'en', 'btn-es': 'es', 'btn-fr': 'fr' };
+
+  function setLang(lang){
+    if(!translations[lang]) lang = 'pt';
+    try{ localStorage.setItem('lang', lang); }catch(e){}
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+
+    // 1) Sistema data-i18n (conteudo da privacidade)
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if(translations[lang] && translations[lang][key]) el.innerHTML = translations[lang][key];
+    });
+
+    // 2) Sistema data-pt / data-en / data-es / data-fr / data-pt-BR (menu e rodape)
+    document.querySelectorAll('[data-pt], [data-en], [data-es], [data-fr], [data-pt-BR]').forEach(el => {
+      const val = el.getAttribute('data-' + lang) || (lang === 'pt' ? el.getAttribute('data-pt-BR') : null) || el.getAttribute('data-pt');
+      if(val) el.innerHTML = val;
+    });
+
+    // Marca botao ativo
+    document.querySelectorAll('.lang-switch button').forEach(b => {
+      const l = btnMap[b.id] || b.dataset.lang;
+      b.classList.toggle('active', l === lang);
+    });
+  }
+
+  // Botoes de idioma - usando o ID que voce ja tem
+  document.querySelectorAll('.lang-switch button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btnMap[btn.id] || btn.dataset.lang || 'pt';
+      setLang(lang);
+    });
   });
-  document.querySelectorAll('[data-pt]').forEach(el=>{
-    const txt=el.getAttribute('data-'+l);
-    if(txt) el.textContent=txt;
-  });
-}
-const nav=document.getElementById('prismaNav');
-const btnMenu=document.getElementById('btnMenu');
-btnMenu.addEventListener('click',(e)=>{e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
-document.addEventListener('click',(e)=>{ if(nav.classList.contains('menu-aberto') &&!nav.contains(e.target)){ nav.classList.remove('menu-aberto'); document.body.style.overflow=''; }});
-document.querySelectorAll('.lang-switch button').forEach(b=> b.addEventListener('click', ()=> setLang(b.dataset.lang)));
-setLang(localStorage.getItem('prisma_lang') || localStorage.getItem('prisma-lang') || 'pt');
-document.getElementById('prismaBtn')?.addEventListener('click', ()=>{
-  const v=document.getElementById('prismaEmail').value.trim();
-  if(!v.includes('@')){ alert('Email inválido mano!'); return; }
-  alert('Salvo! 🚀'); document.getElementById('prismaEmail').value='';
+
+  // Hamburguer - usando o ID que voce ja tem
+  if(hamburger && nav){
+    hamburger.addEventListener('click', () => nav.classList.toggle('menu-aberto'));
+    nav.querySelectorAll('.prisma-menu-links a').forEach(a => {
+      a.addEventListener('click', () => nav.classList.remove('menu-aberto'));
+    });
+  }
+
+  let saved = 'pt';
+  try{ saved = localStorage.getItem('lang') || 'pt'; }catch(e){}
+  setLang(saved);
 });
 </script>
 </body>

@@ -11,20 +11,29 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{overflow-x:hidden;width:100%;background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;-webkit-font-smoothing:antialiased}
 body{padding-top:68px}
-.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:12px 4%;background:rgba(18,18,18,0.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cormorant Garamond';font-size:22px;letter-spacing:0.16em;font-weight:300}
-.prisma-logo span{color:var(--ouro)}
-.lang-switch{display:flex;gap:5px}
-.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:5px 9px;border-radius:20px;cursor:pointer;font-size:10px;min-width:34px;min-height:32px;font-weight:300}
-.lang-switch button.active{background:var(--ouro);color:#121212;font-weight:700;border-color:var(--ouro)}
-.prisma-menu-hamburguer{width:44px;height:44px;border:1px solid var(--borda);background:transparent;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border-radius:50%;cursor:pointer;z-index:10001}
-.prisma-menu-hamburguer span{width:18px;height:1px;background:var(--ouro);display:block;transition:.3s}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+:root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
+*{box-sizing:border-box}
+body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased;margin:0}
+.prisma-nav{position:fixed;top:0;left:0;width:100%;box-sizing:border-box;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
+.prisma-logo span{color:var(--ouro);font-weight:400}
+.lang-switch{display:flex;gap:6px;align-items:center;z-index:10001;margin-left:auto;margin-right:14px}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
+.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
+.prisma-menu-hamburguer{width:52px;height:52px;flex-shrink:0;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
+.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:300px;max-width:85vw;height:100dvh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:80px 18px 30px;gap:4px;transform:translateX(-105%);transition:.4s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;font-family:'Cinzel',serif}
+.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
+.prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+
+
 .prisma-data{display:block;font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.22em;color:var(--ouro);text-transform:uppercase;margin-bottom:6px}
 .container{max-width:720px;margin:auto;padding:0 4%}
 .hero{text-align:center;padding:32px 4% 10px}
@@ -62,77 +71,162 @@ body{padding-top:68px}
 .lock-open::before{content:"";position:absolute;top:-9px;left:7px;width:14px;height:12px;border:3px solid #22c55e;border-bottom:0;border-radius:9px 9px 0 0;box-sizing:border-box}
 .lock-open::after{content:"";position:absolute;top:3px;left:50%;transform:translateX(-50%);width:3px;height:5px;background:#000;border-radius:2px}
 .voce-dot{width:22px;height:22px;background:#121212;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;color:#fff;flex-shrink:0}
-#prismaFooter{background:#0A0A0A;border-top:1px solid var(--borda);margin-top:50px}
-#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;padding:36px 4% 0 4%}
-#prismaFooter .footer-grid{display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 1fr;gap:28px}
-#prismaFooter .footer-logo{font-family:'Cormorant Garamond';font-size:20px;letter-spacing:0.16em}
-#prismaFooter .footer-logo span{color:var(--ouro)}
-#prismaFooter .footer-desc{opacity:.6;font-size:11px;line-height:1.6;margin-top:10px;color:var(--sepia)}
-#prismaFooter .footer-col h4{color:var(--ouro);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:14px;font-family:'Cinzel',serif}
-#prismaFooter .footer-col a{display:block;color:#F5F5F0;opacity:.5;text-decoration:none;font-size:11px;margin-bottom:8px}
-.footer-buy-btn{background:var(--ouro)!important;color:#0D0D0B!important;padding:8px 14px!important;font-size:8px!important;font-family:'Cinzel',serif;font-weight:700!important;border-radius:30px!important;display:inline-flex!important;width:auto!important;text-decoration:none!important}
-#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);margin-top:28px;padding:14px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:8px;opacity:.4}
-@media(max-width:768px){.prisma-menu-links{width:100%;max-width:100vw}#prismaFooter .footer-grid{grid-template-columns:1fr 1fr}#prismaFooter .footer-bottom{flex-direction:column;text-align:center}body{padding-top:60px}.quiz-box{padding:14px}}
+
+
+#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,.14);padding:70px 5% 26px}
+#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;width:100%}
+#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.85fr 0.95fr 1.15fr;gap:52px}
+#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;color:#F5F5F0;line-height:.85;font-weight:300}
+#prismaFooter .footer-logo span{color:var(--ouro);display:block;font-weight:400}
+#prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia);margin-top:18px;max-width:310px;font-weight:300;opacity:.8}
+#prismaFooter .footer-col h4{font-size:10px;letter-spacing:.24em;color:var(--ouro);margin-bottom:20px;font-weight:600;text-transform:uppercase}
+#prismaFooter .footer-col a{font-size:13px;color:var(--sepia);text-decoration:none;display:block;margin-bottom:13px;font-weight:300;opacity:.75;transition:.2s}
+#prismaFooter .footer-col a:hover{color:var(--ouro);opacity:1;transform:translateX(4px)}
+#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#prismaFooter .footer-bottom span{font-size:10.5px;color:var(--sepia);opacity:.4;font-weight:300;letter-spacing:.04em}
+#prismaFooter .footer-news-card p{font-size:12.5px;line-height:1.7;color:var(--sepia);opacity:.8;font-weight:300;margin-bottom:14px}
+
+
+
 @media(max-width:480px){#prismaFooter .footer-grid{grid-template-columns:1fr;text-align:center}}
+
+
+
+
+@media(max-width:768px){.prisma-menu-links{width:100%;max-width:100vw}#prismaFooter .footer-grid{grid-template-columns:1fr 1fr}#prismaFooter .footer-bottom{flex-direction:column;text-align:center}body{padding-top:60px}.quiz-box{padding:14px}}
 </style>
 </head>
 <body>
 
-
-
-<nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
-  <div style="display:flex;align-items:center;gap:10px">
-    <div class="lang-switch">
-      <button data-lang="pt-BR" class="active">PT</button>
-      <button data-lang="en">EN</button>
-      <button data-lang="es">ES</button>
-      <button data-lang="fr">FR</button>
-    </div>
-    <button type="button" class="prisma-menu-hamburguer" id="hambBtn"><span></span><span></span><span></span></button>
+ <nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
   </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
+    </div>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span><span>INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span><span>SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span><span>AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span><span>ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span>CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span><span>QUIZ</span></a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span><span>E-BOOK</span></a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span><span>LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span><span>TURISMO COLONIAL</span></a></li>
-    <li><a href="banca.html"><span class="material-icons">gavel</span><span>BANCA</span></a></li>
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
   </ul>
 </nav>
+
 <div class="hero">
-  <h1>3 Missões → 50 Mapas Mentais</h1>
-  <p style="font-weight:700; font-size:13px; color:var(--ouro); letter-spacing:0.12em;">ZEROU, GANHOU O PDF COM 50 MAPAS</p>
+  <h1 data-pt-BR="3 Missões → 50 Mapas Mentais" data-en="3 Missions → 50 Mind Maps" data-es="3 Misiones → 50 Mapas Mentales" data-fr="3 Missions → 50 Cartes Mentales">3 Missões → 50 Mapas Mentais</h1>
+  <p data-pt-BR="ZEROU, GANHOU O PDF COM 50 MAPAS" data-en="FINISH IT, GET THE PDF WITH 50 MAPS" data-es="TERMINASTE, GANA EL PDF CON 50 MAPAS" data-fr="TERMINEZ, GAGNEZ LE PDF AVEC 50 CARTES" style="font-weight:700; font-size:13px; color:var(--ouro); letter-spacing:0.12em;">ZEROU, GANHOU O PDF COM 50 MAPAS</p>
   <div style="max-width:680px; margin:18px auto 0 auto; background: rgba(26,26,26,0.9); border:1px solid rgba(238,188,108,0.18); border-left:3px solid var(--ouro); border-radius:10px; padding:16px 18px; font-size:11.5px; line-height:1.65; color:var(--sepia); text-align:left;">
-    <p style="margin:0 0 8px 0; color:var(--creme);"><strong style="color:var(--ouro);">Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo.</strong></p>
-    <p style="margin:0 0 8px 0;">Este arquivo contém apenas uma <strong style="color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;">AMOSTRA com 50 mapas mentais</strong>, selecionados dos nossos acervos de Colônia, Império e Primeira República.</p>
-    <p style="margin:0;">O eBook completo e oficial do <strong style="color:var(--ouro);">Prisma Histórico</strong> contém <strong style="color:var(--creme);">MAIS DE 250 imagens</strong>, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos.</p>
+    <p data-pt-BR="<strong style='color:var(--ouro);'>Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo.</strong>" data-en="<strong style='color:var(--ouro);'>The mind maps in this file are mixed contents on each page, organized illustratively to preview the full eBook.</strong>" data-es="<strong style='color:var(--ouro);'>Los mapas mentales de este archivo son contenidos mezclados en cada página, organizados de forma ilustrativa para ver el eBook completo.</strong>" data-fr="<strong style='color:var(--ouro);'>Les cartes mentales de ce fichier sont des contenus mélangés sur chaque page, organisés de façon illustrative pour découvrir l'eBook complet.</strong>" style="margin:0 0 8px 0; color:var(--creme);"><strong style="color:var(--ouro);">Os mapas mentais apresentados neste arquivo são conteúdos mesclados em cada página, organizados de forma ilustrativa para observação do eBook completo.</strong></p>
+    <p data-pt-BR="Este arquivo contém apenas uma <strong style='color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;'>AMOSTRA com 50 mapas mentais</strong>, selecionados dos nossos acervos de Colônia, Império e Primeira República." data-en="This file contains only a <strong style='color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;'>SAMPLE with 50 mind maps</strong>, selected from our Colonial, Empire and First Republic collections." data-es="Este archivo contiene solo una <strong style='color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;'>MUESTRA con 50 mapas mentales</strong>, seleccionados de nuestros acervos de Colonia, Imperio y Primera República." data-fr="Ce fichier ne contient qu'un <strong style='color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;'>APERÇU avec 50 cartes mentales</strong>, sélectionnées dans nos collections Colonie, Empire et Première République." style="margin:0 0 8px 0;">Este arquivo contém apenas uma <strong style="color:var(--creme); background:rgba(238,188,108,0.12); padding:2px 6px; border-radius:4px;">AMOSTRA com 50 mapas mentais</strong>, selecionados dos nossos acervos de Colônia, Império e Primeira República.</p>
+    <p data-pt-BR="O eBook completo e oficial do <strong style='color:var(--ouro);'>Prisma Histórico</strong> contém <strong style='color:var(--creme);'>MAIS DE 250 imagens</strong>, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos." data-en="The complete official <strong style='color:var(--ouro);'>Prisma Histórico</strong> eBook contains <strong style='color:var(--creme);'>OVER 250 images</strong>, including mind maps, historical maps, timelines and exclusive infographics." data-es="El eBook completo y oficial de <strong style='color:var(--ouro);'>Prisma Histórico</strong> contiene <strong style='color:var(--creme);'>MÁS DE 250 imágenes</strong>, incluyendo mapas mentales, mapas históricos, líneas de tiempo e infografías exclusivas." data-fr="L'eBook complet et officiel <strong style='color:var(--ouro);'>Prisma Histórico</strong> contient <strong style='color:var(--creme);'>PLUS DE 250 images</strong>, dont cartes mentales, cartes historiques, frises chronologiques et infographies exclusives." style="margin:0;">O eBook completo e oficial do <strong style="color:var(--ouro);">Prisma Histórico</strong> contém <strong style="color:var(--creme);">MAIS DE 250 imagens</strong>, incluindo mapas mentais, mapas históricos, linhas do tempo e infográficos exclusivos.</p>
   </div>
   <p id="dataHoje" style="font-size:9px;opacity:.4;margin-top:14px;font-family:'Cinzel',serif;letter-spacing:0.12em"></p>
   <div class="missao-path"><div class="missao-dot ativa" id="d1">1</div><div class="missao-dot" id="d2">2</div><div class="missao-dot" id="d3">3</div></div>
   <div id="downloadHero" style="margin-top:18px;display:none">
-    <a href="https://drive.google.com/file/d/17mWJGX4UxdE6NPSNEjdyEGB5Jtk3-iVW/view?usp=sharing" download style="background:var(--ouro);color:#121212;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:11px;display:inline-flex;align-items:center;gap:6px">BAIXAR 50 MAPAS MENTAIS - PDF</a>
+    <a href="https://drive.google.com/file/d/17mWJGX4UxdE6NPSNEjdyEGB5Jtk3-iVW/view?usp=sharing" download style="background:var(--ouro);color:#121212;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:11px;display:inline-flex;align-items:center;gap:6px" data-pt-BR="BAIXAR 50 MAPAS MENTAIS - PDF" data-en="DOWNLOAD 50 MIND MAPS - PDF" data-es="DESCARGAR 50 MAPAS MENTALES - PDF" data-fr="TÉLÉCHARGER 50 CARTES MENTALES - PDF">BAIXAR 50 MAPAS MENTAIS - PDF</a>
   </div>
   <div id="ctaHero" style="margin-top:18px">
-    <a href="https://pay.hotmart.com/S107552304I" target="_blank" style="background:transparent;border:1px solid rgba(238,188,108,0.2);color:var(--ouro);padding:10px 18px;border-radius:30px;text-decoration:none;font-size:9px;font-family:'Cinzel',serif;letter-spacing:0.15em;display:inline-flex">MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90</a>
+    <a href="https://pay.hotmart.com/S107552304I" target="_blank" style="background:transparent;border:1px solid rgba(238,188,108,0.2);color:var(--ouro);padding:10px 18px;border-radius:30px;text-decoration:none;font-size:9px;font-family:'Cinzel',serif;letter-spacing:0.15em;display:inline-flex" data-pt-BR="MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90" data-en="MAPS ARE FREE WITH 15/15 → FULL E-BOOK IS PREMIUM R$69,90" data-es="MAPAS GRATIS CON 15/15 → E-BOOK COMPLETO ES PREMIUM R$69,90" data-fr="CARTES GRATUITES AVEC 15/15 → E-BOOK COMPLET PREMIUM R$69,90">MAPAS SÃO GRÁTIS COM 15/15 → E-BOOK COMPLETO É PREMIUM R$69,90</a>
   </div>
 </div>
 <div class="container">
   <div class="board-wrap">
-    <div class="board-top"><span>MAPA DO TESOURO</span><b id="boardStatus">CASA 1 / 15</b></div>
+    <div class="board-top"><span data-pt-BR="MAPA DO TESOURO" data-en="TREASURE MAP" data-es="MAPA DEL TESORO" data-fr="CARTE AU TRÉSOR">MAPA DO TESOURO</span><b id="boardStatus">CASA 1 / 15</b></div>
     <div class="board-grid" id="boardGrid"></div>
-    <div class="board-legend"><span>ABERTO = ACERTOU</span><span>TRAVADO = FALTA</span><span>VOCE ESTA AQUI</span></div>
+    <div class="board-legend"><span data-pt-BR="ABERTO = ACERTOU" data-en="OPEN = CORRECT" data-es="ABIERTO = ACIERTO" data-fr="OUVERT = CORRECT">ABERTO = ACERTOU</span><span data-pt-BR="TRAVADO = FALTA" data-en="LOCKED = MISSING" data-es="BLOQUEADO = FALTA" data-fr="VERROUILLÉ = MANQUANT">TRAVADO = FALTA</span><span data-pt-BR="VOCE ESTA AQUI" data-en="YOU ARE HERE" data-es="ESTÁS AQUÍ" data-fr="VOUS ÊTES ICI">VOCE ESTA AQUI</span></div>
   </div>
   <div class="quiz-box" id="quizBox"></div>
 </div>
-
-
-
-
 <script>
 const i18n={"pt-BR":{prox:"PRÓXIMA →",errou:"ERROU! FIM DE JOGO",acertou:"ACERTOU!"},"en":{prox:"NEXT →",errou:"WRONG! GAME OVER",acertou:"CORRECT!"},"es":{prox:"SIGUIENTE →",errou:"¡ERROR! FIN DEL JUEGO",acertou:"¡ACIERTO!"},"fr":{prox:"SUIVANT →",errou:"FAUX! GAME OVER",acertou:"CORRECT!"}};
 function shuffle(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
@@ -204,29 +298,32 @@ function render(){
 }
 function aplicarIdioma(l){
  langAtual=l; localStorage.setItem('prisma_lang',l);
- document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));
+ document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b.id.replace('btn-','')===l));
+ // Traduz o menu e o rodapé que usam data-pt-BR / data-en / etc
+ document.querySelectorAll('[data-pt-BR], [data-en], [data-es], [data-fr]').forEach(el=>{
+   const val = el.getAttribute('data-' + l) || el.getAttribute('data-pt-BR');
+   if(val) el.innerHTML = val;
+ });
  document.getElementById('dataHoje').textContent=new Date().toLocaleDateString('pt-BR',{dateStyle:'long'});
  try{document.getElementById('dataLocalizada').textContent=new Date().toLocaleDateString('pt-BR',{dateStyle:'full'});}catch(e){}
  render();
 }
-const nav=document.getElementById('prismaNav');
-document.getElementById('hambBtn').addEventListener('click',e=>{e.stopPropagation(); nav.classList.toggle('menu-aberto');});
-document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');}});
-document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>aplicarIdioma(b.dataset.lang)));
+const nav = document.getElementById('prismaNav');
+document.getElementById('btnMenu').addEventListener('click', e => { e.stopPropagation(); nav.classList.toggle('menu-aberto'); });
+document.addEventListener('click', e => { if(!nav.contains(e.target)){ nav.classList.remove('menu-aberto'); } });
+document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => aplicarIdioma(b.id.replace('btn-', ''))));
 aplicarIdioma(langAtual);
-
 </script>
-
 <section id="simulador-forense">
   <div class="sf-header">
-    <span class="sf-badge">LABORATÓRIO DE DEDUÇÃO • MÉTODO DR. WATSON</span>
-    <h2>🕵️‍♂️ Simulador de Perícia Histórica</h2>
-    <p>Clique nas <strong>pistas com lupa</strong> dentro do dossiê para eliminar as pegadinhas da banca:</p>
+    <span class="sf-badge" data-pt-BR="LABORATÓRIO DE DEDUÇÃO • MÉTODO DR. WATSON" data-en="DEDUCTION LAB • DR. WATSON METHOD" data-es="LABORATORIO DE DEDUCCIÓN • MÉTODO DR. WATSON" data-fr="LABO DE DÉDUCTION • MÉTHODE DR. WATSON">LABORATÓRIO DE DEDUÇÃO • MÉTODO DR. WATSON</span>
+    <h2 data-pt-BR="🕵️‍♂️ Simulador de Perícia Histórica" data-en="🕵️‍♂️ Historical Forensics Simulator" data-es="🕵️‍♂️ Simulador de Pericia Histórica" data-fr="🕵️‍♂️ Simulateur d'Expertise Historique">🕵️‍♂️ Simulador de Perícia Histórica</h2>
+    <p data-pt-BR="Clique nas <strong>pistas com lupa</strong> dentro do dossiê para eliminar as pegadinhas da banca:" data-en="Click the <strong>magnifying glass clues</strong> inside the dossier to eliminate the exam traps:" data-es="Haz clic en las <strong>pistas con lupa</strong> dentro del dosier para eliminar las trampas del examen:" data-fr="Cliquez sur les <strong>indices avec loupe</strong> dans le dossier pour éliminer les pièges de l'examen :">Clique nas <strong>pistas com lupa</strong> dentro do dossiê para eliminar as pegadinhas da banca:</p>
 
     <div class="sf-tabs">
-      <button class="sf-tab active" data-caso="colonia">📁 CASO 01: COLÔNIA</button>
-      <button class="sf-tab" data-caso="imperio">📁 CASO 02: IMPÉRIO</button>
-      <button class="sf-tab" data-caso="republica">📁 CASO 03: 1ª REPÚBLICA</button>
+      <button class="sf-tab active" data-caso="colonia" data-pt-BR="📁 CASO 01: COLÔNIA" data-en="📁 CASE 01: COLONY" data-es="📁 CASO 01: COLONIA" data-fr="📁 AFFAIRE 01 : COLONIE">📁 CASO 01: COLÔNIA</button>
+      <button class="sf-tab" data-caso="imperio" data-pt-BR="📁 CASO 02: IMPÉRIO" data-en="📁 CASE 02: EMPIRE" data-es="📁 CASO 02: IMPERIO" data-fr="📁 AFFAIRE 02 : EMPIRE">📁 CASO 02: IMPÉRIO</button>
+      <button class="sf-tab" data-caso="republica" data-pt-BR="📁 CASO 03: 1ª REPÚBLICA" data-en="📁 CASE 03: 1st REPUBLIC" data-es="📁 CASO 03: 1ª REPÚBLICA" data-fr="📁 AFFAIRE 03 : 1ère RÉPUBLIQUE">📁 CASO 03: 1ª REPÚBLICA</button>
     </div>
   </div>
 
@@ -236,25 +333,24 @@ aplicarIdioma(langAtual);
         <span id="sf-case-id">ARQUIVO #1763</span>
         <span id="sf-progress">Pistas: 0/3</span>
       </div>
-      <h3>📜 Cena do Crime (Enunciado)</h3>
+      <h3 data-pt-BR="📜 Cena do Crime (Enunciado)" data-en="📜 Crime Scene (Statement)" data-es="📜 Escena del Crimen (Enunciado)" data-fr="📜 Scène de Crime (Énoncé)">📜 Cena do Crime (Enunciado)</h3>
       <div class="sf-prompt" id="sf-prompt"></div>
       <div class="sf-lupa-box">
         <span class="sf-lupa-icon">🔍</span>
-        <p id="sf-mag-text">Clique nas pistas douradas acima para periciar o documento.</p>
+        <p id="sf-mag-text" data-pt-BR="Clique nas pistas douradas acima para periciar o documento." data-en="Click the golden clues above to examine the document." data-es="Haz clic en las pistas doradas de arriba para peritar el documento." data-fr="Cliquez sur les indices dorés ci-dessus pour expertiser le document.">Clique nas pistas douradas acima para periciar o documento.</p>
       </div>
     </div>
 
     <div class="sf-panel">
       <div class="sf-top">
-        <span>⚖️ SUSPEITOS (ALTERNATIVAS)</span>
-        <button id="sf-reset-btn">↻ Reiniciar</button>
+        <span data-pt-BR="⚖️ SUSPEITOS (ALTERNATIVAS)" data-en="⚖️ SUSPECTS (OPTIONS)" data-es="⚖️ SOSPECHOSOS (ALTERNATIVAS)" data-fr="⚖️ SUSPECTS (OPTIONS)">⚖️ SUSPEITOS (ALTERNATIVAS)</span>
+        <button id="sf-reset-btn" data-pt-BR="↻ Reiniciar" data-en="↻ Restart" data-es="↻ Reiniciar" data-fr="↻ Recommencer">↻ Reiniciar</button>
       </div>
       <div class="sf-options" id="sf-options-list"></div>
       <div class="sf-verdict" id="sf-verdict-banner" style="display:none;"></div>
     </div>
   </div>
 </section>
-
 <style>
 #simulador-forense {
   background: #121518;
@@ -517,12 +613,45 @@ document.getElementById("sf-reset-btn").onclick = () => iniciarCaso(casoAtual);
 iniciarCaso("colonia");
 </script>
 
-<footer id="prismaFooter"><div class="footer-wrap"><div class="footer-grid">
-<div><div class="footer-logo"><span>Prisma</span> Histórico</div><p class="footer-desc">Abordagem analítica da História do Brasil.</p></div>
-<div class="footer-col"><h4>NAVEGAR</h4><a href="../index.html">INÍCIO</a><a href="quiz.html">QUIZ</a><a href="ebook.html">E-BOOK</a></div>
-<div class="footer-col"><h4>PRODUTOS</h4><a href="ebook.html">E-book R$69,90</a><a href="loja.html">Loja Oficial</a></div>
-<div class="footer-col"><h4>AFILIADO 40%</h4><a href="afiliados.html" class="footer-buy-btn">QUERO SER AFILIADO 40% →</a></div>
-</div><div class="footer-bottom"><span>© 2026 Prisma Histórico</span><span id="dataLocalizada"></span></div></div></footer>
+
+  <footer id="prismaFooter">
+  <div class="footer-wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span>Prisma</span> Histórico</div>
+           
+      <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
+
+      
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
+        <a href="../index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
+        <a href="sobre.html" data-pt-BR="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
+        <a href="artigos.html" data-pt-BR="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
+        <a href="curiosidades.html" data-pt-BR="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
+        <a href="ebook.html">📘 E-book</a>
+        <a href="loja.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
+        <a href="afiliados.html" data-pt-BR="🤝 Afiliados 40%" data-en="🤝 Affiliates 40%">🤝 Afiliados 40%</a>
+        <a href="doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation">💰 Doação</a>
+        <a href="privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy">🔒 Privacidade</a>
+        <a href="termos.html" data-pt-BR="📄 Termos" data-en="📄 Terms">📄 Termos</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="Comprar Agora" data-en="Buy Now" data-es="Comprar Ahora" data-fr="Acheter Maintenant">Comprar Agora</h4>
+        <div class="footer-news-card">
+          <p data-pt-BR=" 250 páginas premium com mapas mentais exclusivos. Acesso imediato." data-en="250 premium pages with exclusive mind maps. Instant access." data-es="250 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="250 pages premium avec cartes exclusives. Accès immédiat.">250 páginas premium com mapas mentais exclusivos. Acesso imediato.</p>
+          <a href="ebook.html" class="footer-buy-btn" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;width:100%;margin-top:10px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada"></span></div>
+  </div>
+</footer>
 
 
 </body>
