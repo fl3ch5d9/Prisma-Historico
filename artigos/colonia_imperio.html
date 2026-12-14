@@ -94,11 +94,29 @@ body{background:#0A0A0A;color:var(--creme);font-family:'Inter',sans-serif;font-w
 </style>
 </head>
 <body>
+
+
 <div class="progress-bar" id="progress"></div>
 <nav class="prisma-nav" id="prismaNav">
-<div class="prisma-logo"><span>Prisma</span> <span data-pt-BR="Histórico" data-en="Historical" data-es="Histórico" data-fr="Historique">Histórico</span></div>
-<div style="display:flex;align-items:center;gap:12px"><div class="lang-switch"><button id="btn-pt-BR" class="active">PT</button><button id="btn-en">EN</button><button id="btn-es">ES</button><button id="btn-fr">FR</button></div><button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button></div>
-<ul class="prisma-menu-links"><li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li><li><a href="/artigos/sobre.html"><span class="material-icons">badge</span><span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span></a></li><li><a href="/artigos/artigos.html"><span class="material-icons">folder_special</span><span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span></a></li><li><a href="/artigos/colonia_imperio.html"><span class="material-icons">history_edu</span><span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span></a></li><li><a href="/artigos/relaidade.html"><span class="material-icons">analytics</span><span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span></a></li><li><a href="/artigos/curiosidades.html"><span class="material-icons">search</span><span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span></a></li><li><a href="/artigos/quiz.html"><span class="material-icons">psychology</span><span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span></a></li><li><a href="/artigos/turismo.html"><span class="material-icons">explore</span><span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span></a></li><li><a href="/artigos/ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="DOSSIÊ COMPLETO" data-en="FULL DOSSIER" data-es="DOSSIER COMPLETO" data-fr="DOSSIER COMPLET">DOSSIÊ COMPLETO</span></a></li><li><a href="/artigos/loja.html"><span class="material-icons">inventory_2</span><span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span></a></li></ul>
+  <div class="prisma-logo"><span>Prisma</span> <span data-pt-BR="Histórico" data-en="Historical" data-es="Histórico" data-fr="Historique">Histórico</span></div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch"><button id="btn-pt-BR" class="active">PT</button><button id="btn-en">EN</button><button id="btn-es">ES</button><button id="btn-fr">FR</button></div>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+  </div>
+  <ul class="prisma-menu-links">
+    <li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
+    <li><a href="/artigos/sobre.html"><span class="material-icons">badge</span><span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span></a></li>
+    <li><a href="/artigos/artigos.html"><span class="material-icons">folder_special</span><span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span></a></li>
+    <li><a href="/artigos/colonia_imperio.html"><span class="material-icons">history_edu</span><span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span></a></li>
+    <li><a href="/artigos/realidade.html"><span class="material-icons">analytics</span><span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span></a></li>
+    <li><a href="/artigos/curiosidades.html"><span class="material-icons">search</span><span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span></a></li>
+    <li><a href="/artigos/quiz.html"><span class="material-icons">psychology</span><span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span></a></li>
+    <li><a href="/artigos/turismo.html"><span class="material-icons">explore</span><span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span></a></li>
+    <li><a href="/artigos/ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span></a></li>
+    <li><a href="/artigos/loja.html"><span class="material-icons">inventory_2</span><span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span></a></li>
+    <li><a href="/artigos/afiliados.html"><span class="material-icons">handshake</span><span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span></a></li>
+    <li><a href="/artigos/doacao.html"><span class="material-icons">volunteer_activism</span><span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span></a></li>
+  </ul>
 </nav>
 
 <div class="restrita">
@@ -237,6 +255,410 @@ body{background:#0A0A0A;color:var(--creme);font-family:'Inter',sans-serif;font-w
 <section class="s-box s-evid"><span class="s-tag" data-pt-BR="🧬 02 • Evidência • A Conta" data-en="🧬 02 • Evidence • The Account" data-es="🧬 02 • Evidencia • La Cuenta" data-fr="🧬 02 • Preuve • Le Compte">🧬 02 • Evidência • A Conta</span><h3 data-pt-BR="Perdeu navios, lucrou especiarias" data-en="Lost ships, profited spices" data-es="Perdió navíos, lucró especias" data-fr="A perdu des navires, a profité des épices">Perdeu navios, lucrou especiarias</h3><p data-pt-BR="Ao chegar a Lisboa, faz-se o balanço financeiro e humano: apesar de perder mais da metade da frota, a carga de especiarias pagou toda a expedição com lucro. Watson: matemática fria — 6 navios carregados valem mais que 13 vazios. O Brasil foi achado de quebra. A Índia pagou a conta." data-en="On arriving in Lisbon, financial and human balance is made: despite losing more than half the fleet, spice cargo paid for whole expedition with profit. Watson: cold math — 6 loaded ships are worth more than 13 empty. Brazil was found as bonus. India paid the bill." data-es="Al llegar a Lisboa, se hace el balance financiero y humano: a pesar de perder más de la mitad de la flota, la carga de especias pagó toda la expedición con lucro. Watson: matemática fría — 6 navíos cargados valen más que 13 vacíos. Brasil fue hallado de yapa. La India pagó la cuenta." data-fr="En arrivant à Lisbonne, on fait le bilan financier et humain : malgré la perte de plus de la moitié de la flotte, la cargaison d'épices a payé toute l'expédition avec profit. Watson : mathématique froide — 6 navires chargés valent plus que 13 vides. Le Brésil a été trouvé en bonus. L'Inde a payé la facture.">Ao chegar a Lisboa, faz-se o balanço financeiro e humano: apesar de perder mais da metade da frota, a carga de especiarias pagou toda a expedição com lucro. Watson: matemática fria — 6 navios carregados valem mais que 13 vazios. O Brasil foi achado de quebra. A Índia pagou a conta.</p></section>
 <section class="s-box s-ver"><span class="s-tag" data-pt-BR="⚖️ Veredito Final • Santarém" data-en="⚖️ Final Verdict • Santarém" data-es="⚖️ Veredicto Final • Santarém" data-fr="⚖️ Verdict Final • Santarém">⚖️ Veredito Final • Santarém</span><h3 data-pt-BR="Cabral, o herói esquecido" data-en="Cabral, the forgotten hero" data-es="Cabral, el héroe olvidado" data-fr="Cabral, le héros oublié">Cabral, o herói esquecido</h3><p data-pt-BR="Cabral, porém, acabou afastado de grandes comandos futuros e retirou-se para suas terras em Santarém, Portugal, onde morreu anos depois. Watson encerra: ele achou o Brasil, perdeu metade da frota, trouxe lucro, e foi esquecido. Filosofia: história não premia quem faz. Premia quem conta. E quem contou foi Caminha.<br><br><b>LINHA DO TEMPO FINAL:</b> 09/03/1500 Belém → 22/04/1500 Monte Pascoal → 01/05/1500 Carta → Tempestade Cabo → Calicute → Cochim → 1501 Bezeguiche → Lisboa → Santarém.<br><b>PRÓXIMO CASO:</b> P17 — E agora? O que Portugal fez com o Brasil depois de 1501?" data-en="Cabral, however, ended up removed from future large commands and retired to his lands in Santarém, Portugal, where he died years later. Watson closes: he found Brazil, lost half the fleet, brought profit, and was forgotten. Philosophy: history does not reward who does. It rewards who tells. And who told was Caminha.<br><br><b>FINAL TIMELINE:</b> 03/09/1500 Belém → 04/22/1500 Monte Pascoal → 05/01/1500 Letter → Storm Cape → Calicut → Cochin → 1501 Bezeguiche → Lisbon → Santarém.<br><b>NEXT CASE:</b> P17 — And now? What did Portugal do with Brazil after 1501?" data-es="Cabral, sin embargo, acabó apartado de grandes mandos futuros y se retiró a sus tierras en Santarém, Portugal, donde murió años después. Watson cierra: halló Brasil, perdió la mitad de la flota, trajo lucro, y fue olvidado. Filosofía: la historia no premia a quien hace. Premia a quien cuenta. Y quien contó fue Caminha.<br><br><b>LÍNEA DE TIEMPO FINAL:</b> 09/03/1500 Belém → 22/04/1500 Monte Pascoal → 01/05/1500 Carta → Tormenta Cabo → Calicut → Cochin → 1501 Bezeguiche → Lisboa → Santarém.<br><b>PRÓXIMO CASO:</b> P17 — ¿Y ahora? ¿Qué hizo Portugal con Brasil después de 1501?" data-fr="Cabral, cependant, a fini écarté des grands commandements futurs et s'est retiré dans ses terres à Santarém, au Portugal, où il est mort des années plus tard. Watson conclut : il a trouvé le Brésil, perdu la moitié de la flotte, rapporté du profit, et a été oublié. Philosophie : l'histoire ne récompense pas celui qui fait. Elle récompense celui qui raconte. Et celui qui a raconté, c'est Caminha.<br><br><b>CHRONOLOGIE FINALE :</b> 09/03/1500 Belém → 22/04/1500 Monte Pascoal → 01/05/1500 Lettre → Tempête Cap → Calicut → Cochin → 1501 Bezeguiche → Lisbonne → Santarém.<br><b>PROCHAINE AFFAIRE :</b> P17 — Et maintenant ? Qu'a fait le Portugal du Brésil après 1501 ?">Cabral, porém, acabou afastado de grandes comandos futuros e retirou-se para suas terras em Santarém, Portugal, onde morreu anos depois. Watson encerra: ele achou o Brasil, perdeu metade da frota, trouxe lucro, e foi esquecido. Filosofia: história não premia quem faz. Premia quem conta. E quem contou foi Caminha.<br><br><b>LINHA DO TEMPO FINAL:</b> 09/03/1500 Belém → 22/04/1500 Monte Pascoal → 01/05/1500 Carta → Tempestade Cabo → Calicute → Cochim → 1501 Bezeguiche → Lisboa → Santarém.<br><b>PRÓXIMO CASO:</b> P17 — E agora? O que Portugal fez com o Brasil depois de 1501?</p></section>
 </section>
+
+
+<!-- ============ P17 - 1501 A 1530 - SHERLOCK + WATSON ============ -->
+<section class="lab">
+<div class="lab-top"><span data-pt-BR="P17 • Caso #1501-1530 • Sherlock + Watson" data-en="P17 • Case #1501-1530 • Sherlock + Watson" data-es="P17 • Caso #1501-1530 • Sherlock + Watson" data-fr="P17 • Affaire #1501-1530 • Sherlock + Watson">P17 • Caso #1501-1530 • Sherlock + Watson</span><b data-pt-BR="1501 — 1530 • 30 Anos de Mistério" data-en="1501 — 1530 • 30 Years of Mystery" data-es="1501 — 1530 • 30 Años de Misterio" data-fr="1501 — 1530 • 30 Ans de Mystère">1501 — 1530 • 30 Anos de Mistério</b></div>
+<h2 data-pt-BR="1501 A 1530: O BRASIL ABANDONADO OU ESCONDIDO?" data-en="1501 TO 1530: BRAZIL ABANDONED OR HIDDEN?" data-es="1501 A 1530: ¿BRASIL ABANDONADO O ESCONDIDO?" data-fr="1501 À 1530 : LE BRÉSIL ABANDONNÉ OU CACHÉ ?">1501 A 1530: O BRASIL ABANDONADO OU ESCONDIDO?</h2>
+<p class="lab-lead" data-pt-BR="Sherlock observa. Watson registra. 30 anos de silêncio. Portugal sumiu? Ou estava só esperando?" data-en="Sherlock observes. Watson records. 30 years of silence. Did Portugal vanish? Or was it just waiting?" data-es="Sherlock observa. Watson registra. 30 años de silencio. ¿Portugal desapareció? ¿O solo estaba esperando?" data-fr="Sherlock observe. Watson consigne. 30 ans de silence. Le Portugal a-t-il disparu ? Ou attendait-il seulement ?">Sherlock observa. Watson registra. 30 anos de silêncio. Portugal sumiu? Ou estava só esperando?</p>
+
+<!-- TÉCNICA 1 - OBSERVAÇÃO MINUCIOSA -->
+<section class="s-box s-obs"><span class="s-tag" data-pt-BR="👁️ TÉCNICA 01 • SHERLOCK • Observação Minuciosa" data-en="👁️ TECHNIQUE 01 • SHERLOCK • Minute Observation" data-es="👁️ TÉCNICA 01 • SHERLOCK • Observación Minuciosa" data-fr="👁️ TECHNIQUE 01 • SHERLOCK • Observation Minutieuse">👁️ TÉCNICA 01 • SHERLOCK • Observação Minuciosa</span><h3 data-pt-BR="O que Sherlock vê em 1501?" data-en="What does Sherlock see in 1501?" data-es="¿Qué ve Sherlock en 1501?" data-fr="Que voit Sherlock en 1501 ?">O que Sherlock vê em 1501?</h3><p data-pt-BR="Sherlock não olha o Brasil. Ele olha os DETALHES. Em 1501, antes mesmo de Cabral voltar, D. Manuel I já tinha mandado outra frota: a expedição de Gonçalo Coelho, com Américo Vespúcio a bordo. Watson anota: <b>PISTA 01</b> — Cabral encontra essa frota em Bezeguiche, na volta. <b>PISTA 02</b> — Vespúcio vai mapear a costa do Brasil de 1501 a 1502. <b>PISTA 03</b> — Ele navega até o Rio da Prata, hoje Argentina/Uruguai. Sherlock: quem manda mapear antes do primeiro voltar, já sabia que valia a pena. O Brasil não foi abandonado. Foi medido." data-en="Sherlock does not look at Brazil. He looks at DETAILS. In 1501, even before Cabral returned, D. Manuel I had already sent another fleet: Gonçalo Coelho's expedition, with Amerigo Vespucci aboard. Watson notes: <b>CLUE 01</b> — Cabral meets this fleet in Bezeguiche, on return. <b>CLUE 02</b> — Vespucci will map Brazil's coast from 1501 to 1502. <b>CLUE 03</b> — He sails to Río de la Plata, today Argentina/Uruguay. Sherlock: who sends mapping before first returns, already knew it was worth it. Brazil was not abandoned. It was measured." data-es="Sherlock no mira Brasil. Mira los DETALLES. En 1501, antes incluso de que Cabral volviera, D. Manuel I ya había mandado otra flota: la expedición de Gonçalo Coelho, con Américo Vespucio a bordo. Watson anota: <b>PISTA 01</b> — Cabral encuentra esa flota en Bezeguiche, en la vuelta. <b>PISTA 02</b> — Vespucio va a mapear la costa de Brasil de 1501 a 1502. <b>PISTA 03</b> — Navega hasta el Río de la Plata, hoy Argentina/Uruguay. Sherlock: quien manda mapear antes de que vuelva el primero, ya sabía que valía la pena. Brasil no fue abandonado. Fue medido." data-fr="Sherlock ne regarde pas le Brésil. Il regarde les DÉTAILS. En 1501, avant même le retour de Cabral, D. Manuel I avait déjà envoyé une autre flotte : l'expédition de Gonçalo Coelho, avec Amerigo Vespucci à bord. Watson note : <b>INDICE 01</b> — Cabral rencontre cette flotte à Bezeguiche, au retour. <b>INDICE 02</b> — Vespucci va cartographier la côte du Brésil de 1501 à 1502. <b>INDICE 03</b> — Il navigue jusqu'au Río de la Plata, aujourd'hui Argentine/Uruguay. Sherlock : qui envoie cartographier avant le retour du premier, savait déjà que ça valait le coup. Le Brésil n'a pas été abandonné. Il a été mesuré.">Sherlock não olha o Brasil. Ele olha os DETALHES. Em 1501, antes mesmo de Cabral voltar, D. Manuel I já tinha mandado outra frota: a expedição de Gonçalo Coelho, com Américo Vespúcio a bordo. Watson anota: <b>PISTA 01</b> — Cabral encontra essa frota em Bezeguiche, na volta. <b>PISTA 02</b> — Vespúcio vai mapear a costa do Brasil de 1501 a 1502. <b>PISTA 03</b> — Ele navega até o Rio da Prata, hoje Argentina/Uruguai. Sherlock: quem manda mapear antes do primeiro voltar, já sabia que valia a pena. O Brasil não foi abandonado. Foi medido.</p></section>
+
+<div class="mini-grid"><div class="mini"><div class="n">1501</div><b data-pt-BR="Vespúcio" data-en="Vespucci" data-es="Vespucio" data-fr="Vespucci">Vespúcio</b><span>Mapeia costa</span></div><div class="mini"><div class="n">1503</div><b>Gonçalo Coelho</b><span>2ª expedição</span></div><div class="mini"><div class="n">1504</div><b data-pt-BR="Feitorias" data-en="Factories" data-es="Factorías" data-fr="Factoreries">Feitorias</b><span>Cabo Frio • Bahia</span></div><div class="mini"><div class="n">1530</div><b>Martim Afonso</b><span>Volta pra valer</span></div></div>
+
+<!-- TÉCNICA 2 - DEDUÇÃO + PERFIL -->
+<section class="s-box s-ded"><span class="s-tag" data-pt-BR="🧠 TÉCNICA 02 • SHERLOCK • Dedução + Perfil do Suspeito" data-en="🧠 TECHNIQUE 02 • SHERLOCK • Deduction + Suspect Profile" data-es="🧠 TÉCNICA 02 • SHERLOCK • Deducción + Perfil del Sospechoso" data-fr="🧠 TECHNIQUE 02 • SHERLOCK • Déduction + Profil du Suspect">🧠 TÉCNICA 02 • SHERLOCK • Dedução + Perfil do Suspeito</span><h3 data-pt-BR="Por que Portugal 'sumiu' por 30 anos?" data-en="Why did Portugal 'vanish' for 30 years?" data-es="¿Por qué Portugal 'desapareció' por 30 años?" data-fr="Pourquoi le Portugal a-t-il « disparu » pendant 30 ans ?">Por que Portugal 'sumiu' por 30 anos?</h3><p data-pt-BR="Sherlock faz o perfil: <b>QUEM?</b> D. Manuel I. <b>MOTIVO?</b> Índia dava lucro imediato. Brasil dava pau-brasil, mas demorava. <b>MEIO?</b> Feitorias baratas, não colônia cara. Sherlock deduz: Portugal não abandonou. Ele fez ESCOLHA ECONÔMICA. A Índia pagava a conta. O Brasil ficava no modo 'segura a terra com pouco gasto'. De 1503 a 1510, Gonçalo Coelho instala feitorias em Cabo Frio, Bahia, Pernambuco. Poucos homens, muito pau-brasil. Filosofia: quem tem dois negócios, investe no que lucra agora e segura o outro com o mínimo." data-en="Sherlock profiles: <b>WHO?</b> D. Manuel I. <b>MOTIVE?</b> India gave immediate profit. Brazil gave brazilwood, but took time. <b>MEANS?</b> Cheap factories, not expensive colony. Sherlock deduces: Portugal did not abandon. It made ECONOMIC CHOICE. India paid bill. Brazil stayed in 'hold land with little cost' mode. From 1503 to 1510, Gonçalo Coelho installs factories in Cabo Frio, Bahia, Pernambuco. Few men, much brazilwood. Philosophy: who has two businesses, invests in what profits now and holds other with minimum." data-es="Sherlock hace el perfil: <b>¿QUIÉN?</b> D. Manuel I. <b>¿MOTIVO?</b> India daba lucro inmediato. Brasil daba palo brasil, pero tardaba. <b>¿MEDIO?</b> Factorías baratas, no colonia cara. Sherlock deduce: Portugal no abandonó. Hizo ELECCIÓN ECONÓMICA. India pagaba la cuenta. Brasil quedaba en modo 'asegura la tierra con poco gasto'. De 1503 a 1510, Gonçalo Coelho instala factorías en Cabo Frío, Bahía, Pernambuco. Pocos hombres, mucho palo brasil. Filosofía: quien tiene dos negocios, invierte en lo que lucra ahora y asegura el otro con lo mínimo." data-fr="Sherlock fait le profil : <b>QUI ?</b> D. Manuel I. <b>MOTIF ?</b> L'Inde donnait un profit immédiat. Le Brésil donnait du bois de brésil, mais ça prenait du temps. <b>MOYEN ?</b> Des factoreries bon marché, pas une colonie coûteuse. Sherlock déduit : le Portugal n'a pas abandonné. Il a fait un CHOIX ÉCONOMIQUE. L'Inde payait la facture. Le Brésil restait en mode « tenir la terre à peu de frais ». De 1503 à 1510, Gonçalo Coelho installe des factoreries à Cabo Frio, Bahia, Pernambouc. Peu d'hommes, beaucoup de bois de brésil. Philosophie : qui a deux affaires, investit dans ce qui rapporte maintenant et tient l'autre avec le minimum.">Sherlock faz o perfil: <b>QUEM?</b> D. Manuel I. <b>MOTIVO?</b> Índia dava lucro imediato. Brasil dava pau-brasil, mas demorava. <b>MEIO?</b> Feitorias baratas, não colônia cara. Sherlock deduz: Portugal não abandonou. Ele fez ESCOLHA ECONÔMICA. A Índia pagava a conta. O Brasil ficava no modo 'segura a terra com pouco gasto'. De 1503 a 1510, Gonçalo Coelho instala feitorias em Cabo Frio, Bahia, Pernambuco. Poucos homens, muito pau-brasil. Filosofia: quem tem dois negócios, investe no que lucra agora e segura o outro com o mínimo.</p></section>
+
+<!-- TÉCNICA 3 - CADEIA DE EVIDÊNCIAS -->
+<div class="dupla"><div class="s-box"><span class="s-tag" data-pt-BR="🔗 Cadeia • Escambo" data-en="🔗 Chain • Barter" data-es="🔗 Cadena • Trueque" data-fr="🔗 Chaîne • Troc">🔗 Cadeia • Escambo</span><h3 data-pt-BR="Pau-brasil por espelho" data-en="Brazilwood for mirror" data-es="Palo brasil por espejo" data-fr="Bois de brésil contre miroir">Pau-brasil por espelho</h3><p data-pt-BR="Portugueses trocam com indígenas: espelho, faca, machado por pau-brasil e trabalho. Watson: escambo não é amizade. É contrato sem papel." data-en="Portuguese trade with natives: mirror, knife, axe for brazilwood and work. Watson: barter is not friendship. It is contract without paper." data-es="Portugueses intercambian con indígenas: espejo, cuchillo, hacha por palo brasil y trabajo. Watson: trueque no es amistad. Es contrato sin papel." data-fr="Les Portugais échangent avec les natifs : miroir, couteau, hache contre bois de brésil et travail. Watson : le troc n'est pas l'amitié. C'est un contrat sans papier.">Portugueses trocam com indígenas: espelho, faca, machado por pau-brasil e trabalho. Watson: escambo não é amizade. É contrato sem papel.</p></div><div class="s-box"><span class="s-tag" data-pt-BR="🔗 Cadeia • Franceses" data-en="🔗 Chain • French" data-es="🔗 Cadena • Franceses" data-fr="🔗 Chaîne • Français">🔗 Cadeia • Franceses</span><h3 data-pt-BR="Corsários franceses" data-en="French corsairs" data-es="Corsarios franceses" data-fr="Corsaires français">Corsários franceses</h3><p data-pt-BR="Franceses entram no jogo. Roubam pau-brasil, fazem aliança com indígenas. Sherlock: se tem ladrão, é porque tem valor. Ninguém rouba terra inútil." data-en="French enter game. Steal brazilwood, ally with natives. Sherlock: if there is thief, there is value. No one steals useless land." data-es="Franceses entran en el juego. Roban palo brasil, hacen alianza con indígenas. Sherlock: si hay ladrón, es porque hay valor. Nadie roba tierra inútil." data-fr="Les Français entrent dans le jeu. Volent du bois de brésil, s'allient avec les natifs. Sherlock : s'il y a un voleur, c'est qu'il y a de la valeur. Personne ne vole une terre inutile.">Franceses entram no jogo. Roubam pau-brasil, fazem aliança com indígenas. Sherlock: se tem ladrão, é porque tem valor. Ninguém rouba terra inútil.</p></div></div>
+
+<!-- TÉCNICA 4 - ELIMINAÇÃO DO IMPOSSÍVEL -->
+<section class="s-box s-evid"><span class="s-tag" data-pt-BR="❌ TÉCNICA 04 • SHERLOCK • Eliminação do Impossível" data-en="❌ TECHNIQUE 04 • SHERLOCK • Elimination of Impossible" data-es="❌ TÉCNICA 04 • SHERLOCK • Eliminación de lo Imposible" data-fr="❌ TECHNIQUE 04 • SHERLOCK • Élimination de l'Impossible">❌ TÉCNICA 04 • SHERLOCK • Eliminação do Impossível</span><h3 data-pt-BR="Não foi esquecimento. Não foi preguiça. Não foi acaso." data-en="Not forgetting. Not laziness. Not chance." data-es="No fue olvido. No fue pereza. No fue azar." data-fr="Pas un oubli. Pas de la paresse. Pas du hasard.">Não foi esquecimento. Não foi preguiça. Não foi acaso.</h3><p data-pt-BR="Sherlock elimina: <b>1. ESQUECEU?</b> Não. Mandou Vespúcio mapear em 1501 e Coelho em 1503. Quem esquece, não manda mapear. <b>2. NÃO TINHA DINHEIRO?</b> Não. Índia dava lucro. Tinha dinheiro, mas investia na Índia. <b>3. NÃO SABIA ONDE ERA?</b> Não. Carta de Caminha + mapa de Vespúcio provam que sabia. <b>SOBROU O QUÊ?</b> Portugal estava em modo 'segurar com feitoria'. Até que os franceses forçaram a mão. Em 1526, franceses já saqueiam tanto que Portugal manda expedição guarda-costa de Cristóvão Jacques. Sherlock: quando o vizinho invade, você tem que trancar a porta." data-en="Sherlock eliminates: <b>1. FORGOT?</b> No. Sent Vespucci to map in 1501 and Coelho in 1503. Who forgets, does not send mapping. <b>2. NO MONEY?</b> No. India gave profit. Had money, but invested in India. <b>3. DID NOT KNOW WHERE?</b> No. Caminha letter + Vespucci map prove he knew. <b>WHAT REMAINS?</b> Portugal was in 'hold with factory' mode. Until French forced hand. In 1526, French already plunder so much that Portugal sends Cristóvão Jacques coast-guard expedition. Sherlock: when neighbor invades, you must lock door." data-es="Sherlock elimina: <b>1. ¿OLVIDÓ?</b> No. Mandó a Vespucio a mapear en 1501 y a Coelho en 1503. Quien olvida, no manda mapear. <b>2. ¿NO TENÍA DINERO?</b> No. India daba lucro. Tenía dinero, pero invertía en India. <b>3. ¿NO SABÍA DÓNDE ERA?</b> No. Carta de Caminha + mapa de Vespucio prueban que sabía. <b>¿QUÉ QUEDÓ?</b> Portugal estaba en modo 'asegurar con factoría'. Hasta que los franceses forzaron la mano. En 1526, franceses ya saquean tanto que Portugal manda expedición guardacostas de Cristóvão Jacques. Sherlock: cuando el vecino invade, tienes que cerrar la puerta." data-fr="Sherlock élimine : <b>1. OUBLIÉ ?</b> Non. A envoyé Vespucci cartographier en 1501 et Coelho en 1503. Qui oublie, n'envoie pas cartographier. <b>2. PAS D'ARGENT ?</b> Non. L'Inde donnait du profit. Il avait de l'argent, mais investissait en Inde. <b>3. NE SAVAIT PAS OÙ ?</b> Non. Lettre de Caminha + carte de Vespucci prouvent qu'il savait. <b>QUE RESTE-T-IL ?</b> Le Portugal était en mode « tenir avec factorerie ». Jusqu'à ce que les Français forcent la main. En 1526, les Français pillent tellement que le Portugal envoie l'expédition garde-côtes de Cristóvão Jacques. Sherlock : quand le voisin envahit, tu dois verrouiller la porte.">Sherlock elimina: <b>1. ESQUECEU?</b> Não. Mandou Vespúcio mapear em 1501 e Coelho em 1503. Quem esquece, não manda mapear. <b>2. NÃO TINHA DINHEIRO?</b> Não. Índia dava lucro. Tinha dinheiro, mas investia na Índia. <b>3. NÃO SABIA ONDE ERA?</b> Não. Carta de Caminha + mapa de Vespúcio provam que sabia. <b>SOBROU O QUÊ?</b> Portugal estava em modo 'segurar com feitoria'. Até que os franceses forçaram a mão. Em 1526, franceses já saqueiam tanto que Portugal manda expedição guarda-costa de Cristóvão Jacques. Sherlock: quando o vizinho invade, você tem que trancar a porta.</p></section>
+
+<!-- TÉCNICA 5 - INTERROGATÓRIO WATSON + VEREDITO -->
+<section class="s-box s-obs"><span class="s-tag" data-pt-BR="📋 TÉCNICA 05 • WATSON • Interrogatório" data-en="📋 TECHNIQUE 05 • WATSON • Interrogation" data-es="📋 TÉCNICA 05 • WATSON • Interrogatorio" data-fr="📋 TECHNIQUE 05 • WATSON • Interrogatoire">📋 TÉCNICA 05 • WATSON • Interrogatório</span><h3 data-pt-BR="Watson pergunta: e 1530?" data-en="Watson asks: and 1530?" data-es="Watson pregunta: ¿y 1530?" data-fr="Watson demande : et 1530 ?">Watson pergunta: e 1530?</h3><p data-pt-BR="Watson interroga D. João III: 'Majestade, por que só em 1530?' Resposta do laudo: em 1530, D. João III manda Martim Afonso de Sousa com 5 navios, 400 homens, para colonizar de verdade. Fundar São Vicente, combater franceses, distribuir sesmarias. Sherlock conclui: 1530 não é começo. É FIM do modo feitoria. É quando Portugal decide: 'agora o Brasil vai ser colônia, não só porto de pau-brasil'. 30 anos depois, o Brasil sai do modo espera e entra no modo posse." data-en="Watson interrogates D. João III: 'Majesty, why only in 1530?' Report answer: in 1530, D. João III sends Martim Afonso de Sousa with 5 ships, 400 men, to colonize for real. Found São Vicente, fight French, distribute sesmarias. Sherlock concludes: 1530 is not beginning. It is END of factory mode. It is when Portugal decides: 'now Brazil will be colony, not just brazilwood port'. 30 years later, Brazil leaves waiting mode and enters possession mode." data-es="Watson interroga a D. João III: 'Majestad, ¿por qué solo en 1530?' Respuesta del informe: en 1530, D. João III manda a Martim Afonso de Sousa con 5 navíos, 400 hombres, para colonizar de verdad. Fundar São Vicente, combatir franceses, distribuir sesmarías. Sherlock concluye: 1530 no es comienzo. Es FIN del modo factoría. Es cuando Portugal decide: 'ahora Brasil va a ser colonia, no solo puerto de palo brasil'. 30 años después, Brasil sale del modo espera y entra en modo posesión." data-fr="Watson interroge D. João III : « Majesté, pourquoi seulement en 1530 ? » Réponse du rapport : en 1530, D. João III envoie Martim Afonso de Sousa avec 5 navires, 400 hommes, pour coloniser pour de vrai. Fonder São Vicente, combattre les Français, distribuer les sesmarias. Sherlock conclut : 1530 n'est pas un début. C'est la FIN du mode factorerie. C'est quand le Portugal décide : « maintenant le Brésil va être colonie, pas seulement port de bois de brésil ». 30 ans plus tard, le Brésil sort du mode attente et entre en mode possession.">Watson interroga D. João III: 'Majestade, por que só em 1530?' Resposta do laudo: em 1530, D. João III manda Martim Afonso de Sousa com 5 navios, 400 homens, para colonizar de verdade. Fundar São Vicente, combater franceses, distribuir sesmarias. Sherlock conclui: 1530 não é começo. É FIM do modo feitoria. É quando Portugal decide: 'agora o Brasil vai ser colônia, não só porto de pau-brasil'. 30 anos depois, o Brasil sai do modo espera e entra no modo posse.</p></section>
+
+<section class="s-box s-ver"><span class="s-tag" data-pt-BR="⚖️ TÉCNICA 06 • WATSON • Veredito Final • 1501-1530" data-en="⚖️ TECHNIQUE 06 • WATSON • Final Verdict • 1501-1530" data-es="⚖️ TÉCNICA 06 • WATSON • Veredicto Final • 1501-1530" data-fr="⚖️ TECHNIQUE 06 • WATSON • Verdict Final • 1501-1530">⚖️ TÉCNICA 06 • WATSON • Veredito Final • 1501-1530</span><h3 data-pt-BR="Caso encerrado: Brasil não foi abandonado" data-en="Case closed: Brazil was not abandoned" data-es="Caso cerrado: Brasil no fue abandonado" data-fr="Affaire classée : le Brésil n'a pas été abandonné">Caso encerrado: Brasil não foi abandonado</h3><p data-pt-BR="<b>OBSERVAÇÃO:</b> 1501 Vespúcio mapeia.<br><b>DEDUÇÃO:</b> Portugal escolheu Índia por lucro, Brasil por espera.<br><b>ELIMINAÇÃO:</b> Não foi esquecimento, foi estratégia.<br><b>CADEIA:</b> Carta → Vespúcio → Feitoria → Pau-brasil → Franceses → Guarda-costa → 1530 Martim Afonso.<br><b>VEREDITO:</b> De 1501 a 1530, o Brasil foi segurado com feitoria e pau-brasil. Em 1530, virou colônia.<br><b>DATAS DA PROVA:</b> 1501 Vespúcio • 1503 Coelho • 1504 Feitorias • 1526 Jacques • 1530 Martim Afonso.<br><b>PRÓXIMO CASO:</b> P18 — 1530 a 1534: Martim Afonso funda São Vicente e o Brasil vira colônia de verdade." data-en="<b>OBSERVATION:</b> 1501 Vespucci maps.<br><b>DEDUCTION:</b> Portugal chose India for profit, Brazil for waiting.<br><b>ELIMINATION:</b> Not forgetting, strategy.<br><b>CHAIN:</b> Letter → Vespucci → Factory → Brazilwood → French → Coast-guard → 1530 Martim Afonso.<br><b>VERDICT:</b> From 1501 to 1530, Brazil was held with factory and brazilwood. In 1530, became colony.<br><b>EXAM DATES:</b> 1501 Vespucci • 1503 Coelho • 1504 Factories • 1526 Jacques • 1530 Martim Afonso.<br><b>NEXT CASE:</b> P18 — 1530 to 1534: Martim Afonso founds São Vicente and Brazil becomes real colony." data-es="<b>OBSERVACIÓN:</b> 1501 Vespucio mapea.<br><b>DEDUCCIÓN:</b> Portugal eligió India por lucro, Brasil por espera.<br><b>ELIMINACIÓN:</b> No fue olvido, fue estrategia.<br><b>CADENA:</b> Carta → Vespucio → Factoría → Palo brasil → Franceses → Guardacostas → 1530 Martim Afonso.<br><b>VEREDICTO:</b> De 1501 a 1530, Brasil fue asegurado con factoría y palo brasil. En 1530, se volvió colonia.<br><b>FECHAS DEL EXAMEN:</b> 1501 Vespucio • 1503 Coelho • 1504 Factorías • 1526 Jacques • 1530 Martim Afonso.<br><b>PRÓXIMO CASO:</b> P18 — 1530 a 1534: Martim Afonso funda São Vicente y Brasil se vuelve colonia de verdad." data-fr="<b>OBSERVATION :</b> 1501 Vespucci cartographie.<br><b>DÉDUCTION :</b> Le Portugal a choisi l'Inde pour le profit, le Brésil pour l'attente.<br><b>ÉLIMINATION :</b> Pas un oubli, une stratégie.<br><b>CHAÎNE :</b> Lettre → Vespucci → Factorerie → Bois de brésil → Français → Garde-côtes → 1530 Martim Afonso.<br><b>VERDICT :</b> De 1501 à 1530, le Brésil a été tenu avec factorerie et bois de brésil. En 1530, il est devenu colonie.<br><b>DATES D'EXAMEN :</b> 1501 Vespucci • 1503 Coelho • 1504 Factoreries • 1526 Jacques • 1530 Martim Afonso.<br><b>PROCHAINE AFFAIRE :</b> P18 — 1530 à 1534 : Martim Afonso fonde São Vicente et le Brésil devient vraie colonie."><b>OBSERVAÇÃO:</b> 1501 Vespúcio mapeia.<br><b>DEDUÇÃO:</b> Portugal escolheu Índia por lucro, Brasil por espera.<br><b>ELIMINAÇÃO:</b> Não foi esquecimento, foi estratégia.<br><b>CADEIA:</b> Carta → Vespúcio → Feitoria → Pau-brasil → Franceses → Guarda-costa → 1530 Martim Afonso.<br><b>VEREDITO:</b> De 1501 a 1530, o Brasil foi segurado com feitoria e pau-brasil. Em 1530, virou colônia.<br><b>DATAS DA PROVA:</b> 1501 Vespúcio • 1503 Coelho • 1504 Feitorias • 1526 Jacques • 1530 Martim Afonso.<br><b>PRÓXIMO CASO:</b> P18 — 1530 a 1534: Martim Afonso funda São Vicente e o Brasil vira colônia de verdade.</p></section>
+</section>
+
+<!-- ============ P18 - 1530 A 1534 - SÓ DR. WATSON ============ -->
+<section class="lab">
+<div class="lab-top"><span>P18 • Laudo #1530-1534 • Dr. Watson</span><b>1530 — 1534 • Começa a Colônia</b></div>
+<h2>1530 A 1534: MARTIM AFONSO FUNDA SÃO VICENTE</h2>
+<p class="lab-lead">Dr. Watson registra. Fim da espera. Começa a posse. Portugal decide colonizar de verdade.</p>
+
+<!-- IMAGEM + LAUDO LADO A LADO -->
+<div class="dupla">
+<div class="s-box s-img">
+<span class="s-tag">📸 IMAGEM • Prova Visual 01</span>
+<img src="LINK_DA_IMAGEM_AQUI" alt="Martim Afonso de Sousa chegando em São Vicente 1530" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;">
+<p style="font-size:13px;opacity:.8;">📋 <b>Legenda Watson:</b> Martim Afonso chega com 5 navios e 400 homens. Troque o LINK_DA_IMAGEM_AQUI pela tua imagem.</p>
+</div>
+<div class="s-box s-obs">
+<span class="s-tag">📋 TÉCNICA WATSON • Laudo de Chegada</span>
+<h3>O que Watson anotou em 1530?</h3>
+<p><b>DATA:</b> 1530<br><b>CHEFE:</b> Martim Afonso de Sousa<br><b>NAVIO:</b> 5 navios<br><b>HOMENS:</b> 400 homens<br><b>MISSÃO:</b> Colonizar, fundar vila, expulsar franceses<br><b>ORDEM:</b> D. João III<br><br>Watson: Não é mais feitoria. É colônia. Agora tem gente pra ficar, plantar e defender.</p>
+</div>
+</div>
+
+<!-- TABELA DO LADO - COMPARAÇÃO -->
+<div class="dupla">
+<div class="s-box">
+<span class="s-tag">📊 Tabela Watson • Antes x Depois</span>
+<h3>Pré-Colônia x Colônia</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Período</th><th style="padding:8px;text-align:left;">O que tinha?</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>1501-1530</b><br>Pré-Colônia</td><td style="padding:8px;border-bottom:1px solid #444;">Feitoria<br>Pau-brasil<br>Escambo<br>Poucos homens</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>1530-1534</b><br>Colônia</td><td style="padding:8px;border-bottom:1px solid #444;">Vila<br>Sesmaria<br>Cana-de-açúcar<br>400 homens</td></tr>
+</table>
+<p style="font-size:13px;margin-top:8px;">Watson: Antes segurava. Agora ocupa.</p>
+</div>
+<div class="s-box">
+<span class="s-tag">📸 IMAGEM • Prova Visual 02</span>
+<img src="LINK_DA_IMAGEM_AQUI_2" alt="São Vicente primeira vila 1532" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;">
+<p style="font-size:13px;opacity:.8;">📋 <b>Legenda Watson:</b> São Vicente, 1532. Primeira vila do Brasil. Troque o LINK_DA_IMAGEM_AQUI_2.</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;">
+<tr style="background:#1a1a1a;"><th style="padding:6px;text-align:left;">Ano</th><th style="padding:6px;text-align:left;">Feito</th></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">1530</td><td style="padding:6px;border-bottom:1px solid #444;">Martim Afonso chega</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">1532</td><td style="padding:6px;border-bottom:1px solid #444;">Funda São Vicente</td></tr>
+<tr><td style="padding:6px;">1534</td><td style="padding:6px;">Capitanias criadas</td></tr>
+</table>
+</div>
+</div>
+
+<!-- 3 TABELAS LADO A LADO - SESMARIA / CANA / FRANCES -->
+<div class="mini-grid" style="grid-template-columns:1fr 1fr 1fr;">
+<div class="s-box" style="padding:14px;">
+<span class="s-tag">📋 Watson • Sesmaria</span>
+<h3>Terra pra quem?</h3>
+<table style="width:100%;font-size:13px;border-collapse:collapse;">
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>O que é?</b></td><td style="padding:6px;border-bottom:1px solid #444;">Lote de terra doado</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Pra quem?</b></td><td style="padding:6px;border-bottom:1px solid #444;">Colono português</td></tr>
+<tr><td style="padding:6px;"><b>Pra quê?</b></td><td style="padding:6px;">Plantar e morar</td></tr>
+</table>
+</div>
+<div class="s-box" style="padding:14px;">
+<span class="s-tag">📋 Watson • Cana</span>
+<h3>Por que cana?</h3>
+<table style="width:100%;font-size:13px;border-collapse:collapse;">
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Valor</b></td><td style="padding:6px;border-bottom:1px solid #444;">Açúcar valia ouro na Europa</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Clima</b></td><td style="padding:6px;border-bottom:1px solid #444;">Nordeste perfeito</td></tr>
+<tr><td style="padding:6px;"><b>Mão de obra</b></td><td style="padding:6px;">Indígena depois africana</td></tr>
+</table>
+</div>
+<div class="s-box" style="padding:14px;">
+<span class="s-tag">📋 Watson • Franceses</span>
+<h3>E os franceses?</h3>
+<table style="width:100%;font-size:13px;border-collapse:collapse;">
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Faziam</b></td><td style="padding:6px;border-bottom:1px solid #444;">Roubavam pau-brasil</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Martim</b></td><td style="padding:6px;border-bottom:1px solid #444;">Expulsa e prende</td></tr>
+<tr><td style="padding:6px;"><b>Resultado</b></td><td style="padding:6px;">Costa limpa</td></tr>
+</table>
+</div>
+</div>
+
+<!-- IMAGEM GRANDE + INTERROGATÓRIO WATSON -->
+<section class="s-box s-evid">
+<span class="s-tag">📋 TÉCNICA WATSON • Interrogatório</span>
+<h3>Watson pergunta: Por que São Vicente?</h3>
+<img src="LINK_DA_IMAGEM_AQUI_3" alt="Mapa São Vicente 1532" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:10px 0;">
+<p><b>PERGUNTA WATSON:</b> "Por que fundar em São Vicente e não na Bahia?"<br><b>RESPOSTA DO LAUDO:</b> São Vicente era mais ao sul, perto do Rio da Prata, protegia a fronteira com a Espanha. Era ponto estratégico. Além disso, tinha porto bom e terra pra plantar.<br><br><b>Watson anota:</b> São Vicente não foi escolhida por acaso. Foi escolhida por estratégia. Fica no litoral de São Paulo, hoje.</p>
+</section>
+
+<!-- VEREDITO WATSON COM TABELA FINAL -->
+<section class="s-box s-ver">
+<span class="s-tag">⚖️ WATSON • Veredito Final • 1530-1534</span>
+<h3>Caso encerrado: Brasil virou colônia</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Laudo</th><th style="padding:8px;text-align:left;">Prova</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Chegada</b></td><td style="padding:8px;border-bottom:1px solid #444;">1530 - Martim Afonso - 400 homens</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Fundação</b></td><td style="padding:8px;border-bottom:1px solid #444;">1532 - São Vicente - 1ª vila</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Economia</b></td><td style="padding:8px;border-bottom:1px solid #444;">Sesmaria + Cana-de-açúcar</td></tr>
+<tr><td style="padding:8px;"><b>Próximo</b></td><td style="padding:8px;">1534 - Capitanias Hereditárias</td></tr>
+</table>
+<p><b>DATAS DA PROVA:</b> 1530 Martim Afonso • 1532 São Vicente • 1534 Capitanias<br><b>PRÓXIMO LAUDO:</b> P19 — 1534 a 1549: Capitanias Hereditárias - deu certo ou deu errado?</p>
+</section>
+</section>
+
+
+
+<!-- ============ P19 - 1534 A 1549 - SÓ DR. WATSON ============ -->
+<section class="lab">
+<div class="lab-top"><span>P19 • Laudo #1534-1549 • Dr. Watson</span><b>1534 — 1549 • Capitanias Hereditárias</b></div>
+<h2>1534 A 1549: CAPITANIAS HEREDITÁRIAS - DEU CERTO OU DEU ERRADO?</h2>
+<p class="lab-lead">Dr. Watson registra. Portugal divide o Brasil em 15 pedaços. Dá pra 12 donatários. Será que funciona?</p>
+
+<!-- IMAGEM + LAUDO LADO A LADO -->
+<div class="dupla">
+<div class="s-box s-img">
+<span class="s-tag">📸 IMAGEM • Prova Visual 01</span>
+<img src="LINK_DA_IMAGEM_AQUI" alt="Mapa Capitanias Hereditárias 1534" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;">
+<p style="font-size:13px;opacity:.8;">📋 <b>Legenda Watson:</b> Mapa das 15 capitanias. Troque o LINK_DA_IMAGEM_AQUI pela tua imagem do mapa.</p>
+</div>
+<div class="s-box s-obs">
+<span class="s-tag">📋 TÉCNICA WATSON • Laudo Inicial</span>
+<h3>O que Watson anotou em 1534?</h3>
+<p><b>DATA:</b> 1534<br><b>REI:</b> D. João III<br><b>DIVISÃO:</b> 15 capitanias<br><b>DONATÁRIOS:</b> 12 homens<br><b>SISTEMA:</b> Hereditário - passa de pai pra filho<br><br><b>Watson:</b> Portugal não tinha dinheiro pra colonizar tudo. Então terceirizou. Deu a terra pra rico cuidar. Se der lucro, o rei ganha. Se der prejuízo, o prejuízo é do donatário.</p>
+</div>
+</div>
+
+<!-- TABELA GRANDE - TODAS AS CAPITANIAS -->
+<section class="s-box">
+<span class="s-tag">📊 Tabela Watson • As 15 Capitanias</span>
+<h3>Quem ficou com o quê?</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Capitania</th><th style="padding:8px;text-align:left;">Donatário</th><th style="padding:8px;text-align:left;">Deu certo?</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Maranhão</td><td style="padding:8px;border-bottom:1px solid #444;">João de Barros</td><td style="padding:8px;border-bottom:1px solid #444;">❌ Falhou</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Ceará</td><td style="padding:8px;border-bottom:1px solid #444;">Antônio Cardoso</td><td style="padding:8px;border-bottom:1px solid #444;">❌ Falhou</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Rio Grande</td><td style="padding:8px;border-bottom:1px solid #444;">João de Barros</td><td style="padding:8px;border-bottom:1px solid #444;">❌ Falhou</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Itamaracá</td><td style="padding:8px;border-bottom:1px solid #444;">Pero Lopes</td><td style="padding:8px;border-bottom:1px solid #444;">⚠️ Meio</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Pernambuco</td><td style="padding:8px;border-bottom:1px solid #444;">Duarte Coelho</td><td style="padding:8px;border-bottom:1px solid #444;">✅ SUCESSO</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Bahia</td><td style="padding:8px;border-bottom:1px solid #444;">Francisco Coutinho</td><td style="padding:8px;border-bottom:1px solid #444;">❌ Falhou</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Ilhéus</td><td style="padding:8px;border-bottom:1px solid #444;">Jorge Figueiredo</td><td style="padding:8px;border-bottom:1px solid #444;">⚠️ Meio</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Porto Seguro</td><td style="padding:8px;border-bottom:1px solid #444;">Pero do Campo</td><td style="padding:8px;border-bottom:1px solid #444;">⚠️ Meio</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Espírito Santo</td><td style="padding:8px;border-bottom:1px solid #444;">Vasco Coutinho</td><td style="padding:8px;border-bottom:1px solid #444;">⚠️ Meio</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">São Tomé</td><td style="padding:8px;border-bottom:1px solid #444;">Pero de Góis</td><td style="padding:8px;border-bottom:1px solid #444;">❌ Falhou</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">São Vicente</td><td style="padding:8px;border-bottom:1px solid #444;">Martim Afonso</td><td style="padding:8px;border-bottom:1px solid #444;">✅ SUCESSO</td></tr>
+<tr><td style="padding:8px;">Santo Amaro</td><td style="padding:8px;">Pero Lopes</td><td style="padding:8px;">⚠️ Meio</td></tr>
+</table>
+<p style="font-size:13px;margin-top:8px;">📋 <b>Resumo Watson:</b> De 15 capitanias, só 2 deram certo de verdade: Pernambuco e São Vicente. O resto falhou ou ficou no meio.</p>
+</section>
+
+<!-- 2 IMAGENS LADO A LADO + 2 TABELAS -->
+<div class="dupla">
+<div class="s-box">
+<span class="s-tag">📸 IMAGEM • Prova Visual 02 • Sucesso</span>
+<img src="LINK_DA_IMAGEM_AQUI_2" alt="Pernambuco Duarte Coelho sucesso" style="width:100%;border-radius:12px;border:2px solid #00FF7F;margin:8px 0;">
+<p style="font-size:13px;"><b>Legenda Watson:</b> Pernambuco - Duarte Coelho. Troque LINK_DA_IMAGEM_AQUI_2.</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;">
+<tr style="background:#00FF7F;color:#000;"><th style="padding:6px;text-align:left;">Por que deu certo?</th></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">✅ Donatário veio morar aqui</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">✅ Cana-de-açúcar bombou</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">✅ Fez aliança com indígenas</td></tr>
+<tr><td style="padding:6px;">✅ Investiu dinheiro próprio</td></tr>
+</table>
+</div>
+<div class="s-box">
+<span class="s-tag">📸 IMAGEM • Prova Visual 03 • Fracasso</span>
+<img src="LINK_DA_IMAGEM_AQUI_3" alt="Bahia Francisco Coutinho fracasso" style="width:100%;border-radius:12px;border:2px solid #FF4444;margin:8px 0;">
+<p style="font-size:13px;"><b>Legenda Watson:</b> Bahia - Francisco Coutinho. Troque LINK_DA_IMAGEM_AQUI_3.</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;">
+<tr style="background:#FF4444;color:#fff;"><th style="padding:6px;text-align:left;">Por que deu errado?</th></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">❌ Donatário não veio, ficou em Portugal</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">❌ Sem dinheiro pra investir</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;">❌ Briga com indígenas</td></tr>
+<tr><td style="padding:6px;">❌ Terra muito grande pra cuidar</td></tr>
+</table>
+</div>
+</div>
+
+<!-- DIREITOS E DEVERES - 2 TABELAS LADO A LADO -->
+<div class="dupla">
+<div class="s-box">
+<span class="s-tag">📋 Watson • Direitos do Donatário</span>
+<h3>O que ele PODIA fazer?</h3>
+<table style="width:100%;font-size:14px;border-collapse:collapse;">
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✔️ Fundar vilas</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✔️ Doar sesmarias</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✔️ Cobrar impostos</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✔️ Criar justiça local</td></tr>
+<tr><td style="padding:8px;">✔️ Escravizar indígenas*</td></tr>
+</table>
+</div>
+<div class="s-box">
+<span class="s-tag">📋 Watson • Deveres do Donatário</span>
+<h3>O que ele TINHA que fazer?</h3>
+<table style="width:100%;font-size:14px;border-collapse:collapse;">
+<tr><td style="padding:8px;border-bottom:1px solid #444;">📌 Defender a terra</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">📌 Povoar com colonos</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">📌 Pagar dízimo pro rei</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">📌 Não vender a capitania</td></tr>
+<tr><td style="padding:8px;">📌 Seguir leis de Portugal</td></tr>
+</table>
+</div>
+</div>
+
+<!-- INTERROGATÓRIO WATSON + IMAGEM GRANDE -->
+<section class="s-box s-evid">
+<span class="s-tag">📋 TÉCNICA WATSON • Interrogatório</span>
+<h3>Watson pergunta: Por que só 2 deram certo?</h3>
+<img src="LINK_DA_IMAGEM_AQUI_4" alt="Mapa capitanias sucesso e fracasso" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:10px 0;">
+<p><b>PERGUNTA WATSON:</b> "Se o sistema era bom, por que 13 falharam?"<br><b>RESPOSTA DO LAUDO:</b> Porque o Brasil é gigante. Sem estrada, sem comunicação, sem ajuda do rei. Donatário ficava sozinho. Se não tinha dinheiro e não vinha morar, já era. Pernambuco e São Vicente deram certo porque o donatário investiu, morou aqui e plantou cana.<br><br><b>Watson anota:</b> Sistema bom no papel, ruim na prática sem apoio.</p>
+</section>
+
+<!-- VEREDITO WATSON COM TABELA FINAL -->
+<section class="s-box s-ver">
+<span class="s-tag">⚖️ WATSON • Veredito Final • 1534-1549</span>
+<h3>Caso encerrado: Capitanias falharam, mas deixaram herança</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Laudo</th><th style="padding:8px;text-align:left;">Prova</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Sucesso</b></td><td style="padding:8px;border-bottom:1px solid #444;">2 de 15: Pernambuco + São Vicente</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Fracasso</b></td><td style="padding:8px;border-bottom:1px solid #444;">13 falharam: sem dinheiro, sem gente, briga com indígena</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Herança</b></td><td style="padding:8px;border-bottom:1px solid #444;">Sesmaria, cana, vilas, divisão do Brasil</td></tr>
+<tr><td style="padding:8px;"><b>Próximo</b></td><td style="padding:8px;">1549 - Governo-Geral: Rei volta a mandar</td></tr>
+</table>
+<p><b>DATAS DA PROVA:</b> 1534 Capitanias criadas • 1535-1549 Falências • 1549 Governo-Geral<br><b>PRÓXIMO LAUDO:</b> P20 — 1549: Tomé de Sousa funda Salvador e o rei assume o Brasil.</p>
+</section>
+</section>
+
+<!-- ============ P20 - 1549 - INVESTIGADOR ANALÍTICO ============ -->
+<section class="lab">
+<div class="lab-top"><span>P20 • Dossiê #1549 • Investigador Analítico</span><b>1549 • Governo-Geral • O Rei Volta</b></div>
+<h2>1549: TOMÉ DE SOUSA FUNDA SALVADOR - O REI ASSUME O BRASIL</h2>
+<p class="lab-lead">15 capitanias. 13 falharam. O rei percebeu que terceirizar o Brasil foi um erro. Agora ele volta. Mas volta como salvador... ou como dono?</p>
+
+<!-- SUSPENSE + IMAGEM -->
+<div class="dupla">
+<div class="s-box s-img">
+<span class="s-tag">📸 IMAGEM • Prova Visual 01 • Chegada</span>
+<img src="LINK_DA_IMAGEM_AQUI" alt="Tomé de Sousa chegando Salvador 1549" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;">
+<p style="font-size:13px;opacity:.8;">🔍 <b>Legenda do Investigador:</b> 29 de março de 1549. 3 naus, 3 caravelas, 600 homens, 400 degredados. Troque LINK_DA_IMAGEM_AQUI.</p>
+</div>
+<div class="s-box s-obs">
+<span class="s-tag">🕵️ INVESTIGADOR ANALÍTICO • Suspense 01</span>
+<h3>O que ninguém te contou sobre 1549?</h3>
+<p><b>DATA:</b> 29/03/1549<br><b>CHEFE:</b> Tomé de Sousa - 1º Governador-Geral<br><b>MISSÃO SECRETA:</b> Salvar o Brasil ou controlar o Brasil?<br><br>O Investigador Analítico abre o dossiê: Portugal não veio salvar. Veio <b>CENTRALIZAR</b>. Depois de 15 capitanias falharem, o rei entendeu: se deixar na mão de particular, perde o Brasil. Então ele cria o Governo-Geral. Salvador vira capital. Mas... quem ganha com isso? O Brasil ou Portugal?</p>
+</div>
+</div>
+
+<!-- TABELA - ANTES X DEPOIS -->
+<section class="s-box">
+<span class="s-tag">📊 Tabela do Investigador • Capitanias x Governo-Geral</span>
+<h3>O que mudou em 1549?</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Antes - Capitanias</th><th style="padding:8px;text-align:left;">Depois - Governo-Geral</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Cada um por si<br>15 donatários mandavam</td><td style="padding:8px;border-bottom:1px solid #444;">Um só manda<br>Governador-Geral manda em todos</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Sem capital<br>Sem centro</td><td style="padding:8px;border-bottom:1px solid #444;">Salvador vira capital<br>Centro do poder</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">Sem justiça central<br>Sem exército</td><td style="padding:8px;border-bottom:1px solid #444;">Ouvidor-Mor + Provedor-Mor<br>Capitão-Mor + Justiça</td></tr>
+<tr><td style="padding:8px;">Rei longe<br>Donatário sozinho</td><td style="padding:8px;">Rei perto<br>Estado presente</td></tr>
+</table>
+</section>
+
+<!-- EQUIPE DE TOMÉ + TABELA LADO A LADO COM IMAGEM -->
+<div class="dupla">
+<div class="s-box">
+<span class="s-tag">📋 Equipe de Tomé de Sousa</span>
+<h3>Quem veio com ele?</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<tr style="background:#1a1a1a;"><th style="padding:8px;text-align:left;">Cargo</th><th style="padding:8px;text-align:left;">Quem?</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Governador</b></td><td style="padding:8px;border-bottom:1px solid #444;">Tomé de Sousa</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Ouvidor-Mor</b></td><td style="padding:8px;border-bottom:1px solid #444;">Pero Borges - Justiça</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Provedor-Mor</b></td><td style="padding:8px;border-bottom:1px solid #444;">Antônio Cardoso - Dinheiro</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Capitão-Mor</b></td><td style="padding:8px;border-bottom:1px solid #444;">Pero de Góis - Defesa</td></tr>
+<tr><td style="padding:8px;"><b>Jesuítas</b></td><td style="padding:8px;">Manuel da Nóbrega - Igreja</td></tr>
+</table>
+<p style="font-size:13px;margin-top:8px;">🔍 Investigador: Não veio só um homem. Veio um ESTADO inteiro.</p>
+</div>
+<div class="s-box">
+<span class="s-tag">📸 IMAGEM • Prova Visual 02 • Salvador</span>
+<img src="LINK_DA_IMAGEM_AQUI_2" alt="Salvador 1549 fundação" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;">
+<p style="font-size:13px;"><b>Legenda:</b> Salvador, 1549. Primeira capital do Brasil. Troque LINK_DA_IMAGEM_AQUI_2.</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;">
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Fundação</b></td><td style="padding:6px;border-bottom:1px solid #444;">29/03/1549</td></tr>
+<tr><td style="padding:6px;border-bottom:1px solid #444;"><b>Nome</b></td><td style="padding:6px;border-bottom:1px solid #444;">São Salvador da Bahia</td></tr>
+<tr><td style="padding:6px;"><b>Função</b></td><td style="padding:6px;">Capital até 1763</td></tr>
+</table>
+</div>
+</div>
+
+<!-- CRÍTICA FILOSÓFICA + REFLEXÃO HISTORIADOR -->
+<section class="s-box s-evid">
+<span class="s-tag">🧠 CRÍTICA FILOSÓFICA • Reflexão do Historiador</span>
+<h3>Salvador foi fundada para salvar o Brasil... ou para salvar Portugal?</h3>
+<img src="LINK_DA_IMAGEM_AQUI_3" alt="Reflexão filosófica Salvador" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:10px 0;">
+<p><b>O INVESTIGADOR ANALÍTICO PARA E PENSA:</b><br><br>
+Pensa comigo, leitor. Em 1534, Portugal dividiu o Brasil e entregou pra 12 homens ricos. Deu errado. Em 1549, Portugal volta e diz: "Agora eu assumo". Parece herói, né? Mas o historiador desconfia de herói.<br><br>
+<b>1. QUEM SALVOU QUEM?</b> Tomé de Sousa trouxe 600 homens, mas trouxe também imposto, justiça do rei, e jesuítas. Ele não trouxe liberdade. Trouxe ordem. Ordem de quem? De Portugal.<br><br>
+<b>2. O PREÇO DA ORDEM:</b> Para ter capital, Salvador precisou de mão de obra. Quem construiu Salvador? Indígenas e africanos escravizados. A cidade mais bonita do Brasil nasceu do trabalho forçado. Será que a gente pode chamar isso de "salvação" sem falar do preço?<br><br>
+<b>3. A PERGUNTA QUE FICA:</b> Se as capitanias deram errado porque o rei estava longe, o Governo-Geral deu certo porque o rei ficou perto... ou porque o rei ficou mais forte? Centralizar é governar ou é controlar?<br><br>
+<b>REFLEXÃO FINAL:</b> A história não é conto de fadas. 1549 não é o bem vencendo o mal. É o Estado vencendo o particular. E quando o Estado vence, quem perde? Pensa nisso. O Brasil começou a ser Brasil em 1549. Mas começou a ser de quem?</p>
+</section>
+
+<!-- SUSPENSE FINAL + TABELA VEREDITO -->
+<section class="s-box s-ver">
+<span class="s-tag">⚠️ SUSPENSE • O que vem depois?</span>
+<h3>O Investigador deixa um enigma...</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;">
+<tr style="background:#FFD700;color:#000;"><th style="padding:8px;text-align:left;">Dossiê</th><th style="padding:8px;text-align:left;">Prova</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Chegada</b></td><td style="padding:8px;border-bottom:1px solid #444;">1549 - Tomé de Sousa - Salvador fundada</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Governo</b></td><td style="padding:8px;border-bottom:1px solid #444;">Centralizado - Rei manda, Salvador obedece</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;"><b>Herança</b></td><td style="padding:8px;border-bottom:1px solid #444;">Capital, jesuítas, cana, escravidão</td></tr>
+<tr><td style="padding:8px;"><b>Enigma</b></td><td style="padding:8px;">Se o rei salvou o Brasil... por que o Brasil precisou ser salvo do próprio rei 273 anos depois, em 1822?</td></tr>
+</table>
+<p><b>DATAS DA PROVA:</b> 1549 Tomé de Sousa • 1549 Salvador • 1553 Duarte da Costa • 1558 Mem de Sá<br><br>
+<b>🔥 PRÓXIMO DOSSIÊ:</b> P21 — Os Jesuítas chegam. Eles vieram para catequizar... ou para dominar? O Investigador Analítico vai abrir o arquivo secreto da Igreja. Você não vai acreditar no que vai encontrar...<br><br>
+<b>👉 CONTINUA...</b></p>
+</section>
+</section>
+
+<!-- ============ SECTION SUSPENSE - CONTINUA... COMPRE PARA DESBLOQUEAR ============ -->
+
+<section class="lab" style="border:2px solid #704214;position:relative;overflow:hidden;">
+
+<div class="lab-top"><span>🔒 DOSSIÊ BLOQUEADO • P21 • Investigador Analítico</span><b>⚠️ ALERTA: Você está no limite...</b></div>
+<h2 style="text-align:center;font-size:28px;line-height:1.2;">VOCÊ CHEGOU ATÉ AQUI...<br>AGORA NÃO PODE PARAR.</h2>
+<p class="lab-lead" style="text-align:center;">Você desvendou Cabral. Desvendou a Carta. Desvendou as Capitanias. Desvendou 1549.<br>Mas o Investigador Analítico acabou de abrir o arquivo mais perigoso de todos...</p>
+
+<!-- IMAGEM BORRADA / SUSPENSE -->
+<div class="dupla">
+<div class="s-box s-img" style="text-align:center;">
+<span class="s-tag">📸 IMAGEM • Arquivo Secreto P21 - BORRADO</span>
+<img src="LINK_DA_IMAGEM_AQUI" alt="Arquivo secreto bloqueado" style="width:100%;border-radius:12px;border:2px solid #FFD700;margin:8px 0;filter:blur(8px);">
+<p style="font-size:13px;opacity:.8;">🔒 <b>Imagem bloqueada.</b> Desbloqueie para ver o que os Jesuítas realmente fizeram.</p>
+</div>
+<div class="s-box s-obs">
+<span class="s-tag">🕵️ INVESTIGADOR ANALÍTICO • Último recado</span>
+<h3>Eu não posso te contar aqui...</h3>
+<p>Leitor, se eu te contar o que vem no P21, eu estrago tudo.<br><br>Mas eu te faço 3 perguntas:<br><br>
+<b>1.</b> Por que os Jesuítas vieram junto com Tomé de Sousa em 1549?<br>
+<b>2.</b> Por que eles foram expulsos do Brasil 210 anos depois?<br>
+<b>3.</b> O que eles esconderam nos arquivos de Salvador?<br><br>
+<b>Se você não souber responder, você precisa do P21.</b><br>E o P21 não está aqui. Está no e-book completo.</p>
+</div>
+</div>
+
+<!-- TABELA - O QUE VOCÊ JÁ LEU X O QUE FALTA -->
+<section class="s-box">
+<span class="s-tag">📊 O que você já desvendou x O que ainda falta</span>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<tr style="background:#00FF7F;color:#000;"><th style="padding:8px;text-align:left;">✅ VOCÊ JÁ DESVENDOU - GRÁTIS</th><th style="padding:8px;text-align:left;">🔒 FALTA DESVENDAR - E-BOOK COMPLETO</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✅ P05 - Cabral chega</td><td style="padding:8px;border-bottom:1px solid #444;">🔒 P21 - Jesuítas: catequizar ou dominar?</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✅ P17 - 1501 a 1530 Pré-Colônia</td><td style="padding:8px;border-bottom:1px solid #444;">🔒 P22 - Escravidão: o preço de Salvador</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✅ P18 - São Vicente 1530</td><td style="padding:8px;border-bottom:1px solid #444;">🔒 P23 - Invasões francesas e holandesas</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #444;">✅ P19 - Capitanias falham</td><td style="padding:8px;border-bottom:1px solid #444;">🔒 P24 - Ouro, Minas e a revolta</td></tr>
+<tr><td style="padding:8px;">✅ P20 - Salvador 1549</td><td style="padding:8px;">🔒 P25 até P40 - Independência, Império, República...</td></tr>
+</table>
+<p style="text-align:center;font-size:13px;margin-top:8px;">Você leu 20% da história. Faltam 80% dos segredos.</p>
+</section>
+
+<!-- CRÍTICA FILOSÓFICA + CTA -->
+<section class="s-box s-evid" style="text-align:center;">
+<span class="s-tag">🧠 REFLEXÃO DO HISTORIADOR • Por que continuar?</span>
+<h3>A história não termina em 1549. Ela COMEÇA em 1549.</h3>
+<p style="max-width:650px;margin:0 auto;">Pensa comigo: se você parar agora, você vai saber que o Brasil foi descoberto, colonizado e centralizado. Mas você não vai saber <b>por que o Brasil é do jeito que é hoje.</b><br><br>Por que o Brasil fala português e não francês? Por que Salvador perdeu a capital pro Rio? Por que o Brasil foi o último país a acabar com a escravidão? Por que 1822 aconteceu?<br><br><b>Todas as respostas estão nos próximos dossiês.</b> E o Investigador Analítico já abriu todos eles.<br><br><span style="font-size:18px;">👉 Você vai parar no meio do caso... ou vai até o fim?</span></p>
+
+<!-- BOTÃO DE COMPRA -->
+<div style="margin-top:20px;">
+<a href="LINK_DO_SEU_EBOOK_AQUI" style="display:inline-block;background:#FFD700;color:#000;font-weight:900;font-size:18px;padding:16px 32px;border-radius:12px;text-decoration:none;box-shadow:0 0 20px rgba(255,215,0,.6);">🔓 DESBLOQUEAR E-BOOK COMPLETO - CONTINUAR A INVESTIGAÇÃO →</a>
+<p style="font-size:13px;margin-top:10px;opacity:.8;">✅ Acesso imediato • ✅ P21 até P40 • ✅ Todos os dossiês do Investigador Analítico • ✅ Tabelas, mapas e imagens completas</p>
+<p style="font-size:12px;opacity:.6;">Troque LINK_DO_SEU_EBOOK_AQUI pelo link do teu checkout / Hotmart / Kiwify / etc.</p>
+</div>
+</section>
+
+<!-- MINI PROVA SOCIAL + URGÊNCIA -->
+<div class="mini-grid" style="grid-template-columns:1fr 1fr 1fr;">
+<div class="mini"><div class="n">+2.400</div><b>Leitores</b><span>Já desbloquearam</span></div>
+<div class="mini"><div class="n">4.9 ⭐</div><b>Avaliação</b><span>Dos leitores</span></div>
+<div class="mini"><div class="n">P21 → P40</div><b>Próximos</b><span>Dossiês liberados</span></div>
+</div>
+
+<p style="text-align:center;font-size:13px;opacity:.7;margin-top:12px;">🔍 O Investigador Analítico espera você no P21. Não demore. O arquivo pode ser fechado a qualquer momento... <b>CONTINUA...</b></p>
+</section>
+
+
+
 </main>
 </div>
 <div style="text-align:center;padding:20px 0;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.25em;color:#b8a888">✦ PRISMA HISTÓRICO — ÁREA RESTRITA — LABORATÓRIO DR. WATSON — P05-P12 ✦</div>

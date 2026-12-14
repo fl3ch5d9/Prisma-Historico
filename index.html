@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,116 +10,590 @@
 <title>• 
 	• Prisma Histórico | História do Brasil e Realidade Brasileira
 </title>
-<meta name="description" content="• 
-	• O que mais cai no CNU e concursos: Colônia, Império, República e Realidade Brasileira (1930-2026) para Cesgranrio, Cebraspe, FGV e FCC.
-">
-
+<meta name="description" content="O que mais cai no CNU e concursos: Colônia, Império, República e Realidade Brasileira (1930-2026) para Cesgranrio, Cebraspe, FGV e FCC.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Prisma Histórico">
-<meta name="theme-color" content="#0D0D0B">
+<meta name="theme-color" content="#121212">
 <link rel="canonical" href="https://www.prismahistorico.com.br/">
 <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
 
+<!-- Fontes e Ícones (Cinzel para títulos clássicos, Inter para leitura limpa) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+<link href="https://googleapis.com" rel="stylesheet">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
-<link rel="alternate" hreflang="pt-br" href="https://www.prismahistorico.com.br/pt/" />
-<link rel="alternate" hreflang="en" href="https://www.prismahistorico.com.br/en/" />
-<link rel="alternate" hreflang="es" href="https://www.prismahistorico.com.br/es/" />
-<link rel="alternate" hreflang="fr" href="https://www.prismahistorico.com.br/fr/" />
-<link rel="alternate" hreflang="x-default" href="https://www.prismahistorico.com.br/" />
-
-<meta property="og:title" content="Prisma Histórico - Ebook para Concursos">
-<meta property="og:description" content="Entenda a história além da decoreba. O ebook mais completo para sua aprovação.">
+<!-- Open Graph (Compartilhamento WhatsApp/Redes Sociais) -->
+<meta property="og:title" content="Prisma Histórico — Investigação Forense para Concursos">
+<meta property="og:description" content="Pare de decorar 400 anos de História. Aprenda a investigar a banca com a Metodologia Dr. Watson.">
 <meta property="og:url" content="https://www.prismahistorico.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.prismahistorico.com.br/img/mapa-atlantico-1500-safe.webp">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Prisma Histórico">
-
 <meta name="twitter:card" content="summary_large_image">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 
-<style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    :root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
-    body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-   .prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-   .prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
-   .prisma-logo span{color:var(--ouro);font-weight:400}
-   .lang-switch{display:flex;gap:6px;align-items:center;z-index:10001}
-   .lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
-   .lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
-    /* HAMBURGUER CORRIGIDO COM ESPAÇO */
-   
-   .prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
-   .prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
-   .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-   .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-   .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-   .prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:.28s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda)}
-   .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-   .prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
-   .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
-   
-   
-   .hero{background:linear-gradient(rgba(14,14,14,.4),rgba(14,14,14,.92)),url(/img/caravelasp.jpg);background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px}
-   .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,68px);color:var(--creme);line-height:.9;font-weight:300}
-   .hero p{color:var(--ouro);margin:18px 0 30px;font-weight:200;letter-spacing:.06em;opacity:.8}
-   .hero span{font-size:9px;opacity:.4;letter-spacing:.3em;font-weight:200;text-transform:uppercase}
-   .conteudo{max-width:1200px;margin:60px auto;display:flex;gap:50px;padding:0 5%;align-items:flex-start}
-   .texto-principal{flex:1.8;min-width:0}
-   .texto-principal h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,38px);margin-bottom:14px;font-weight:300;line-height:1.1}
-   .texto-principal p{margin:20px 0;line-height:1.9;opacity:.6;font-weight:200;font-size:15px}
-   .tag{border:1px solid rgba(238,188,108,.18);background:rgba(238,188,108,.06);display:inline-block;padding:7px 16px;border-radius:100px;font-size:9px;color:var(--ouro);margin-bottom:22px;letter-spacing:.2em}
-   .ficha{flex:0 0 340px;border:1px solid var(--borda);padding:28px;border-radius:16px;height:fit-content;position:sticky;top:90px;background:var(--preto2)}
-   .ficha h4{color:var(--ouro);margin-bottom:18px;font-size:10px;letter-spacing:.22em;font-weight:400}
-   .ficha label{font-size:9px;color:var(--ouro);display:block;margin:18px 0 6px;letter-spacing:.18em;opacity:.7;font-weight:300}
-   .box{background:rgba(245,245,240,.06);border:1px solid rgba(255,255,255,.06);color:var(--sepia);padding:12px 14px;border-radius:10px;font-size:13px;font-weight:200;word-break:break-word}
-    blockquote{border-left:1px solid var(--ouro);padding-left:22px;margin:36px 0;font-style:italic;color:var(--sepia);font-size:19px;font-family:'Cormorant Garamond';font-weight:300;line-height:1.5;opacity:.8}
-   .btn-topo{position:fixed;bottom:28px;right:28px;z-index:9998;width:48px;height:48px;border-radius:50%;background:#1E1E1E;border:1px solid rgba(238,188,108,.25);color:var(--ouro);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(20px);transition:.35s}
-   .btn-topo.mostrar{opacity:1;visibility:visible;transform:translateY(0)}
-   
-   
-   /* FOOTER CORRIGIDO COM ESPAÇO */
-    #prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,.14);padding:70px 5% 26px}
-    #prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;width:100%}
-    #prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.85fr 0.95fr 1.15fr;gap:52px}
-    #prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;color:#F5F5F0;line-height:.85;font-weight:300}
-    #prismaFooter .footer-logo span{color:var(--ouro);display:block;font-weight:400}
-    #prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia);margin-top:18px;max-width:310px;font-weight:300;opacity:.8}
-    #prismaFooter .footer-col h4{font-size:10px;letter-spacing:.24em;color:var(--ouro);margin-bottom:20px;font-weight:600;text-transform:uppercase}
-    #prismaFooter .footer-col a{font-size:13px;color:var(--sepia);text-decoration:none;display:block;margin-bottom:13px;font-weight:300;opacity:.75;transition:.2s}
-    #prismaFooter .footer-col a:hover{color:var(--ouro);opacity:1;transform:translateX(4px)}
-    #prismaFooter .footer-news-card{background:#121212;border:1px solid rgba(238,188,108,.12);border-radius:16px;padding:22px}
-    #prismaFooter .footer-news-card p{font-size:12px;color:var(--sepia);line-height:1.6;margin-bottom:14px;font-weight:300}
-    #prismaFooter .footer-news-card input{width:100%;background:#0E0E0E;border:1px solid rgba(238,188,108,.15);border-radius:10px;padding:12px 14px;color:#fff;outline:0;font-size:13px}
-    #prismaFooter .footer-news-card button{width:100%;margin-top:12px;background:var(--ouro);color:#121212;border:0;border-radius:100px;padding:12px;font-weight:700;cursor:pointer;font-size:12px}
-    #prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    #prismaFooter .footer-bottom span{font-size:10.5px;color:var(--sepia);opacity:.4;font-weight:300;letter-spacing:.04em}
-    @media(max-width:1024px){
-      #prismaFooter.footer-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
-      #prismaFooter .footer-grid > div:last-child{grid-column:1/-1;max-width:420px}
-     .conteudo{flex-direction:column;gap:28px}
-     .ficha{flex:1;width:100%;position:relative;top:0}
-    }
-    @media(max-width:600px){
-      #prismaFooter{padding:44px 5% 20px}
-      #prismaFooter .footer-grid{grid-template-columns:1fr;gap:28px}
-      #prismaFooter .footer-bottom{flex-direction:column;text-align:center}
-     .conteudo{padding:0 4%;margin:30px auto}
-     .hero{padding:110px 16px 50px}
-     .hero h1{font-size:32px!important}
-    }
-  </style>
-
 
 <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --ouro: #eebc6c;
+    --creme: #F5F5F0;
+    --sepia: #d8c9a8;
+    --borda: rgba(238, 188, 108, .12);
+    --preto: #121212;
+    --preto2: #1A1A1A;
+  }
+
+  body {
+    background: #0E0E0E;
+    color: var(--creme);
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+    padding-top: 72px;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ================= BARRA DE NAVEGAÇÃO ================= */
+  .prisma-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 5%;
+    background: rgba(18, 18, 18, .92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .prisma-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    letter-spacing: .18em;
+    z-index: 10001;
+    font-weight: 300;
+  }
+
+  .prisma-logo span {
+    color: var(--ouro);
+    font-weight: 400;
+  }
+
+  /* BOTÕES DE IDIOMA */
+  .lang-switch {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    z-index: 10001;
+  }
+
+  .lang-switch button {
+    background: transparent;
+    border: 1px solid var(--borda);
+    color: var(--creme);
+    padding: 6px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 11px;
+    min-width: 38px;
+    min-height: 34px;
+    transition: .2s;
+  }
+
+  .lang-switch button:hover,
+  .lang-switch button.active {
+    background: var(--ouro);
+    color: #121212;
+    border-color: var(--ouro);
+    font-weight: 400;
+  }
+
+  /* HAMBÚRGUER */
+  .prisma-menu-hamburguer {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--borda);
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    z-index: 10001;
+    border-radius: 50%;
+    transition: border-color .2s;
+  }
+
+  .prisma-menu-hamburguer:hover {
+    border-color: var(--ouro);
+  }
+
+  .prisma-menu-hamburguer span {
+    width: 20px;
+    height: 1px;
+    background: var(--ouro);
+    display: block;
+    transition: .25s;
+  }
+
+  .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2) {
+    opacity: 0;
+  }
+  .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* GAVETA LATERAL DO MENU */
+  .prisma-menu-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 340px;
+    max-width: 85vw;
+    height: 100vh;
+    background: #0A0A0A;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    padding: 105px 28px 40px 28px;
+    gap: 18px;
+    transform: translateX(-100%);
+    transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+    z-index: 10000;
+    border-right: 1px solid var(--borda);
+    overflow-y: auto; /* Permite rolagem em telas menores */
+  }
+
+  .prisma-nav.menu-aberto .prisma-menu-links {
+    transform: translateX(0);
+    pointer-events: all;
+  }
+
+  .prisma-menu-links li a {
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--sepia);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    opacity: .75;
+    font-weight: 300;
+    transition: .2s;
+  }
+
+  .prisma-menu-links li a .material-icons {
+    font-size: 18px;
+    color: var(--ouro);
+  }
+
+  .prisma-menu-links li a:hover {
+    color: var(--ouro);
+    opacity: 1;
+    transform: translateX(4px);
+  }
+
+  /* SUBMENUS DENTRO DA GAVETA LATERAL */
+  .prisma-dropdown .submenu {
+    list-style: none;
+    margin: 10px 0 4px 10px;
+    padding-left: 16px;
+    border-left: 1px solid var(--borda);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .prisma-dropdown .submenu li a {
+    font-size: 11px;
+    letter-spacing: .1em;
+    opacity: .65;
+  }
+
+  .prisma-dropdown .submenu li a .material-icons {
+    font-size: 15px;
+  }
+
+  /* BOTÃO DO E-BOOK EM DESTAQUE NO MENU */
+  .btn-destaque-ebook {
+    margin-top: 10px;
+    background: rgba(238, 188, 108, .12) !important;
+    border: 1px solid var(--ouro);
+    color: var(--ouro) !important;
+    padding: 12px 16px;
+    border-radius: 8px;
+    opacity: 1 !important;
+    font-weight: 400 !important;
+    justify-content: center;
+  }
+
+  .btn-destaque-ebook:hover {
+    background: var(--ouro) !important;
+    color: #121212 !important;
+    transform: none !important;
+  }
+
+  .btn-destaque-ebook:hover .material-icons {
+    color: #121212 !important;
+  }
+
+  /* ================= HERO E CONTEÚDO ================= */
+  .hero {
+    background: linear-gradient(rgba(14, 14, 14, .4), rgba(14, 14, 14, .92)), url(/img/caravelasp.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 130px 20px 70px;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    color: var(--creme);
+    line-height: .95;
+    font-weight: 300;
+  }
+
+  .hero p {
+    color: var(--ouro);
+    margin: 18px 0 30px;
+    font-weight: 200;
+    letter-spacing: .06em;
+    opacity: .85;
+  }
+
+  .hero span {
+    font-size: 9px;
+    opacity: .5;
+    letter-spacing: .3em;
+    font-weight: 300;
+    text-transform: uppercase;
+  }
+
+  .conteudo {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 5%;
+    align-items: flex-start;
+  }
+
+  .texto-principal {
+    flex: 1.8;
+    min-width: 0;
+  }
+
+  .texto-principal h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 3vw, 38px);
+    margin-bottom: 14px;
+    font-weight: 300;
+    line-height: 1.15;
+  }
+
+  .texto-principal p {
+    margin: 20px 0;
+    line-height: 1.9;
+    opacity: .75;
+    font-weight: 300;
+    font-size: 15px;
+  }
+
+  .tag {
+    border: 1px solid rgba(238, 188, 108, .18);
+    background: rgba(238, 188, 108, .06);
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 100px;
+    font-size: 9px;
+    color: var(--ouro);
+    margin-bottom: 22px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+  }
+
+  /* FICHA TÉCNICA LATERAL */
+  .ficha {
+    flex: 0 0 340px;
+    border: 1px solid var(--borda);
+    padding: 28px;
+    border-radius: 16px;
+    height: fit-content;
+    position: sticky;
+    top: 90px;
+    background: var(--preto2);
+  }
+
+  .ficha h4 {
+    color: var(--ouro);
+    margin-bottom: 18px;
+    font-size: 10px;
+    letter-spacing: .22em;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .ficha label {
+    font-size: 9px;
+    color: var(--ouro);
+    display: block;
+    margin: 18px 0 6px;
+    letter-spacing: .18em;
+    opacity: .75;
+    font-weight: 300;
+    text-transform: uppercase;
+  }
+
+  .box {
+    background: rgba(245, 245, 240, .06);
+    border: 1px solid rgba(255, 255, 255, .06);
+    color: var(--sepia);
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 300;
+    word-break: break-word;
+  }
+
+  blockquote {
+    border-left: 1px solid var(--ouro);
+    padding-left: 22px;
+    margin: 36px 0;
+    font-style: italic;
+    color: var(--sepia);
+    font-size: 19px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    line-height: 1.5;
+    opacity: .85;
+  }
+
+  /* BOTÃO VOLTAR AO TOPO */
+  .btn-topo {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 9998;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #1E1E1E;
+    border: 1px solid rgba(238, 188, 108, .25);
+    color: var(--ouro);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: .35s;
+  }
+
+  .btn-topo.mostrar {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* ================= FOOTER ================= */
+  #prismaFooter {
+    background: #0A0A0A;
+    border-top: 1px solid rgba(238, 188, 108, .14);
+    padding: 70px 5% 26px;
+  }
+
+  #prismaFooter .footer-wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  #prismaFooter .footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 0.85fr 0.95fr 1.15fr;
+    gap: 52px;
+  }
+
+  #prismaFooter .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: .18em;
+    color: #F5F5F0;
+    line-height: .85;
+    font-weight: 300;
+  }
+
+  #prismaFooter .footer-logo span {
+    color: var(--ouro);
+    display: block;
+    font-weight: 400;
+  }
+
+  #prismaFooter .footer-desc {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--sepia);
+    margin-top: 18px;
+    max-width: 310px;
+    font-weight: 300;
+    opacity: .8;
+  }
+
+  #prismaFooter .footer-col h4 {
+    font-size: 10px;
+    letter-spacing: .24em;
+    color: var(--ouro);
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  #prismaFooter .footer-col a {
+    font-size: 13px;
+    color: var(--sepia);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 13px;
+    font-weight: 300;
+    opacity: .75;
+    transition: .2s;
+  }
+
+  #prismaFooter .footer-col a:hover {
+    color: var(--ouro);
+    opacity: 1;
+    transform: translateX(4px);
+  }
+
+  #prismaFooter .footer-news-card {
+    background: #121212;
+    border: 1px solid rgba(238, 188, 108, .12);
+    border-radius: 16px;
+    padding: 22px;
+  }
+
+  #prismaFooter .footer-news-card p {
+    font-size: 12px;
+    color: var(--sepia);
+    line-height: 1.6;
+    margin-bottom: 14px;
+    font-weight: 300;
+  }
+
+  #prismaFooter .footer-news-card input {
+    width: 100%;
+    background: #0E0E0E;
+    border: 1px solid rgba(238, 188, 108, .15);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: #fff;
+    outline: 0;
+    font-size: 13px;
+  }
+
+  #prismaFooter .footer-news-card button {
+    width: 100%;    margin-top: 12px;
+    background: var(--ouro);
+    color: #121212;
+    border: 0;
+    border-radius: 100px;
+    padding: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 12px;
+    transition: opacity .2s;
+  }
+
+  #prismaFooter .footer-news-card button:hover {
+    opacity: .9;
+  }
+
+  #prismaFooter .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .06);
+    margin-top: 54px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  #prismaFooter .footer-bottom span {
+    font-size: 10.5px;
+    color: var(--sepia);
+    opacity: .4;
+    font-weight: 300;
+    letter-spacing: .04em;
+  }
+
+  /* ================= RESPONSIVIDADE ================= */
+  @media(max-width: 1024px) {
+    #prismaFooter .footer-grid {
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 36px;
+    }
+    #prismaFooter .footer-grid > div:last-child {
+      grid-column: 1 / -1;
+      max-width: 420px;
+    }
+    .conteudo {
+      flex-direction: column;
+      gap: 28px;
+    }
+    .ficha {
+      flex: 1;
+      width: 100%;
+      position: relative;
+      top: 0;
+    }
+  }
+
+  @media(max-width: 600px) {
+    #prismaFooter {
+      padding: 44px 5% 20px;
+    }
+    #prismaFooter .footer-grid {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    #prismaFooter .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+    .conteudo {
+      padding: 0 4%;
+      margin: 30px auto;
+    }
+    .hero {
+      padding: 110px 16px 50px;
+    }
+    .hero h1 {
+      font-size: 32px !important;
+    }
+  }
+</style>
+
+
+
+
  
-
+<style>
   /* --- 1. BANNER PRINCIPAL DE VENDAS (DOSSIÊ E-BOOK) --- */
   .ph-watson-banner {
     position: relative;
@@ -385,6 +860,87 @@
   }
 </style>
 
+<style>
+.restrita{max-width:1280px;margin:0 auto;padding:28px 4% 60px}
+.restrita-top{text-align:center;border:1px dashed rgba(238,188,108,.5);border-radius:16px;padding:22px 18px;margin-bottom:28px;background:linear-gradient(180deg,#1a150b,#0e0e0e)}
+.restrita-top .badge{display:inline-flex;gap:8px;background:#eebc6c;color:#121212;font-family:Inter,sans-serif;font-size:10px;font-weight:700;letter-spacing:.22em;padding:7px 14px;border-radius:100px;text-transform:uppercase}
+.restrita-top h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4.5vw,52px);line-height:1.05;color:#f5e6c8;margin:14px 0 8px;font-weight:300}
+.restrita-top h2 em{font-style:italic;color:var(--ouro)}
+.restrita-top p{color:#b8a888;font-size:14.5px;line-height:1.6;max-width:720px;margin:0 auto}
+.restrita-top .code{margin-top:14px;font-family:monospace;font-size:11px;letter-spacing:.18em;color:#7dd39a}
+
+/* ===== LAYOUT: SIDEBAR + CENTRO COM SCROLL ===== */
+.war{ display:flex; gap:24px; align-items:flex-start; }
+.sidebar{ flex:.85; position:sticky; top:100px; display:flex; flex-direction:column; gap:16px; min-width:270px; }
+.side-card{ background:#161616; border:1px solid var(--borda); border-radius:16px; padding:18px; }
+.side-card h4{ font-family:Inter,sans-serif; font-size:11px; letter-spacing:.18em; color:var(--ouro); text-transform:uppercase; margin-bottom:12px; display:flex; gap:8px; align-items:center; }
+.side-card p, .side-card li{ font-size:13.5px; line-height:1.65; color:#d8c9a8; }
+.side-card ul{ list-style:none; padding:0; margin:0; }
+.side-card li{ padding:7px 0; border-bottom:1px solid rgba(255,255,255,.06); display:flex; justify-content:space-between; gap:10px; }
+.side-card li b{ color:#f5e6c8; }
+.side-card .box{ background:#0e0e0e; border:1px solid var(--borda); border-radius:10px; padding:11px 12px; font-size:13px; line-height:1.6; color:#d8c9a8; margin-bottom:8px; transition:border-color .2s; }
+.side-card .box:hover{ border-color:var(--ouro); }
+.side-card .box b{ color:var(--ouro); }
+.btn-cta{ display:block; text-align:center; background:var(--ouro); color:#121212; padding:13px; border-radius:30px; font-weight:700; font-size:12px; letter-spacing:.08em; text-decoration:none; margin-top:4px; }
+
+/* ===== CENTRO - COM SCROLL INTERNO PARA NÃO ESTICAR O INDEX ===== */
+.centro{ flex:1.9; min-width:0; position:relative; max-height:760px; overflow-y:auto; padding-right:14px; scroll-behavior:smooth; }
+.centro::-webkit-scrollbar{ width:6px; }
+.centro::-webkit-scrollbar-track{ background:#0e0e0e; border-radius:8px; }
+.centro::-webkit-scrollbar-thumb{ background:var(--ouro); border-radius:8px; }
+.centro::before{ content:""; position:absolute; left:19px; top:10px; bottom:10px; width:2px; background:linear-gradient(180deg, var(--ouro), rgba(238,188,108,.1), var(--ouro)); }
+
+.lab{ position:relative; padding-left:52px; margin-bottom:28px; }
+.lab::before{ content:""; position:absolute; left:10px; top:24px; width:20px; height:20px; border-radius:50%; background:#0e0e0e; border:2px solid var(--ouro); box-shadow:0 0 0 5px rgba(238,188,108,.15); z-index:2; }
+.lab::after{ content:""; position:absolute; left:14px; top:28px; width:12px; height:12px; border-radius:50%; background:var(--ouro); z-index:3; }
+.lab-top{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-family:Inter,sans-serif; font-size:11px; letter-spacing:.2em; color:#b8a888; text-transform:uppercase; margin-bottom:10px; }
+.lab-top b{ color:var(--ouro); }
+.lab h2{ font-family:'Cormorant Garamond',serif; font-size:clamp(26px,3.2vw,36px); line-height:1.1; color:#f5e6c8; font-weight:300; margin-bottom:10px; }
+.lab-lead{ font-size:14.5px; color:#b8a888; line-height:1.6; margin-bottom:16px; }
+
+.s-box{ background:linear-gradient(180deg,#1a1710,#12100b); border:1px solid var(--borda); border-radius:14px; padding:18px 18px 16px; margin:14px 0; position:relative; overflow:hidden; }
+.s-box::before{ content:""; position:absolute; top:0; left:0; width:4px; height:100%; background:var(--ouro); }
+.s-tag{ display:inline-flex; gap:6px; background:rgba(238,188,108,.12); border:1px solid rgba(238,188,108,.35); padding:4px 11px; border-radius:100px; font-size:10px; letter-spacing:.16em; color:var(--ouro); text-transform:uppercase; margin-bottom:10px; }
+.s-box h3{ font-family:Inter,sans-serif; font-size:13.5px; letter-spacing:.06em; color:#f5e6c8; text-transform:uppercase; margin-bottom:8px; line-height:1.4; }
+.s-box p{ font-family:Georgia,serif; font-size:15.8px; line-height:1.8; color:#efe8d6; margin:0; }
+.s-box p b{ color:#f5e6c8; }
+.s-obs{ border-left:3px solid #7dd39a; } .s-obs .s-tag{ background:rgba(125,211,154,.12); border-color:rgba(125,211,154,.4); color:#7dd39a; }
+.s-evid{ border-left:3px solid #ff8a8a; } .s-evid .s-tag{ background:rgba(255,138,138,.12); border-color:rgba(255,138,138,.4); color:#ff8a8a; }
+.s-ded{ border-left:3px solid #8ab4ff; } .s-ded .s-tag{ background:rgba(138,180,255,.12); border-color:rgba(138,180,255,.4); color:#8ab4ff; }
+
+.dupla{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:14px 0; }
+.dupla .s-box{ margin:0; }
+.mini-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
+.mini{ background:#1a1710; border:1px solid var(--borda); border-radius:12px; padding:14px 12px; text-align:center; }
+.mini .n{ font-family:Georgia,serif; font-size:22px; font-weight:700; color:#fff; line-height:1; }
+.mini b{ display:block; font-size:10px; letter-spacing:.13em; color:var(--ouro); text-transform:uppercase; margin:8px 0 5px; }
+.mini span{ font-size:12px; color:#b8a888; line-height:1.5; display:block; }
+.conector{ display:flex; align-items:center; gap:10px; margin:6px 0 6px 52px; font-family:Inter,sans-serif; font-size:11px; letter-spacing:.16em; color:var(--ouro); text-transform:uppercase; }
+.conector::before{ content:"↓"; font-size:16px; }
+.conector span{ background:rgba(238,188,108,.1); border:1px solid rgba(238,188,108,.3); padding:5px 11px; border-radius:100px; }
+
+@media(max-width:900px){ .war{ flex-direction:column; } .sidebar{ position:static; width:100%; order:2; } .centro{ width:100%; max-height:none; overflow-y:visible; } .centro::before{ left:15px; } .lab{ padding-left:44px; } }
+@media(max-width:560px){ .dupla,.mini-grid{ grid-template-columns:1fr 1fr; } }
+
+.restrita, .war, .centro, .lab {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.restrita {
+  max-width: 1140px !important;
+  margin: 0 auto !important;
+  padding: 40px 60px 80px !important;
+}
+
+@media (max-width: 768px) {
+  .restrita {
+    padding: 25px 20px 60px !important;
+  }
+}
+
+</style>
 
 
 </head>
@@ -475,6 +1031,13 @@
 
 <li>
   <a href="/artigos/doacao.html">
+    <span class="material-icons">volunteer_activism</span>
+    <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+  </a>
+</li>
+
+<li>
+  <a href="/artigos/loja.html">
     <span class="material-icons">volunteer_activism</span>
     <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
   </a>
@@ -888,10 +1451,307 @@
   </div>
 </section>
 
+<section id="cronograma" style="background:#0E0E0E; padding:60px 5%; max-width:1280px; margin:0 auto;">
+  <div style="display:flex; gap:48px; align-items:stretch; flex-wrap:wrap;">
 
-<!-- =====================================================================
-     COMPONENTE 2: ISCA CONTEXTUAL PARA DENTRO DOS ARTIGOS DO SITE
-     ===================================================================== -->
+    <!-- Coluna da Esquerda: Conteúdo e SEO -->
+    <div style="flex:1.3; min-width:340px; background:var(--preto2); border:1px solid var(--borda); border-radius:18px; padding:38px;">
+      
+      <div style="font-size:9px; letter-spacing:.24em; color:var(--ouro); margin-bottom:18px; font-weight:400; opacity:.7; text-transform:uppercase;"
+           data-pt-BR="CRONOGRAMA • PRÉ-COLÔNIA • COLÔNIA • IMPÉRIO • REPÚBLICA"
+           data-en="SCHEDULE • PRE-COLONY • COLONY • EMPIRE • REPUBLIC"
+           data-es="CRONOGRAMA • PRE-COLONIA • COLONIA • IMPERIO • REPÚBLICA"
+           data-fr="CALENDRIER • PRÉ-COLONIE • COLONIE • EMPIRE • RÉPUBLIQUE">
+        CRONOGRAMA • PRÉ-COLÔNIA • COLÔNIA • IMPÉRIO • REPÚBLICA
+      </div>
+
+      <h2 style="font-family:'Cormorant Garamond',serif; font-size:clamp(36px,4.2vw,50px); font-weight:300; color:var(--creme); line-height:.95; margin:0 0 26px 0;"
+          data-pt-BR="Cronograma de Estudos: Da Pré-Colônia à República"
+          data-en="Study Schedule: From Pre-Colony to Republic"
+          data-es="Cronograma de Estudios: De la Pre-Colonia a la República"
+          data-fr="Programme d'Études : De la Pré-Colonie à la République">
+        Cronograma de Estudos: Da Pré-Colônia à República
+      </h2>
+
+      <div style="font-size:15px; line-height:1.9; font-weight:200; color:var(--creme); opacity:.7;">
+        <p data-pt-BR="Estudar a História do Brasil exige método investigativo: conectar pistas econômicas, disputas políticas e transformações sociais em vez de decorar datas isoladas. Este roteiro organiza os quatro grandes períodos históricos para você dominar a formação do Estado brasileiro com clareza."
+           data-en="Studying Brazilian History requires an investigative method: connecting economic clues, political disputes, and social transformations instead of memorizing isolated dates. This roadmap organizes the four major historical periods so you can master the formation of the Brazilian State with clarity."
+           data-es="Estudiar la Historia de Brasil exige un método investigativo: conectar pistas económicas, disputas políticas y transformaciones sociales en lugar de memorizar fechas aisladas. Esta guía organiza los cuatro grandes períodos históricos para dominar la formación del Estado brasileño."
+           data-fr="Étudier l'Histoire du Brésil exige une méthode d'investigation : relier les indices économiques, les conflits politiques et les transformations sociales plutôt que de mémoriser des dates isolées. Ce guide organise les quatre grandes périodes historiques.">
+          Estudar a História do Brasil exige método investigativo: conectar pistas econômicas, disputas políticas e transformações sociais em vez de decorar datas isoladas. Este roteiro organiza os quatro grandes períodos históricos para você dominar a formação do Estado brasileiro com clareza.
+        </p>
+
+        <p style="margin-top:18px;"
+           data-pt-BR="Semana 1 (Pré-Colônia): escambo e feitorias. Semana 2 (Colônia): engenho, mineração, revoltas e vinda da Corte. Semana 3 (Império): Constituição de 1824, Regências, café e abolição. Semana 4 (República): coronelismo, Era Vargas, Ditadura Militar e Constituição de 1988."
+           data-en="Week 1 (Pre-Colony): barter and trading posts. Week 2 (Colony): sugar mills, mining, revolts, and Royal Court arrival. Week 3 (Empire): 1824 Constitution, Regencies, coffee, and abolition. Week 4 (Republic): coronelism, Vargas Era, Military Dictatorship, and 1988 Constitution."
+           data-es="Semana 1 (Pre-Colonia): trueque y factorías. Semana 2 (Colonia): ingenios, minería, revueltas y llegada de la Corte. Semana 3 (Imperio): Constitución de 1824, Regencias, café y abolición. Semana 4 (República): coronelismo, Era Vargas, Dictadura Militar y Constitución de 1988."
+           data-fr="Semaine 1 (Pré-Colonie) : troc et comptoirs. Semaine 2 (Colonie) : sucre, mines, révoltes et arrivée de la Cour. Semaine 3 (Empire) : Constitution de 1824, Régences, café et abolition. Semaine 4 (République) : coronélisme, Ère Vargas, Dictature Militaire et Constitution de 1988.">
+          Semana 1 (Pré-Colônia): escambo e feitorias. Semana 2 (Colônia): engenho, mineração, revoltas e vinda da Corte. Semana 3 (Império): Constituição de 1824, Regências, café e abolição. Semana 4 (República): coronelismo, Era Vargas, Ditadura Militar e Constituição de 1988.
+        </p>
+      </div>
+
+      <!-- Ficha Técnica dos Períodos -->
+      <div style="margin-top:32px; border:1px solid var(--borda); border-radius:12px; padding:18px; background:rgba(245,245,240,.04);">
+        <div style="font-size:9px; letter-spacing:.22em; color:var(--ouro); margin-bottom:10px; font-weight:400;"
+             data-pt-BR="FICHA • ROTEIRO DE INVESTIGAÇÃO HISTÓRICA"
+             data-en="SHEET • HISTORICAL INVESTIGATION ROADMAP"
+             data-es="FICHA • RUTA DE INVESTIGACIÓN HISTÓRICA"
+             data-fr="FICHE • FEUILLE DE ROUTE HISTORIQUE">
+          FICHA • ROTEIRO DE INVESTIGAÇÃO HISTÓRICA
+        </div>
+        <div style="font-size:13px; font-weight:200; color:var(--sepia); line-height:1.8;">
+          <div><span style="color:var(--ouro); opacity:.6;">01. PRÉ-COLÔNIA (1500–1530):</span> Pau-brasil, Escambo e Expedições Guarda-Costas</div>
+          <div><span style="color:var(--ouro); opacity:.6;">02. COLÔNIA (1530–1822):</span> Plantation, Ciclo do Ouro, Inconfidências e Período Joanino</div>
+          <div><span style="color:var(--ouro); opacity:.6;">03. IMPÉRIO (1822–1889):</span> Poder Moderador, Revoltas Regenciais, Café e Lei Áurea</div>
+          <div><span style="color:var(--ouro); opacity:.6;">04. REPÚBLICA (1889–HOJE):</span> Café com Leite, Era Vargas, Regime Militar e Redemocratização</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Coluna da Direita: Imagem e Legenda -->
+    <div style="flex:0.85; min-width:320px; display:flex; flex-direction:column; gap:12px;">
+      <div style="flex:1; background:#0A0A0A; border:1px solid var(--borda); border-radius:18px; overflow:hidden; min-height:420px;">
+        <img src="img/Cronograma_Historia_Brasil.png" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Cronograma de História do Brasil: Pré-Colônia, Colônia, Império e República">
+      </div>
+      <p style="font-size:9px; color:var(--sepia); text-align:right; font-weight:200; letter-spacing:.18em; opacity:.4;"
+         data-pt-BR="FIG. 02 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL"
+         data-en="FIG. 02 — SCHEDULE • BRAZILIAN TIMELINE"
+         data-es="FIG. 02 — CRONOGRAMA • LÍNEA DE TIEMPO DE BRASIL"
+         data-fr="FIG. 02 — CALENDRIER • CHRONOLOGIE DU BRÉSIL">
+         FIG. 02 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SEMANA 01 • CRONOGRAMA INVESTIGATIVO (No padrão exato do seu .lab) -->
+<div class="war">
+  <!-- ============ SIDEBAR - FICHA DO LADO ============ -->
+  <aside class="sidebar">
+    <div class="side-card">
+      <h4 data-pt-BR="📋 Ficha do Caso #1500" data-en="📋 Case File #1500" data-es="📋 Ficha del Caso #1500" data-fr="📋 Dossier de l'Affaire #1500">📋 Ficha do Caso #1500</h4>
+      <ul>
+        <li><span data-pt-BR="Data do crime" data-en="Crime date" data-es="Fecha del crimen" data-fr="Date du crime">Data do crime</span><b>22/04/1500</b></li>
+        <li><span data-pt-BR="Local" data-en="Location" data-es="Lugar" data-fr="Lieu">Local</span><b>Bahia</b></li>
+        <li><span data-pt-BR="Suspeito" data-en="Suspect" data-es="Sospechoso" data-fr="Suspect">Suspeito</span><b>Cabral</b></li>
+        <li><span data-pt-BR="Arma" data-en="Weapon" data-es="Arma" data-fr="Arme">Arma</span><b>Volta do mar</b></li>
+        <li><span data-pt-BR="Testemunha" data-en="Witness" data-es="Testigo" data-fr="Témoin">Testemunha</span><b>Caminha</b></li>
+        <li><span data-pt-BR="Laudo" data-en="Report" data-es="Informe" data-fr="Rapport">Laudo</span><b>01/05/1500</b></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h4 data-pt-BR="🗺️ Mapa Secreto • Tordesilhas" data-en="🗺️ Secret Map • Tordesillas" data-es="🗺️ Mapa Secreto • Tordesillas" data-fr="🗺️ Carte Secrète • Tordesillas">🗺️ Mapa Secreto • Tordesilhas</h4>
+      <div class="mapa-mini">
+        <span class="ponto">ROMA ✦</span> ——— <span class="ponto">LISBOA ✦</span><br>↓<br>
+        <span class="ponto">CABO VERDE ✦</span> — 100 → <b>370 LÉGUAS</b><br>↓<br>
+        <span class="ponto">AÇORES ✦</span> ——— <span class="ponto">AMÉRICA ✦</span><br>
+        <span style="color:#7dd39a" data-pt-BR="● Linha 1493: 100 léguas" data-en="● Line 1493: 100 leagues" data-es="● Línea 1493: 100 leguas" data-fr="● Ligne 1493 : 100 lieues">● Linha 1493: 100 léguas</span><br>
+        <span style="color:#ff8a8a" data-pt-BR="● Linha 1494: 370 léguas" data-en="● Line 1494: 370 leagues" data-es="● Línea 1494: 370 leguas" data-fr="● Ligne 1494 : 370 lieues">● Linha 1494: 370 léguas</span>
+      </div>
+    </div>
+
+    <div class="side-card">
+      <h4 data-pt-BR="🧰 Instrumentos de Raciocínio" data-en="🧰 Reasoning Instruments" data-es="🧰 Instrumentos de Razonamiento" data-fr="🧰 Instruments de Raisonnement">🧰 Instrumentos de Raciocínio</h4>
+      <div class="instr">
+        <div><span class="ico">🔍</span><b data-pt-BR="Lupa" data-en="Magnifier" data-es="Lupa" data-fr="Loupe">Lupa</b><span data-pt-BR="Observar detalhe" data-en="Observe detail" data-es="Observar detalle" data-fr="Observer le détail">Observar detalhe</span></div>
+        <div><span class="ico">🕰️</span><b data-pt-BR="Relógio" data-en="Clock" data-es="Reloj" data-fr="Horloge">Relógio</b><span data-pt-BR="Checar data" data-en="Check date" data-es="Verificar fecha" data-fr="Vérifier la date">Checar data</span></div>
+        <div><span class="ico">🧭</span><b data-pt-BR="Bússola" data-en="Compass" data-es="Brújula" data-fr="Boussole">Bússola</b><span data-pt-BR="Cruzar mapa" data-en="Cross map" data-es="Cruzar mapa" data-fr="Croiser la carte">Cruzar mapa</span></div>
+        <div><span class="ico">🧠</span><b data-pt-BR="Dedução" data-en="Deduction" data-es="Deducción" data-fr="Déduction">Dedução</b><span data-pt-BR="Eliminar impossível" data-en="Eliminate impossible" data-es="Eliminar imposible" data-fr="Éliminer l'impossible">Eliminar impossível</span></div>
+        <div><span class="ico">🧬</span><b data-pt-BR="Evidência" data-en="Evidence" data-es="Evidencia" data-fr="Preuve">Evidência</b><span data-pt-BR="Guardar prova" data-en="Keep proof" data-es="Guardar prueba" data-fr="Garder la preuve">Guardar prova</span></div>
+        <div><span class="ico">⚖️</span><b data-pt-BR="Veredito" data-en="Verdict" data-es="Veredicto" data-fr="Verdict">Veredito</b><span data-pt-BR="Concluir caso" data-en="Conclude case" data-es="Concluir caso" data-fr="Conclure l'affaire">Concluir caso</span></div>
+      </div>
+    </div>
+
+    <div class="side-card">
+      <h4 data-pt-BR="📅 Linha do Tempo Forense" data-en="📅 Forensic Timeline" data-es="📅 Línea de Tiempo Forense" data-fr="📅 Chronologie Médico-légale">📅 Linha do Tempo Forense</h4>
+      <div class="box"><b>1493</b> — Inter Coetera • 100 léguas</div>
+      <div class="box"><b>07/06/1494</b> — Tordesilhas • 370 léguas</div>
+      <div class="box"><b>09/03/1500</b> — Cabral parte de Belém</div>
+      <div class="box"><b>21/04/1500</b> — Ervas marinhas</div>
+      <div class="box"><b>22/04/1500</b> — Monte Pascoal</div>
+      <div class="box"><b>23/04/1500</b> — Âncoras • 23 braças</div>
+      <div class="box"><b>01/05/1500</b> — Carta de Caminha</div>
+    </div>
+
+    <div class="side-card">
+      <h4 data-pt-BR="🗂️ Cronograma • 4 Semanas" data-en="🗂️ Schedule • 4 Weeks" data-es="🗂️ Cronograma • 4 Semanas" data-fr="🗂️ Calendrier • 4 Semaines">🗂️ Cronograma • 4 Semanas</h4>
+      <div class="box"><a href="#semana-01" style="color:inherit; text-decoration:none;"><b data-pt-BR="Semana 01" data-en="Week 01" data-es="Semana 01" data-fr="Semaine 01">Semana 01</b> — Pré-Colônia (1500–1650)</a></div>
+      <div class="box"><a href="#semana-02" style="color:inherit; text-decoration:none;"><b data-pt-BR="Semana 02" data-en="Week 02" data-es="Semana 02" data-fr="Semaine 02">Semana 02</b> — Ouro & Independência</a></div>
+      <div class="box"><a href="#semana-03" style="color:inherit; text-decoration:none;"><b data-pt-BR="Semana 03" data-en="Week 03" data-es="Semana 03" data-fr="Semaine 03">Semana 03</b> — Brasil Império (1822–1889)</a></div>
+      <div class="box"><a href="#semana-04" style="color:inherit; text-decoration:none;"><b data-pt-BR="Semana 04" data-en="Week 04" data-es="Semana 04" data-fr="Semaine 04">Semana 04</b> — Brasil República (1889–Hoje)</a></div>
+      <a class="btn-cta" href="/artigos/ebook.html" data-pt-BR="🔓 Desbloquear Dossiê Completo — R$69,90" data-en="🔓 Unlock Full Dossier — R$69.90" data-es="🔓 Desbloquear Dossier Completo — R$69,90" data-fr="🔓 Débloquer le Dossier Complet — R$69,90">🔓 Desbloquear Dossiê Completo — R$69,90</a>
+    </div>
+  </aside>
+
+  <!-- ============ CENTRO - SECTIONS LIGADAS ============ -->
+  <main class="centro">
+
+    <!-- P05 -->
+    <!-- BLOCO 1: SEMANA 01 E SEMANA 02 -->
+
+<!-- SEMANA 01 -->
+<section class="lab" id="semana-01">
+  <div class="lab-top"><span data-pt-BR="S01 • Pré-Colônia & Colônia" data-en="W01 • Pre-Colony & Colony" data-es="S01 • Pre-Colonia y Colonia" data-fr="S01 • Pré-Colonie & Colonie">S01 • Pré-Colônia & Colônia</span><b>1500 – 1650</b></div>
+  <h2 data-pt-BR="Semana 1: O Cenário Inicial e a Engrenagem Colonial" data-en="Week 1: The Initial Scene and Colonial Machinery" data-es="Semana 1: El Escenario Inicial y la Maquinaria Colonial" data-fr="Semaine 1 : Le Scénario Initial et l'Engrenage Colonial">Semana 1: O Cenário Inicial e a Engrenagem Colonial</h2>
+  <p class="lab-lead" data-pt-BR="4 dias • Escambo • Capitanias • Engenho • Invasões Holandesas." data-en="4 days • Barter • Captaincies • Sugar Mills • Dutch Invasions." data-es="4 días • Trueque • Capitanías • Ingenios • Invasiones Holandesas." data-fr="4 jours • Troc • Capitaineries • Sucreries • Invasions Hollandaises.">4 dias • Escambo • Capitanias • Engenho • Invasões Holandesas.</p>
+  <div class="mini-grid">
+    <div class="mini"><div class="n">DIA 1</div><b data-pt-BR="Pré-Colônia" data-en="Pre-Colony" data-es="Pre-Colonia" data-fr="Pré-Colonie">Pré-Colônia</b><span>1500–1530 • Pau-brasil</span></div>
+    <div class="mini"><div class="n">DIA 2</div><b data-pt-BR="Administração" data-en="Administration" data-es="Administración" data-fr="Administration">Administração</b><span>Capitanias & Governo</span></div>
+    <div class="mini"><div class="n">DIA 3</div><b data-pt-BR="Açúcar & Escravidão" data-en="Sugar & Slavery" data-es="Azúcar y Esclavitud" data-fr="Sucre & Esclavage">Açúcar & Escravidão</b><span>Plantation & Pacto</span></div>
+    <div class="mini"><div class="n">DIA 4</div><b data-pt-BR="União Ibérica" data-en="Iberian Union" data-es="Unión Ibérica" data-fr="Union Ibérique">União Ibérica</b><span>1580–1654 • Holanda</span></div>
+  </div>
+  <section class="s-box s-evid">
+    <span class="s-tag" data-pt-BR="🧬 Evidência • Dias 1 e 2 • Abandono e Ocupação" data-en="🧬 Evidence • Days 1 & 2 • Abandonment & Occupation" data-es="🧬 Evidencia • Días 1 y 2 • Abandono y Ocupación" data-fr="🧬 Preuve • Jours 1 & 2 • Abandon et Occupation">🧬 Evidência • Dias 1 e 2 • Abandono e Ocupação</span>
+    <h3 data-pt-BR="Por que Portugal esperou 30 anos para colonizar?" data-en="Why did Portugal wait 30 years to colonize?" data-es="¿Por qué Portugal esperó 30 años para colonizar?" data-fr="Pourquoi le Portugal a-t-il attendu 30 ans pour coloniser ?">Por que Portugal esperou 30 anos para colonizar?</h3>
+    <p data-pt-BR="Dia 1 (1500–1530): Pista — extração de pau-brasil, escambo e feitorias no litoral. Investigação — o lucro das especiarias das Índias era imediato; só a ameaça de corsários franceses forçou a posse. Dia 2: Pista — Capitanias Hereditárias, Governo-Geral e Câmaras Municipais. Investigação — quase todas as capitanias faliram por falta de verba, concentrando o poder local nos 'homens bons' (senhores de engenho)." data-en="Day 1 (1500–1530): Clue — brazilwood extraction, barter, and coastal trading posts. Investigation — spice profits in India were immediate; only French privateer threats forced occupation. Day 2: Clue — Hereditary Captaincies, General Government, and Municipal Chambers. Investigation — almost all captaincies failed due to lack of funds, concentrating local power in sugar mill owners." data-es="Día 1 (1500–1530): Pista — extracción de palo brasil, trueque y factorías. Investigación — el lucro de las especias era inmediato; solo la amenaza francesa forzó la ocupación. Día 2: Pista — Capitanías Hereditarias y Gobierno General. Investigación — casi todas fracasaron, concentrando el poder en los señores de ingenio." data-fr="Jour 1 (1500–1530) : Indice — bois-brésil, troc et comptoirs. Investigation — le profit des épices était immédiat ; seule la menace française a forcé l'occupation. Jour 2 : Indice — Capitaineries Héréditaires et Gouvernement Général. Investigation — presque toutes ont échoué, concentrant le pouvoir chez les seigneurs sucriers.">Dia 1 (1500–1530): Pista — extração de pau-brasil, escambo e feitorias no litoral. Investigação — o lucro das especiarias das Índias era imediato; só a ameaça de corsários franceses forçou a posse. Dia 2: Pista — Capitanias Hereditárias, Governo-Geral e Câmaras Municipais. Investigação — quase todas as capitanias faliram por falta de verba, concentrando o poder local nos 'homens bons' (senhores de engenho).</p>
+  </section>
+  <div class="dupla">
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 3 • Economia & Resistência" data-en="Day 3 • Economy & Resistance" data-es="Día 3 • Economía y Resistencia" data-fr="Jour 3 • Économie & Résistance">Dia 3 • Economia & Resistência</span>
+      <h3 data-pt-BR="Plantation e Tráfico" data-en="Plantation & Slave Trade" data-es="Plantación y Tráfico" data-fr="Plantation & Traite">Plantation e Tráfico</h3>
+      <p data-pt-BR="Pista: latifúndio, monocultura, escravidão e Pacto Colonial. Investigação: o tráfico atlântico movia a metrópole, enquanto quilombos, fugas e sincretismo quebravam a passividade." data-en="Clue: latifundium, monoculture, slavery, and Colonial Pact. Investigation: Atlantic slave trade fueled the metropolis, while quilombos, escapes, and syncretism broke passivity." data-es="Pista: latifundio, monocultivo, esclavitud y Pacto Colonial. Investigación: el tráfico movía la metrópoli, mientras quilombos y fugas resistían." data-fr="Indice : latifundium, monoculture, esclavage et Pacte Colonial. Investigation : la traite alimentait la métropole, tandis que quilombos et fuites résistaient.">Pista: latifúndio, monocultura, escravidão e Pacto Colonial. Investigação: o tráfico atlântico movia a metrópole, enquanto quilombos, fugas e sincretismo quebravam a passividade.</p>
+    </div>
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 4 • 1580–1654" data-en="Day 4 • 1580–1654" data-es="Día 4 • 1580–1654" data-fr="Jour 4 • 1580–1654">Dia 4 • 1580–1654</span>
+      <h3 data-pt-BR="União Ibérica e Holanda" data-en="Iberian Union & Dutch" data-es="Unión Ibérica y Holanda" data-fr="Union Ibérique & Hollande">União Ibérica e Holanda</h3>
+      <p data-pt-BR="Pista: Espanha domina Portugal e Maurício de Nassau ocupa o Nordeste. Investigação: ao serem expulsos, os holandeses levam mudas para as Antilhas e quebram o monopólio do açúcar brasileiro." data-en="Clue: Spain rules Portugal and Maurice of Nassau occupies the Northeast. Investigation: once expelled, the Dutch take seedlings to the Antilles and break Brazil's sugar monopoly." data-es="Pista: España domina Portugal y Nassau ocupa el Nordeste. Investigación: expulsados, los holandeses llevan caña a las Antillas y rompen el monopolio." data-fr="Indice : l'Espagne domine le Portugal et Nassau occupe le Nordeste. Investigation : expulsés, les Hollandais brisent le monopole sucrier aux Antilles.">Pista: Espanha domina Portugal e Maurício de Nassau ocupa o Nordeste. Investigação: ao serem expulsos, os holandeses levam mudas para as Antilhas e quebram o monopólio do açúcar brasileiro.</p>
+    </div>
+  </div>
+  <section class="s-box s-ded">
+    <span class="s-tag" data-pt-BR="🧠 Dedução • Semana 01" data-en="🧠 Deduction • Week 01" data-es="🧠 Deducción • Semana 01" data-fr="🧠 Déduction • Semaine 01">🧠 Dedução • Semana 01</span>
+    <h3 data-pt-BR="Colônia de exploração não nasce para crescer, nasce para drenar" data-en="Exploitation colony is not born to grow, it is born to drain" data-es="La colonia de explotación no nace para crecer, nace para drenar" data-fr="Une colonie d'exploitation ne naît pas pour grandir, mais pour drainer">Colônia de exploração não nasce para crescer, nasce para drenar</h3>
+    <p data-pt-BR="Do escambo ao engenho holandês, cada peça tinha um único destino: superávit na metrópole. Watson: quando o açúcar entrou em crise nas Antilhas, Portugal precisou achar uma nova mina. Literalmente." data-en="From barter to Dutch sugar mills, every piece had one destination: metropolitan surplus. Watson: when sugar hit crisis in the Antilles, Portugal had to find a new mine. Literally." data-es="Del trueque al ingenio holandés, cada pieza tenía un destino: superávit en la metrópoli. Watson: cuando el azúcar entró en crisis en las Antillas, Portugal necesitó encontrar una nueva mina. Literalmente." data-fr="Du troc aux sucreries hollandaises, chaque pièce visait l'excédent métropolitain. Watson : face à la crise du sucre aux Antilles, le Portugal a dû trouver une nouvelle mine. Littéralement.">Do escambo ao engenho holandês, cada peça tinha um único destino: superávit na metrópole. Watson: quando o açúcar entrou em crise nas Antilhas, Portugal precisou achar uma nova mina. Literalmente.</p>
+  </section>
+</section>
+
+<div class="conector"><span data-pt-BR="Semana 01 → Puxa Semana 02 (Ouro & Independência)" data-en="Week 01 → Pulls Week 02 (Gold & Independence)" data-es="Semana 01 → Tira de Semana 02 (Oro e Independencia)" data-fr="Semaine 01 → Tire Semaine 02 (Or & Indépendance)">Semana 01 → Puxa Semana 02 (Ouro & Independência)</span></div>
+
+<!-- SEMANA 02 -->
+<!-- SEMANA 02 -->
+<section class="lab" id="semana-02">
+  <div class="lab-top"><span data-pt-BR="S02 • Ouro & Independência" data-en="W02 • Gold & Independence" data-es="S02 • Oro e Independencia" data-fr="S02 • Or & Indépendance">S02 • Ouro & Independência</span><b>1650 – 1822</b></div>
+  <h2 data-pt-BR="Semana 2: O Rastro do Ouro e a Fuga da Corte" data-en="Week 2: The Gold Trail and the Court's Escape" data-es="Semana 2: El Rastro del Oro y la Huida de la Corte" data-fr="Semaine 2 : La Piste de l'Or et la Fuite de la Cour">Semana 2: O Rastro do Ouro e a Fuga da Corte</h2>
+  <p class="lab-lead" data-pt-BR="4 dias • Bandeirantes • Inconfidências • Corte no RJ • 1822." data-en="4 days • Bandeirantes • Revolts • Court in RJ • 1822." data-es="4 días • Bandeirantes • Revueltas • Corte en RJ • 1822." data-fr="4 jours • Bandeirantes • Révoltes • Cour à RJ • 1822.">4 dias • Bandeirantes • Inconfidências • Corte no RJ • 1822.</p>
+
+  <div class="mini-grid">
+    <div class="mini"><div class="n">DIA 1</div><b data-pt-BR="Mineração" data-en="Mining" data-es="Minería" data-fr="Mines">Mineração</b><span>Ouro, Quinto & Derrama</span></div>
+    <div class="mini"><div class="n">DIA 2</div><b data-pt-BR="Revoltas" data-en="Revolts" data-es="Revueltas" data-fr="Révoltes">Revoltas</b><span>Nativistas vs. Separatistas</span></div>
+    <div class="mini"><div class="n">DIA 3</div><b data-pt-BR="1808" data-en="1808" data-es="1808" data-fr="1808">1808</b><span>Fuga da Corte & Portos</span></div>
+    <div class="mini"><div class="n">DIA 4</div><b data-pt-BR="1822" data-en="1822" data-es="1822" data-fr="1822">1822</b><span>Dia do Fico & 7 de Setembro</span></div>
+  </div>
+
+  <section class="s-box s-evid">
+    <span class="s-tag" data-pt-BR="🧬 Evidência • Dias 1 e 2 • Interiorização e Conflito" data-en="🧬 Evidence • Days 1 & 2 • Interiorization & Conflict" data-es="🧬 Evidencia • Días 1 y 2 • Interiorización y Conflicto" data-fr="🧬 Preuve • Jours 1 & 2 • Intériorisation et Conflit">🧬 Evidência • Dias 1 e 2 • Interiorização e Conflito</span>
+    <h3 data-pt-BR="O ouro deslocou o eixo e acendeu o pavio das revoltas" data-en="Gold shifted the axis and lit the fuse of revolts" data-es="El oro desplazó el eje y encendió la mecha de las revueltas" data-fr="L'or a déplacé l'axe et allumé la mèche des révoltes">O ouro deslocou o eixo e acendeu o pavio das revoltas</h3>
+    <p data-pt-BR="Dia 1: Pista — bandeirantes, Tratado de Madri e Minas Gerais. Investigação — o ouro moveu a capital para o Rio, criou uma classe média urbana e endureceu o fisco (quinto e derrama). Dia 2: Pista — Beckman, Emboabas, Inconfidência Mineira e Conjuração Baiana. Investigação — as nativistas queriam ajustes locais; as emancipacionistas exigiam ruptura com Portugal." data-en="Day 1: Clue — bandeirantes, Treaty of Madrid, and Minas Gerais. Investigation — gold moved the capital to Rio, created an urban middle class, and hardened taxes. Day 2: Clue — Beckman, Emboabas, Minas Conspiracy, and Bahian Revolt. Investigation — nativists wanted local fixes; emancipationists demanded a break from Portugal." data-es="Día 1: Pista — bandeirantes, Tratado de Madrid y Minas Gerais. Investigación — el oro movió la capital a Río y endureció impuestos. Día 2: Pista — Beckman, Emboabas, Inconfidencia Minera y Conjuración Bahiana. Investigación — nativistas querían mejoras; emancipacionistas ruptura." data-fr="Jour 1 : Indice — bandeirantes, Traité de Madrid et Minas Gerais. Investigation — l'or a déplacé la capitale à Rio et durci les impôts. Jour 2 : Indice — Beckman, Emboabas, Conjuration Mineira et Bahianaise. Investigation — les nativistes voulaient des réformes ; les émancipationnistes la rupture.">Dia 1: Pista — bandeirantes, Tratado de Madri e Minas Gerais. Investigação — o ouro moveu a capital para o Rio, criou uma classe média urbana e endureceu o fisco (quinto e derrama). Dia 2: Pista — Beckman, Emboabas, Inconfidência Mineira e Conjuração Baiana. Investigação — as nativistas queriam ajustes locais; as emancipacionistas exigiam ruptura com Portugal.</p>
+  </section>
+
+  <div class="dupla">
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 3 • 1808–1821" data-en="Day 3 • 1808–1821" data-es="Día 3 • 1808–1821" data-fr="Jour 3 • 1808–1821">Dia 3 • 1808–1821</span>
+      <h3 data-pt-BR="Período Joanino" data-en="Johannine Period" data-es="Período Juanino" data-fr="Période Johannine">Período Joanino</h3>
+      <p data-pt-BR="Pista: Bloqueio Continental, fuga da corte e Abertura dos Portos. Investigação: a chegada de D. João VI enterrou na prática o Pacto Colonial." data-en="Clue: Continental Blockade, court escape, and Opening of Ports. Investigation: Dom João VI's arrival practically buried the Colonial Pact." data-es="Pista: Bloqueo Continental, huida de la corte y Apertura de Puertos. Investigación: D. João VI enterró el Pacto Colonial." data-fr="Indice : Blocus Continental, fuite de la cour et Ouverture des Ports. Investigation : l'arrivée de Jean VI a enterré le Pacte Colonial.">Pista: Bloqueio Continental, fuga da corte e Abertura dos Portos. Investigação: a chegada de D. João VI enterrou na prática o Pacto Colonial.</p>
+    </div>
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 4 • 1822" data-en="Day 4 • 1822" data-es="Día 4 • 1822" data-fr="Jour 4 • 1822">Dia 4 • 1822</span>
+      <h3 data-pt-BR="Independência" data-en="Independence" data-es="Independencia" data-fr="Indépendance">Independência</h3>
+      <p data-pt-BR="Pista: Revolução do Porto, Dia do Fico e 7 de Setembro. Investigação: ruptura política feita pela elite para manter escravidão, latifúndio e monarquia." data-en="Clue: Porto Revolution, Dia do Fico, and Sept 7. Investigation: political break led by the elite to keep slavery, latifundia, and monarchy." data-es="Pista: Revolución de Oporto, Día del Fico y 7 de Septiembre. Investigación: ruptura de la élite para mantener esclavitud y latifundio." data-fr="Indice : Révolution de Porto, Dia do Fico et 7 Septembre. Investigation : rupture menée par l'élite pour garder esclavage et latifundium.">Pista: Revolução do Porto, Dia do Fico e 7 de Setembro. Investigação: ruptura política feita pela elite para manter escravidão, latifúndio e monarquia.</p>
+    </div>
+  </div>
+
+  <section class="s-box s-ded">
+    <span class="s-tag" data-pt-BR="🧠 Dedução • Semana 02" data-en="🧠 Deduction • Week 02" data-es="🧠 Deducción • Semana 02" data-fr="🧠 Déduction • Semaine 02">🧠 Dedução • Semana 02</span>
+    <h3 data-pt-BR="Mudou a bandeira, ficou a estrutura" data-en="The flag changed, the structure remained" data-es="Cambió la bandera, quedó la estructura" data-fr="Le drapeau a changé, la structure est restée">Mudou a bandeira, ficou a estrutura</h3>
+    <p data-pt-BR="Napoleão empurrou a Coroa para o Rio; a elite agrária usou o príncipe para separar o Brasil sem fazer revolução social. Watson: 1822 foi um acordo de cúpula." data-en="Napoleon pushed the Crown to Rio; the agrarian elite used the prince to separate Brazil without social revolution. Watson: 1822 was a top-down deal." data-es="Napoleón empujó la Corona a Río; la élite usó al príncipe para separar Brasil sin revolución social. Watson: 1822 fue un acuerdo de cúpula." data-fr="Napoléon a poussé la Couronne à Rio ; l'élite a utilisé le prince pour séparer le Brésil sans révolution sociale. Watson : 1822 fut un accord au sommet.">Napoleão empurrou a Coroa para o Rio; a elite agrária usou o príncipe para separar o Brasil sem fazer revolução social. Watson: 1822 foi um acordo de cúpula.</p>
+  </section>
+</section>
+
+<div class="conector"><span data-pt-BR="Semana 02 → Puxa Semana 03 (Brasil Império)" data-en="Week 02 → Pulls Week 03 (Brazilian Empire)" data-es="Semana 02 → Tira de Semana 03 (Imperio)" data-fr="Semaine 02 → Tire Semaine 03 (Empire)">Semana 02 → Puxa Semana 03 (Brasil Império)</span></div>
+
+<!-- SEMANA 03 -->
+<section class="lab" id="semana-03">
+  <div class="lab-top"><span data-pt-BR="S03 • Brasil Império" data-en="W03 • Brazilian Empire" data-es="S03 • Imperio de Brasil" data-fr="S03 • Empire du Brésil">S03 • Brasil Império</span><b>1822 – 1889</b></div>
+  <h2 data-pt-BR="Semana 3: O Trono, o Café e o Fim da Escravidão" data-en="Week 3: The Throne, Coffee, and the End of Slavery" data-es="Semana 3: El Trono, el Café y el Fin de la Esclavitud" data-fr="Semaine 3 : Le Trône, le Café et la Fin de l'Esclavage">Semana 3: O Trono, o Café e o Fim da Escravidão</h2>
+  <p class="lab-lead" data-pt-BR="4 dias • Poder Moderador • Regências • Café • Abolição." data-en="4 days • Moderating Power • Regencies • Coffee • Abolition." data-es="4 días • Poder Moderador • Regencias • Café • Abolición." data-fr="4 jours • Pouvoir Modérateur • Régences • Café • Abolition.">4 dias • Poder Moderador • Regências • Café • Abolição.</p>
+
+  <div class="mini-grid">
+    <div class="mini"><div class="n">DIA 1</div><b data-pt-BR="1º Reinado" data-en="1st Reign" data-es="1er Reinado" data-fr="1er Règne">1º Reinado</b><span>Carta de 1824 & Abdicação</span></div>
+    <div class="mini"><div class="n">DIA 2</div><b data-pt-BR="Regências" data-en="Regencies" data-es="Regencias" data-fr="Régences">Regências</b><span>Revoltas & Maioridade</span></div>
+    <div class="mini"><div class="n">DIA 3</div><b data-pt-BR="2º Reinado" data-en="2nd Reign" data-es="2do Reinado" data-fr="2e Règne">2º Reinado</b><span>Café & Parlamentarismo</span></div>
+    <div class="mini"><div class="n">DIA 4</div><b data-pt-BR="Queda" data-en="Fall" data-es="Caída" data-fr="Chute">Queda</b><span>Paraguai & Lei Áurea</span></div>
+  </div>
+
+  <section class="s-box s-evid">
+    <span class="s-tag" data-pt-BR="🧬 Evidência • Dias 1 e 2 • Centralização e Caos Regencial" data-en="🧬 Evidence • Days 1 & 2 • Centralization & Regency Chaos" data-es="🧬 Evidencia • Días 1 y 2 • Centralización y Caos Regencial" data-fr="🧬 Preuve • Jours 1 & 2 • Centralisation et Chaos">🧬 Evidência • Dias 1 e 2 • Centralização e Caos Regencial</span>
+    <h3 data-pt-BR="Do autoritarismo de D. Pedro I ao laboratório das revoltas" data-en="From Dom Pedro I's authoritarianism to the revolt laboratory" data-es="Del autoritarismo de D. Pedro I al laboratorio de revueltas" data-fr="De l'autoritarisme de Pierre Ier au laboratoire des révoltes">Do autoritarismo de D. Pedro I ao laboratório das revoltas</h3>
+    <p data-pt-BR="Dia 1: Pista — Constituição de 1824 (Poder Moderador) e Confederação do Equador. Investigação — o centralismo desgastou D. Pedro I até a abdicação em 1831. Dia 2: Pista — Ato Adicional, Cabanagem, Farroupilha, Sabinada, Balaiada e Malês. Investigação — sem rei adulto, o país quase se fragmentou; o Golpe da Maioridade salvou a unidade." data-en="Day 1: Clue — 1824 Constitution (Moderating Power) and Confederation of the Equator. Investigation — centralism wore down Dom Pedro I until abdication in 1831. Day 2: Clue — Additional Act, Cabanagem, Farroupilha, Sabinada, Balaiada, and Malês. Investigation — without an adult king, the country nearly split; the Majority Coup saved unity." data-es="Día 1: Pista — Constitución de 1824 y Confederación del Ecuador. Investigación — el centralismo desgastó a D. Pedro I hasta 1831. Día 2: Pista — Acto Adicional y revueltas regenciales. Investigación — sin rey adulto, el país casi se fragmentó; el Golpe de la Mayoría salvó la unidad." data-fr="Jour 1 : Indice — Constitution de 1824 et Confédération de l'Équateur. Investigation — le centralisme a usé Pierre Ier jusqu'en 1831. Jour 2 : Indice — Acte Additionnel et révoltes. Investigation — sans roi adulte, le pays a failli éclater ; le Coup de la Majorité a sauvé l'unité.">Dia 1: Pista — Constituição de 1824 (Poder Moderador) e Confederação do Equador. Investigação — o centralismo desgastou D. Pedro I até a abdicação em 1831. Dia 2: Pista — Ato Adicional, Cabanagem, Farroupilha, Sabinada, Balaiada e Malês. Investigação — sem rei adulto, o país quase se fragmentou; o Golpe da Maioridade salvou a unidade.</p>
+  </section>
+
+  <div class="dupla">
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 3 • 1840–1870" data-en="Day 3 • 1840–1870" data-es="Día 3 • 1840–1870" data-fr="Jour 3 • 1840–1870">Dia 3 • 1840–1870</span>
+      <h3 data-pt-BR="Auge do Café" data-en="Coffee Boom" data-es="Auge del Café" data-fr="Essor du Café">Auge do Café</h3>
+      <p data-pt-BR="Pista: Parlamentarismo às avessas, Era Mauá e expansão cafeeira. Investigação: o café financiou a estabilidade do Segundo Reinado e o revezamento controlado entre liberais e conservadores." data-en="Clue: Reverse parliamentarism, Mauá Era, and coffee expansion. Investigation: coffee funded Second Reign stability and controlled rotation between liberals and conservatives." data-es="Pista: Parlamentarismo al revés, Era Mauá y café. Investigación: el café financió la estabilidad del Segundo Reinado." data-fr="Indice : Parlementarisme à l'envers, Ère Mauá et café. Investigation : le café a financé la stabilité du Second Règne.">Pista: Parlamentarismo às avessas, Era Mauá e expansão cafeeira. Investigação: o café financiou a estabilidade do Segundo Reinado e o revezamento controlado entre liberais e conservadores.</p>
+    </div>
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 4 • 1870–1889" data-en="Day 4 • 1870–1889" data-es="Día 4 • 1870–1889" data-fr="Jour 4 • 1870–1889">Dia 4 • 1870–1889</span>
+      <h3 data-pt-BR="Crise & Abolição" data-en="Crisis & Abolition" data-es="Crisis y Abolición" data-fr="Crise & Abolition">Crise & Abolição</h3>
+      <p data-pt-BR="Pista: Guerra do Paraguai, leis abolicionistas (Lei Áurea), questão militar e religiosa. Investigação: D. Pedro II perdeu ao mesmo tempo Igreja, Exército e fazendeiros." data-en="Clue: Paraguayan War, abolitionist laws (Golden Law), military and religious issues. Investigation: Dom Pedro II lost Church, Army, and planters simultaneously." data-es="Pista: Guerra del Paraguay, Ley Áurea, cuestión militar y religiosa. Investigación: D. Pedro II perdió a Iglesia, Ejército y hacendados." data-fr="Indice : Guerre du Paraguay, Loi d'Or, questions militaire et religieuse. Investigation : Pierre II a perdu l'Église, l'Armée et les planteurs.">Pista: Guerra do Paraguai, leis abolicionistas (Lei Áurea), questão militar e religiosa. Investigação: D. Pedro II perdeu ao mesmo tempo Igreja, Exército e fazendeiros.</p>
+    </div>
+  </div>
+
+  <section class="s-box s-ded">
+    <span class="s-tag" data-pt-BR="🧠 Dedução • Semana 03" data-en="🧠 Deduction • Week 03" data-es="🧠 Deducción • Semana 03" data-fr="🧠 Déduction • Semaine 03">🧠 Dedução • Semana 03</span>
+    <h3 data-pt-BR="A monarquia caiu quando ficou sem pilares" data-en="The monarchy fell when it ran out of pillars" data-es="La monarquía cayó cuando se quedó sin pilares" data-fr="La monarchie est tombée faute de piliers">A monarquia caiu quando ficou sem pilares</h3>
+    <p data-pt-BR="A abolição sem indenização afastou os barões do café; o pós-guerra politizou os quartéis. Watson: 15 de novembro de 1889 não foi revolta popular, foi golpe militar com aval republicano." data-en="Abolition without compensation alienated coffee barons; post-war politicized barracks. Watson: Nov 15, 1889 was not a popular revolt, it was a military coup with republican backing." data-es="La abolición sin indemnización alejó a los barones; la posguerra politizó los cuarteles. Watson: 1889 fue golpe militar con aval republicano." data-fr="L'abolition sans indemnisation a éloigné les barons ; l'après-guerre a politisé les casernes. Watson : 1889 fut un coup militaire avec aval républicain.">A abolição sem indenização afastou os barões do café; o pós-guerra politizou os quartéis. Watson: 15 de novembro de 1889 não foi revolta popular, foi golpe militar com aval republicano.</p>
+  </section>
+</section>
+
+<div class="conector"><span data-pt-BR="Semana 03 → Puxa Semana 04 (Brasil República)" data-en="Week 03 → Pulls Week 04 (Brazilian Republic)" data-es="Semana 03 → Tira de Semana 04 (República)" data-fr="Semaine 03 → Tire Semaine 04 (République)">Semana 03 → Puxa Semana 04 (Brasil República)</span></div>
+
+<!-- SEMANA 04 -->
+<section class="lab" id="semana-04">
+  <div class="lab-top"><span data-pt-BR="S04 • Brasil República" data-en="W04 • Brazilian Republic" data-es="S04 • República de Brasil" data-fr="S04 • République du Brésil">S04 • Brasil República</span><b>1889 – Atualidade</b></div>
+  <h2 data-pt-BR="Semana 4: Oligarquias, Ditaduras e Redemocratização" data-en="Week 4: Oligarchies, Dictatorships, and Redemocratization" data-es="Semana 4: Oligarquías, Dictaduras y Redemocratización" data-fr="Semaine 4 : Oligarchies, Dictatures et Redémocratisation">Semana 4: Oligarquias, Ditaduras e Redemocratização</h2>
+  <p class="lab-lead" data-pt-BR="4 dias • Café com Leite • Era Vargas • Regime Militar • Constituição de 1988." data-en="4 days • Coffee with Milk • Vargas Era • Military Regime • 1988 Constitution." data-es="4 días • Café con Leche • Era Vargas • Régimen Militar • Constitución de 1988." data-fr="4 jours • Café au Lait • Ère Vargas • Régime Militaire • Constitution de 1988.">4 dias • Café com Leite • Era Vargas • Regime Militar • Constituição de 1988.</p>
+
+  <div class="mini-grid">
+    <div class="mini"><div class="n">DIA 1</div><b data-pt-BR="Rep. Velha" data-en="Old Republic" data-es="Rep. Vieja" data-fr="Vieille Rép.">Rep. Velha</b><span>Coronelismo & Crise de 29</span></div>
+    <div class="mini"><div class="n">DIA 2</div><b data-pt-BR="Era Vargas" data-en="Vargas Era" data-es="Era Vargas" data-fr="Ère Vargas">Era Vargas</b><span>CLT & Estado Novo</span></div>
+    <div class="mini"><div class="n">DIA 3</div><b data-pt-BR="1945–1985" data-en="1945–1985" data-es="1945–1985" data-fr="1945–1985">1945–1985</b><span>Populismo & Ditadura</span></div>
+    <div class="mini"><div class="n">DIA 4</div><b data-pt-BR="Nova Rep." data-en="New Republic" data-es="Nueva Rep." data-fr="Nouvelle Rép.">Nova Rep.</b><span>Carta de 88 & Plano Real</span></div>
+  </div>
+
+  <section class="s-box s-evid">
+    <span class="s-tag" data-pt-BR="🧬 Evidência • Dias 1 e 2 • Oligarquias e Centralização Trabalhista" data-en="🧬 Evidence • Days 1 & 2 • Oligarchies & Labor Centralization" data-es="🧬 Evidencia • Días 1 y 2 • Oligarquías y Centralización Laboral" data-fr="🧬 Preuve • Jours 1 & 2 • Oligarchies et Centralisation">🧬 Evidência • Dias 1 e 2 • Oligarquias e Centralização Trabalhista</span>
+    <h3 data-pt-BR="Do voto de cabresto à máquina industrial de Vargas" data-en="From rigged voting to Vargas's industrial machine" data-es="Del voto cautivo a la máquina industrial de Vargas" data-fr="Du vote contrôlé à la machine industrielle de Vargas">Do voto de cabresto à máquina industrial de Vargas</h3>
+    <p data-pt-BR="Dia 1 (1889–1930): Pista — Coronelismo, Café com Leite, Canudos, Vacina e Semana de 22. Investigação — oligarquias fraudavam urnas até a crise de 1929 quebrar o café. Dia 2 (1930–1945): Pista — Revolução de 30, Estado Novo, CLT e indústria de base. Investigação — Vargas uniu direitos trabalhistas a censura e autoritarismo." data-en="Day 1 (1889–1930): Clue — Coronelism, Coffee with Milk, Canudos, Vaccine Revolt, and 1922 Art Week. Investigation — oligarchies rigged ballots until the 1929 crash broke coffee. Day 2 (1930–1945): Clue — 1930 Revolution, Estado Novo, labor laws, and heavy industry. Investigation — Vargas paired worker rights with censorship and authoritarianism." data-es="Día 1 (1889–1930): Pista — Coronelismo, Café con Leche, Canudos y Semana del 22. Investigación — oligarquías controlaban votos hasta 1929. Día 2 (1930–1945): Pista — Revolución del 30, Estado Novo, CLT e industria. Investigación — Vargas unió derechos laborales y censura." data-fr="Jour 1 (1889–1930) : Indice — Coronélisme, Café au Lait, Canudos et Semaine de 22. Investigation — les oligarchies contrôlaient les urnes jusqu'en 1929. Jour 2 (1930–1945) : Indice — Révolution de 30, Estado Novo et CLT. Investigation — Vargas a uni droits sociaux et censure.">Dia 1 (1889–1930): Pista — Coronelismo, Café com Leite, Canudos, Vacina e Semana de 22. Investigação — oligarquias fraudavam urnas até a crise de 1929 quebrar o café. Dia 2 (1930–1945): Pista — Revolução de 30, Estado Novo, CLT e indústria de base. Investigação — Vargas uniu direitos trabalhistas a censura e autoritarismo.</p>
+  </section>
+
+  <div class="dupla">
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 3 • 1945–1985" data-en="Day 3 • 1945–1985" data-es="Día 3 • 1945–1985" data-fr="Jour 3 • 1945–1985">Dia 3 • 1945–1985</span>
+      <h3 data-pt-BR="Guerra Fria & Ditadura" data-en="Cold War & Dictatorship" data-es="Guerra Fría y Dictadura" data-fr="Guerre Froide & Dictature">Guerra Fria & Ditadura</h3>
+      <p data-pt-BR="Pista: JK, renúncia de Jânio, Golpe de 64, AI-5, Milagre Econômico e Diretas Já. Investigação: polarização da Guerra Fria gerou 21 anos de regime militar, censura e dívida externa." data-en="Clue: JK, Jânio's resignation, 1964 Coup, AI-5, Economic Miracle, and Diretas Já. Investigation: Cold War polarization led to 21 years of military rule, censorship, and foreign debt." data-es="Pista: JK, renuncia de Jânio, Golpe del 64, AI-5 y Diretas Já. Investigación: la Guerra Fría generó 21 años de régimen militar y deuda." data-fr="Indice : JK, démission de Jânio, Coup de 64, AI-5 et Diretas Já. Investigation : la Guerre Froide a mené à 21 ans de régime militaire.">Pista: JK, renúncia de Jânio, Golpe de 64, AI-5, Milagre Econômico e Diretas Já. Investigação: polarização da Guerra Fria gerou 21 anos de regime militar, censura e dívida externa.</p>
+    </div>
+    <div class="s-box">
+      <span class="s-tag" data-pt-BR="Dia 4 • 1985–Atualidade" data-en="Day 4 • 1985–Present" data-es="Día 4 • 1985–Actualidad" data-fr="Jour 4 • 1985–Aujourd'hui">Dia 4 • 1985–Atualidade</span>
+      <h3 data-pt-BR="Nova República" data-en="New Republic" data-es="Nueva República" data-fr="Nouvelle République">Nova República</h3>
+      <p data-pt-BR="Pista: Constituição de 1988, hiperinflação, Plano Real e alternância de poder. Investigação: consolidação democrática e estabilidade monetária frente aos desafios sociais." data-en="Clue: 1988 Constitution, hyperinflation, Real Plan, and power alternation. Investigation: democratic consolidation and monetary stability amid social challenges." data-es="Pista: Constitución de 1988, hiperinflación, Plan Real y alternancia. Investigación: consolidación democrática y estabilidad monetaria." data-fr="Indice : Constitution de 1988, hyperinflation, Plan Real et alternance. Investigation : consolidation démocratique et stabilité monétaire.">Pista: Constituição de 1988, hiperinflação, Plano Real e alternância de poder. Investigação: consolidação democrática e estabilidade monetária frente aos desafios sociais.</p>
+    </div>
+  </div>
+
+  <section class="s-box s-ded">
+    <span class="s-tag" data-pt-BR="🧠 Protocolo Final • Revisão do Detetive" data-en="🧠 Final Protocol • Detective Review" data-es="🧠 Protocolo Final • Revisión del Detective" data-fr="🧠 Protocole Final • Révision du Détective">🧠 Protocolo Final • Revisão do Detetive</span>
+    <h3 data-pt-BR="Sexta: Mapa Mental • Domingo: Eliminação do Impossível" data-en="Friday: Mind Map • Sunday: Eliminating the Impossible" data-es="Viernes: Mapa Mental • Domingo: Eliminar lo Imposible" data-fr="Vendredi : Carte Mentale • Dimanche : Éliminer l'Impossible">Sexta: Mapa Mental • Domingo: Eliminação do Impossível</h3>
+    <p data-pt-BR="Sexta/Sábado: reconstrua a linha da semana em folha em branco ligando pista e consequência. Domingo: resolva 15 questões eliminando o impossível. Watson: caso encerrado." data-en="Friday/Saturday: rebuild the week's timeline on a blank sheet linking clue and consequence. Sunday: solve 15 questions eliminating the impossible. Watson: case closed." data-es="Viernes/Sábado: reconstruye la línea de la semana en blanco uniendo pista y consecuencia. Domingo: resuelve 15 preguntas eliminando lo imposible. Watson: caso cerrado." data-fr="Vendredi/Samedi : reconstruisez la ligne de la semaine sur feuille blanche. Dimanche : résolvez 15 questions en éliminant l'impossible. Watson : affaire classée.">Sexta/Sábado: reconstrua a linha da semana em folha em branco ligando pista e consequência. Domingo: resolva 15 questões eliminando o impossível. Watson: caso encerrado.</p>
+  </section>
+</section>
+
 <aside class="ph-field-note">
   <div class="ph-field-note-header">
     <span class="ph-field-note-title">🔍 Metodologia Dr. Watson — Como investigar esse tema na prova?</span>
@@ -906,9 +1766,30 @@
 </aside>
 
 
+</main>
+
+<!-- =====================================================================
+     COMPONENTE 2: ISCA CONTEXTUAL PARA DENTRO DOS ARTIGOS DO SITE
+     ===================================================================== -->
 
 
 
+
+    </div>
+  </div>
+</section>
+
+<style>
+  #prismaFooter {
+    display: block !important;
+    width: 100% !important;
+    clear: both !important;
+    flex-basis: 100% !important;
+    position: relative !important;
+    margin-top: 60px !important;
+  }
+</style>
+<footer id="prismaFooter">
 
 
   <footer id="prismaFooter">
@@ -916,7 +1797,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc" data-pt-BR="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to Brazilian History." data-es="Enfoque analítico de la Historia de Brasil." data-fr="Approche analytique de l'Histoire du Brésil.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+        <p class="footer-desc" data-pt-BR="Abordagem investigativa da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba das bancas com lógica cirúrgica." data-en="Investigative approach to Brazilian History. From Colony to modern Brazilian Reality, breaking exam memorization with surgical logic." data-es="Enfoque investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Approche d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Abordagem investigativa da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba das bancas com lógica cirúrgica.</p>
+
       </div>
       <div class="footer-col">
         <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
