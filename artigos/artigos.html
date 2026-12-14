@@ -3,15 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Artigos | Prisma Histórico</title>
+  <title>Dossiês e Artigos | Prisma Histórico — Editora Digital</title>
+  <meta name="description" content="Explore os dossiês investigativos da Prisma Histórico Editora Digital: Colônia, Império, República, Realidade Brasileira, Patrimônio e Turismo Histórico.">
+  <meta name="theme-color" content="#121212">
+  <link rel="canonical" href="https://prismahistorico.com.br">
+  <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
+
+  <!-- Open Graph (Compartilhamento WhatsApp/Redes Sociais) -->
+  <meta property="og:title" content="Dossiês & Artigos | Prisma Histórico Editora Digital">
+  <meta property="og:description" content="Investigação histórica sem decoreba: dossiês para concursos públicos, cultura e patrimônio brasileiro.">
+  <meta property="og:url" content="https://prismahistorico.com.br">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://prismahistorico.com.br">
+
+  <!-- Fontes e Ícones -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
-  <!--codigo Adsense-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
-     crossorigin="anonymous"></script>
+  <!-- Código Adsense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 
-  
 <style>
 
 *{margin:0;padding:0;box-sizing:border-box}
@@ -30,13 +41,24 @@ body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-w
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:.28s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda)}
+
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+
+/* BARRA DE ROLAGEM DOURADA NO MENU */
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
+
+
+
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
 .prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
 
 /* HERO */
-.hero{background:linear-gradient(rgba(14,14,14,.4),rgba(14,14,14,.92)),url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1400');background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px;width:100vw;margin-left:calc(-50vw + 50%)}
+
+.hero{background:linear-gradient(rgba(14,14,14,.55),rgba(14,14,14,.92)),url('/img/patrimonio-ouro-preto.jpg');background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px;width:100vw;margin-left:calc(-50vw + 50%)}
+
 .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,68px);color:var(--creme);line-height:.9;font-weight:300}
 .hero p{color:var(--ouro);margin:18px 0 30px;font-weight:200;letter-spacing:.06em;opacity:.8}
 .hero span{font-size:9px;opacity:.4;letter-spacing:.3em;font-weight:200;text-transform:uppercase}
@@ -88,23 +110,108 @@ blockquote{border-left:1px solid var(--ouro);padding-left:22px;margin:36px 0;fon
 </head>
 <body>
   <nav class="prisma-nav" id="prismaNav">
-    <div class="prisma-logo"><span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico</div>
-    <div style="display:flex;align-items:center;gap:12px">
-      <div class="lang-switch"><button id="btn-pt-BR" class="active">PT</button><button id="btn-en">EN</button><button id="btn-es">ES</button><button id="btn-fr">FR</button></div>
-      <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
     </div>
-    <ul class="prisma-menu-links">
-      <li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-      <li><a href="sobre.html"><span class="material-icons">info</span><span data-pt-BR="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-      <li><a href="afiliados.html"><span class="material-icons">handshake</span><span data-pt-BR="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-      <li><a href="artigos.html"><span class="material-icons">article</span><span data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-      <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-      <li><a href="quiz.html"><span class="material-icons">quiz</span><span data-pt-BR="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a></li>
-      <li><a href="ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a></li>
-      <li><a href="loja.html"><span class="material-icons">store</span><span data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-      <li><a href="turismo.html"><span class="material-icons">public</span><span data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
-    </ul>
-  </nav>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <ul class="prisma-menu-links">
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
+  </ul>
+</nav>
 
 
 <section class="hero">
@@ -208,18 +315,7 @@ margin-left: calc(-50vw + 50%);
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-<section id="patrimonio" style="background:#0E0E0E; padding:60px 5%; max-width:1280px; margin:0 auto;">
+nnnnn9<section id="patrimonio" style="background:#0E0E0E; padding:60px 5%; max-width:1280px; margin:0 auto;">
 
   <!-- CONTEÚDO: CARD + IMAGEM LADO A LADO - NO SEU PADRÃO -->
   <div style="display:flex; gap:48px; align-items:stretch; flex-wrap:wrap;">

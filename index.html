@@ -156,26 +156,13 @@
   }
 
   /* GAVETA LATERAL DO MENU */
-  .prisma-menu-links {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 340px;
-    max-width: 85vw;
-    height: 100vh;
-    background: #0A0A0A;
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    padding: 105px 28px 40px 28px;
-    gap: 18px;
-    transform: translateX(-100%);
-    transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
-    pointer-events: none;
-    z-index: 10000;
-    border-right: 1px solid var(--borda);
-    overflow-y: auto; /* Permite rolagem em telas menores */
-  }
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+
+/* BARRA DE ROLAGEM DOURADA NO MENU */
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
+
 
   .prisma-nav.menu-aberto .prisma-menu-links {
     transform: translateX(0);

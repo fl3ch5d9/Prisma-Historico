@@ -26,10 +26,20 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif; 
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda)}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+
+/* BARRA DE ROLAGEM DOURADA NO MENU */
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
+
+
+
+
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
 .prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 40px 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda);overflow-y:auto}
 
 
 .secao-manifesto{background:var(--preto);background-image:radial-gradient(900px 500px at 50% 0%, rgba(238,188,108,0.08) 0%, transparent 60%);padding:90px 5%}
@@ -119,29 +129,109 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif; 
 </style>
 </head>
 <body>
+ <nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
 
-<nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
   <div style="display:flex;align-items:center;gap:12px">
     <div class="lang-switch">
-      <button data-lang="pt" class="active">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="fr">FR</button>
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
     </div>
-    <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span> <span data-pt="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span> <span data-pt="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span> <span data-pt="AFILIADOS" data-en="PARTNERS" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span> <span data-pt="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span> <span data-pt="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span> <span data-pt="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span> <span data-pt="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span> <span data-pt="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span> <span data-pt="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
   </ul>
 </nav>
-
-
 
 <div style="max-width:800px;margin:50px auto 60px auto;background:#1A1A1A;border:1px solid rgba(238,188,108,0.12);border-radius:16px;padding:32px 28px">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:10px">
@@ -150,23 +240,24 @@ body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif; 
     </h3>
     <span id="dataLocalizada" style="font-size:12px;opacity:0.5;border:1px solid rgba(238,188,108,0.2);padding:6px 12px;border-radius:20px"></span>
   </div>
-<p style="font-size:14.5px;line-height:1.9;opacity:0.65;margin-bottom:16px"
-data-pt="O Prisma Histórico é um projeto de estudo dedicado à História do Brasil, com foco em Colônia, Império e Primeira República. Foi criado para ajudar estudantes e candidatos a concursos públicos a compreenderem os processos históricos, e não apenas a memorizarem datas. Cada conteúdo investiga as causas dos acontecimentos. Por que o Brasil permaneceu 300 anos sem universidade? Por que a Independência gerou uma dívida de 2 milhões de libras? Por que a primeira bandeira da República se assemelhava à dos Estados Unidos? As respostas a essas perguntas revelam a estrutura econômica, política e social que formou o país."
-data-en="Prisma Histórico is a study project dedicated to Brazilian History, focused on the Colony, Empire and First Republic. It was created to help students and public exam candidates understand historical processes, not just memorize dates. Each content investigates the causes of events. Why did Brazil remain 300 years without a university? Why did Independence generate a debt of 2 million pounds? Why did the first flag of the Republic resemble that of the United States? The answers reveal the economic, political and social structure that formed the country."
-data-es="Prisma Histórico es un proyecto de estudio dedicado a la Historia de Brasil, con enfoque en Colonia, Imperio y Primera República. Fue creado para ayudar a estudiantes y aspirantes a concursos públicos a comprender los procesos históricos, y no solo a memorizar fechas. Cada contenido investiga las causas de los acontecimientos. ¿Por qué Brasil permaneció 300 años sin universidad? ¿Por qué la Independencia generó una deuda de 2 millones de libras? ¿Por qué la primera bandera de la República se parecía a la de Estados Unidos? Las respuestas revelan la estructura económica, política y social que formó el país."
-data-fr="Prisma Histórico est un projet d'étude consacré à l'Histoire du Brésil, axé sur la Colonie, l'Empire et la Première République. Il a été créé pour aider les étudiants et les candidats aux concours publics à comprendre les processus historiques, et pas seulement à mémoriser des dates. Chaque contenu examine les causes des événements. Pourquoi le Brésil est-il resté 300 ans sans université ? Pourquoi l'Indépendance a-t-elle généré une dette de 2 millions de livres ? Pourquoi le premier drapeau de la République ressemblait-il à celui des États-Unis ? Les réponses révèlent la structure économique, politique et sociale qui a formé le pays.">O Prisma Histórico é um projeto de estudo dedicado à História do Brasil, com foco em Colônia, Império e Primeira República. Foi criado para ajudar estudantes e candidatos a concursos públicos a compreenderem os processos históricos, e não apenas a memorizarem datas. Cada conteúdo investiga as causas dos acontecimentos. Por que o Brasil permaneceu 300 anos sem universidade? Por que a Independência gerou uma dívida de 2 milhões de libras? Por que a primeira bandeira da República se assemelhava à dos Estados Unidos? As respostas a essas perguntas revelam a estrutura econômica, política e social que formou o país.</p>
 
-<p style="font-size:14.5px;line-height:1.9;opacity:0.65;margin-bottom:16px"
-data-pt="O método de estudo conecta os períodos históricos à realidade brasileira atual. O atraso na criação de universidades ajuda a explicar a desigualdade de acesso ao poder. A dívida da Independência ajuda a explicar a dependência econômica. A Proclamação da República, realizada sem participação popular, ajuda a explicar o coronelismo, o voto de cabresto e a política do café com leite."
-data-en="The study method connects historical periods to current Brazilian reality. The delay in creating universities helps explain inequality in access to power. The Independence debt helps explain economic dependence. The Proclamation of the Republic, carried out without popular participation, helps explain coronelism, the halter vote and coffee with milk politics."
-data-es="El método de estudio conecta los períodos históricos con la realidad brasileña actual. El retraso en la creación de universidades ayuda a explicar la desigualdad de acceso al poder. La deuda de la Independencia ayuda a explicar la dependencia económica. La Proclamación de la República, realizada sin participación popular, ayuda a explicar el coronelismo, el voto de cabestro y la política del café con leche."
-data-fr="La méthode d'étude relie les périodes historiques à la réalité brésilienne actuelle. Le retard dans la création des universités aide à expliquer l'inégalité d'accès au pouvoir. La dette de l'Indépendance aide à expliquer la dépendance économique. La Proclamation de la République, réalisée sans participation populaire, aide à expliquer le coronélisme, le vote sous emprise et la politique du café au lait.">O método de estudo conecta os períodos históricos à realidade brasileira atual. O atraso na criação de universidades ajuda a explicar a desigualdade de acesso ao poder. A dívida da Independência ajuda a explicar a dependência econômica. A Proclamação da República, realizada sem participação popular, ajuda a explicar o coronelismo, o voto de cabresto e a política do café com leite.</p>
+  <p style="font-size:14.5px;line-height:1.9;opacity:0.75;margin-bottom:16px"
+  data-pt="O Prisma Histórico é um laboratório de investigação dedicado à História do Brasil — da Colônia e Império à República e Realidade Brasileira atual. Criado para candidatos de concursos públicos, estudantes e viajantes curiosos, o projeto substitui a decoreba pela análise forense de evidências. Cada dossiê revela os bastidores ocultos do país: por que o Brasil passou 300 anos sem universidade? Por que a Independência custou uma dívida de 2 milhões de libras? E por que a primeira bandeira da República copiou o modelo dos Estados Unidos?"
+  data-en="Prisma Histórico is an investigative laboratory dedicated to Brazilian History — from Colony and Empire to the Republic and modern Brazilian Reality. Created for public exam candidates, students, and curious travelers, the project replaces rote memorization with forensic evidence analysis. Each dossier reveals the country's hidden backstage: why did Brazil spend 300 years without a university? Why did Independence cost a debt of 2 million pounds? And why did the first Republic flag copy the United States model?"
+  data-es="Prisma Histórico es un laboratorio de investigación dedicado a la Historia de Brasil — desde la Colonia y el Imperio hasta la República y la Realidad Brasileña actual. Creado para aspirantes a concursos públicos, estudiantes y viajeros curiosos, el proyecto reemplaza la memorización por el análisis forense de evidencias. Cada dossier revela los entretelones ocultos del país: ¿por qué Brasil pasó 300 años sin universidad? ¿Por qué la Independencia costó una deuda de 2 millones de libras? ¿Y por qué la primera bandera de la República copió el modelo de Estados Unidos?"
+  data-fr="Prisma Histórico est un laboratoire d'investigation dédié à l'Histoire du Brésil — de la Colonie et de l'Empire à la République et à la Réalité Brésilienne actuelle. Créé pour les candidats aux concours publics, les étudiants et les voyageurs curieux, le projet remplace le par cœur par l'analyse médico-légale des preuves. Chaque dossier révèle les coulisses cachées du pays : pourquoi le Brésil a-t-il passé 300 ans sans université ? Pourquoi l'Indépendance a-t-elle coûté une dette de 2 millions de livres ? Et pourquoi le premier drapeau de la République a-t-il copié le modèle des États-Unis ?">O Prisma Histórico é um laboratório de investigação dedicado à História do Brasil — da Colônia e Império à República e Realidade Brasileira atual. Criado para candidatos de concursos públicos, estudantes e viajantes curiosos, o projeto substitui a decoreba pela análise forense de evidências. Cada dossiê revela os bastidores ocultos do país: por que o Brasil passou 300 anos sem universidade? Por que a Independência custou uma dívida de 2 milhões de libras? E por que a primeira bandeira da República copiou o modelo dos Estados Unidos?</p>
 
-<p style="font-size:14.5px;line-height:1.9;opacity:0.65"
-data-pt="Aqui você encontra resumos organizados por período, linhas do tempo, mapas das contradições históricas, questões comentadas e dossiês que relacionam o passado colonial ao Brasil de hoje. O conteúdo utiliza linguagem direta, objetiva e sem romantização, para um estudo eficiente e lógico."
-data-en="Here you will find summaries organized by period, timelines, maps of historical contradictions, commented questions and dossiers that relate the colonial past to today's Brazil. The content uses direct, objective language, without romanticization, for efficient and logical study."
-data-es="Aquí encontrará resúmenes organizados por período, líneas de tiempo, mapas de contradicciones históricas, preguntas comentadas y expedientes que relacionan el pasado colonial con el Brasil de hoy. El contenido utiliza un lenguaje directo, objetivo y sin romantización, para un estudio eficiente y lógico."
-data-fr="Vous trouverez ici des résumés organisés par période, des chronologies, des cartes des contradictions historiques, des questions commentées et des dossiers qui relient le passé colonial au Brésil d'aujourd'hui. Le contenu utilise un langage direct, objectif et sans romantisation, pour une étude efficace et logique.">Aqui você encontra resumos organizados por período, linhas do tempo, mapas das contradições históricas, questões comentadas e dossiês que relacionam o passado colonial ao Brasil de hoje. O conteúdo utiliza linguagem direta, objetiva e sem romantização, para um estudo eficiente e lógico.</p>
+  <p style="font-size:14.5px;line-height:1.9;opacity:0.75;margin-bottom:16px"
+  data-pt="Mais do que preparar para provas de alto nível, nossa metodologia conecta os documentos do passado à cultura, ao patrimônio material e ao turismo histórico. Ao investigar as rotas do ouro em Minas Gerais, os casarões coloniais do Nordeste ou a arquitetura imperial do Rio de Janeiro, você aprende a ler as cidades brasileiras como cenas vivas da nossa formação econômica, política e social — sem romantização e com rigor histórico."
+  data-en="More than preparing for high-level exams, our methodology connects past documents to culture, material heritage, and historical tourism. By investigating the gold routes in Minas Gerais, the colonial mansions of the Northeast, or the imperial architecture of Rio de Janeiro, you learn to read Brazilian cities as living scenes of our economic, political, and social formation — without romanticization and with historical rigor."
+  data-es="Más que preparar para exámenes de alto nivel, nuestra metodología conecta los documentos del pasado con la cultura, el patrimonio material y el turismo histórico. Al investigar las rutas del oro en Minas Gerais, las casonas coloniales del Nordeste o la arquitectura imperial de Río de Janeiro, aprendes a leer las ciudades brasileñas como escenas vivas de nuestra formación económica, política y social — sin romantización y con rigor histórico."
+  data-fr="Plus que de préparer aux examens de haut niveau, notre méthodologie relie les documents du passé à la culture, au patrimoine matériel et au tourisme historique. En enquêtant sur les routes de l'or du Minas Gerais, les demeures coloniales du Nord-Est ou l'architecture impériale de Rio de Janeiro, vous apprenez à lire les villes brésiliennes comme des scènes vivantes de notre formation économique, politique et sociale — sans romantisation et avec rigueur historique.">Mais do que preparar para provas de alto nível, nossa metodologia conecta os documentos do passado à cultura, ao patrimônio material e ao turismo histórico. Ao investigar as rotas do ouro em Minas Gerais, os casarões coloniais do Nordeste ou a arquitetura imperial do Rio de Janeiro, você aprende a ler as cidades brasileiras como cenas vivas da nossa formação econômica, política e social — sem romantização e com rigor histórico.</p>
+
+  <p style="font-size:14.5px;line-height:1.9;opacity:0.75"
+  data-pt="Em nosso acervo e vitrine editorial, esse conhecimento ganha forma em e-books exclusivos, mapas mentais, guias de patrimônio e dossiês temáticos. Seja para gabaritar questões das principais bancas do país ou para explorar o patrimônio cultural brasileiro com olhar de investigador, o Prisma Histórico entrega roteiros lógicos e aprofundados para você dominar a história por trás de cada monumento e documento."
+  data-en="In our archive and editorial showcase, this knowledge takes shape in exclusive e-books, mind maps, heritage guides, and thematic dossiers. Whether to ace questions from the country's top exam boards or to explore Brazilian cultural heritage with an investigator's eye, Prisma Histórico delivers logical, in-depth guides for you to master the history behind every monument and document."
+  data-es="En nuestro archivo y vitrina editorial, este conocimiento toma forma en e-books exclusivos, mapas mentales, guías de patrimonio y dossieres temáticos. Ya sea para acertar preguntas de los principales tribunales examinadores del país o para explorar el patrimonio cultural brasileño con mirada de investigador, Prisma Histórico ofrece guías lógicas y profundas para dominar la historia detrás de cada monumento y documento."
+  data-fr="Dans nos archives et notre vitrine éditoriale, ce savoir prend forme dans des e-books exclusifs, des cartes mentales, des guides du patrimoine et des dossiers thématiques. Que ce soit pour réussir les questions des principaux jurys de concours du pays ou pour explorer le patrimoine culturel brésilien avec un œil d'enquêteur, Prisma Histórico propose des guides logiques et approfondis pour maîtriser l'histoire derrière chaque monument et document.">Em nosso acervo e vitrine editorial, esse conhecimento ganha forma em e-books exclusivos, mapas mentais, guias de patrimônio e dossiês temáticos. Seja para gabaritar questões das principais bancas do país ou para explorar o patrimônio cultural brasileiro com olhar de investigador, o Prisma Histórico entrega roteiros lógicos e aprofundados para você dominar a história por trás de cada monumento e documento.</p>
 </div>
 
 <!-- SEU MANIFESTO E CARDS CONTINUAM AQUI -->
@@ -204,21 +295,83 @@ data-fr="Vous trouverez ici des résumés organisés par période, des chronolog
 </footer>
 
 <script>
-const nav=document.getElementById('prismaNav'), btnMenu=document.getElementById('btnMenu');
-btnMenu.addEventListener('click',e=>{e.stopPropagation(); nav.classList.toggle('menu-aberto'); document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
-document.addEventListener('click',e=>{ if(!e.target.closest('#prismaNav')){ nav.classList.remove('menu-aberto'); document.body.style.overflow=''; }});
-function setLang(l){
-  localStorage.setItem('prisma_lang',l);
-  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b.dataset.lang===l));
-  document.querySelectorAll('[data-pt]').forEach(el=>{ const t=el.getAttribute('data-'+l); if(t) el.innerHTML=t; });
-  var m={'pt':'pt-BR',en:'en-US',es:'es-ES',fr:'fr-FR'},z={'pt':'America/Sao_Paulo',en:'America/New_York',es:'Europe/Madrid',fr:'Europe/Paris'};
-  try{var f=new Intl.DateTimeFormat(m[l],{dateStyle:'long',timeZone:z[l]});document.getElementById('dataLocalizada').textContent=f.format(new Date());document.getElementById('ano').textContent=new Date().getFullYear()}catch(e){}
-  var btn=document.getElementById('btnTopo'); if(btn){ btn.style.display='flex'; btn.classList.toggle('mostrar',window.scrollY>100); }
-}
-document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-setLang(localStorage.getItem('prisma_lang')||'pt');
-document.getElementById('btnTopo').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-window.addEventListener('scroll',()=>{ var b=document.getElementById('btnTopo'); if(b){ b.style.display='flex'; b.classList.toggle('mostrar',window.scrollY>100);} });
+  // 1. CONTROLE DO MENU LATERAL
+  const nav = document.getElementById('prismaNav');
+  const btnMenu = document.getElementById('btnMenu');
+
+  if (btnMenu && nav) {
+    btnMenu.addEventListener('click', (e) => {
+      e.stopPropagation();
+      nav.classList.toggle('menu-aberto');
+      document.body.style.overflow = nav.classList.contains('menu-aberto') ? 'hidden' : '';
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!nav.contains(e.target)) {
+        nav.classList.remove('menu-aberto');
+        document.body.style.overflow = '';
+      }
+    });
+  }
+
+  // 2. TRADUÇÃO UNIFICADA (FUNCIONA PARA data-pt-BR E data-pt)
+  function aplicarTraducao(lang) {
+    // Normaliza o código do idioma (ex: 'pt' vira 'pt-BR' para o botão)
+    const idiomaCompleto = (lang === 'pt' || lang === 'pt-BR') ? 'pt-BR' : lang;
+    const idiomaCurto = (lang === 'pt' || lang === 'pt-BR') ? 'pt' : lang;
+
+    localStorage.setItem('prisma_lang', idiomaCompleto);
+
+    // Ativa o botão correspondente
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    const btnAtivo = document.getElementById('btn-' + idiomaCompleto) || document.querySelector(`[data-lang="${idiomaCurto}"]`);
+    if (btnAtivo) btnAtivo.classList.add('active');
+
+    // Traduz elementos novos (data-pt-BR, data-en, etc.)
+    document.querySelectorAll('[data-pt-BR]').forEach(el => {
+      const texto = el.getAttribute('data-' + idiomaCompleto) || el.getAttribute('data-pt-BR');
+      if (texto) el.textContent = texto;
+    });
+
+    // Traduz elementos antigos da página (data-pt, data-en, etc.)
+    document.querySelectorAll('[data-pt]').forEach(el => {
+      const texto = el.getAttribute('data-' + idiomaCurto) || el.getAttribute('data-pt');
+      if (texto) el.innerHTML = texto;
+    });
+
+    // Atualiza data e ano no rodapé (se existirem na página)
+    const locales = { 'pt-BR': 'pt-BR', 'en': 'en-US', 'es': 'es-ES', 'fr': 'fr-FR' };
+    const zones = { 'pt-BR': 'America/Sao_Paulo', 'en': 'America/New_York', 'es': 'Europe/Madrid', 'fr': 'Europe/Paris' };
+    try {
+      const dataEl = document.getElementById('dataLocalizada');
+      if (dataEl) {
+        dataEl.textContent = new Intl.DateTimeFormat(locales[idiomaCompleto], { dateStyle: 'long', timeZone: zones[idiomaCompleto] }).format(new Date());
+      }
+      const anoEl = document.getElementById('anoAtual') || document.getElementById('ano');
+      if (anoEl) anoEl.textContent = new Date().getFullYear();
+    } catch (e) {}
+  }
+
+  // Eventos nos botões de idioma
+  document.querySelectorAll('.lang-switch button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btn.id ? btn.id.replace('btn-', '') : btn.dataset.lang;
+      aplicarTraducao(lang);
+    });
+  });
+
+  // Inicializa o idioma salvo
+  aplicarTraducao(localStorage.getItem('prisma_lang') || 'pt-BR');
+
+  // 3. BOTÃO VOLTAR AO TOPO
+  const btnTopo = document.getElementById('btnTopo');
+  if (btnTopo) {
+    btnTopo.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    window.addEventListener('scroll', () => {
+      btnTopo.style.display = 'flex';
+      btnTopo.classList.toggle('mostrar', window.scrollY > 100);
+    });
+  }
 </script>
 
   

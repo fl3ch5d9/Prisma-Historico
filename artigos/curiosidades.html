@@ -1,38 +1,50 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-pt-BR="Curiosidades - Prisma Histórico" data-en="Curiosities - Prisma Histórico" data-es="Curiosidades - Prisma Histórico" data-fr="Curiosités - Prisma Histórico">Curiosidades - Prisma Histórico</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<!--codigo Adsense-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745"
-     crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-pt-BR="Pistas Ocultas | Prisma Histórico — Editora Digital" data-en="Hidden Clues | Prisma Histórico — Digital Publisher" data-es="Pistas Ocultas | Prisma Histórico — Editorial Digital" data-fr="Indices Cachés | Prisma Histórico — Éditeur Numérique">Pistas Ocultas | Prisma Histórico — Editora Digital</title>
+  <meta name="description" content="Descubra as pistas ocultas, fatos pouco conhecidos e documentos reveladores da História do Brasil investigados pela Prisma Histórico Editora Digital.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 
 <style>
 
 :root{ --ouro:#eebc6c; --preto:#121212; --creme:#F5F5F0; --sepia:#d8c9a8; --preto2:#1A1A1A; --borda:rgba(238,188,108,0.12); --vermelho:#ff4d4d; }
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif; font-weight:200; -webkit-font-smoothing:antialiased; padding-top:72px;}
-
 .prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cormorant Garamond';font-size:26px;letter-spacing:0.18em;z-index:10001; font-weight:300;}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:0.18em;z-index:10002;font-weight:300}
 .prisma-logo span{color:var(--ouro);font-weight:400}
-.lang-switch{display:flex;gap:6px;z-index:10001}
-.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px; font-weight:200; letter-spacing:0.08em; min-width:38px; min-height:34px;}
+.lang-switch{display:flex;gap:6px;z-index:10002}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;font-weight:200;letter-spacing:0.08em;min-width:38px;min-height:34px;transition:.2s}
 .lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
 
-.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
-.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:0.4s}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+/* BOTÃO HAMBÚRGUER COM X CENTRALIZADO */
+.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;position:relative;display:flex;justify-content:center;align-items:center;z-index:10002;border-radius:50%}
+.prisma-menu-hamburguer span{position:absolute;width:20px;height:1px;background:var(--ouro);display:block;transition:0.4s}
+.prisma-menu-hamburguer span:nth-child(1){transform:translateY(-6px)}
+.prisma-menu-hamburguer span:nth-child(2){transform:translateY(0)}
+.prisma-menu-hamburguer span:nth-child(3){transform:translateY(6px)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:rotate(-45deg)}
 
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10000;border-right:1px solid var(--borda)}
+/* GAVETA LATERAL COM OVERFLOW DOURADO */
+
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda);overflow-y:scroll;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7; font-weight:200;}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
+.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.75;font-weight:300;transition:.2s}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+.prisma-menu-links .material-icons{font-size:18px;color:var(--ouro)}
 
 main{padding-top:40px}
 .container{max-width:1200px;margin:auto;padding:0 5%}
@@ -79,69 +91,194 @@ main{padding-top:40px}
 </style>
 </head>
 <body>
+
+
 <nav class="prisma-nav" id="prismaNav">
-    <div class="prisma-logo"><span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> <span data-pt-BR="Histórico" data-en="History" data-es="Histórico" data-fr="Historique">Histórico</span></div>
-    <div style="display:flex;align-items:center;gap:12px">
-      <div class="lang-switch">
-        <button id="btn-pt-BR" class="active">PT</button>
-        <button id="btn-en">EN</button>
-        <button id="btn-es">ES</button>
-        <button id="btn-fr">FR</button>
-      </div>
-      <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
     </div>
-   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span><span data-pt-BR="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span><span data-pt-BR="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span><span data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span><span data-pt-BR="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span><span data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span><span data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
- </ul>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <ul class="prisma-menu-links">
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
+  </ul>
 </nav>
+
 <main>
   <section class="section curiosidades">
     <div class="container">
-      <h2 class="subtitulo-secao" data-pt-BR="Curiosidades da Colonização" data-en="Curiosities of Colonization" data-es="Curiosidades de la Colonización" data-fr="Curiosités de la Colonisation">Curiosidades da Colonização</h2>
-      <p class="subtitulo-secao-menor" data-pt-BR="Da Colônia à Primeira República — o que os livros não te contam" data-en="From Colony to First Republic — what books don't tell you" data-es="De la Colonia a la Primera República — lo que los libros no cuentan" data-fr="De la Colonie à la Première République — ce que les livres ne disent pas">Da Colônia à Primeira República — o que os livros não te contam</p>
-      <p class="texto-intro" data-pt-BR="Histórias que ficaram escondidas nos arquivos da Torre do Tombo e nos porões dos engenhos. Sem decoreba, só o Brasil real." data-en="Stories hidden in the Torre do Tombo archives and plantation cellars. No memorization, just real Brazil." data-es="Historias escondidas en los archivos de la Torre do Tombo y los sótanos de los ingenios. Sin memorización, solo Brasil real." data-fr="Histoires cachées dans les archives de la Torre do Tombo et les caves des plantations. Pas de par cœur, juste le vrai Brésil.">Histórias que ficaram escondidas nos arquivos da Torre do Tombo e nos porões dos engenhos. Sem decoreba, só o Brasil real.</p>
+      <h2 class="subtitulo-secao" data-pt-BR="Pistas Ocultas da História" data-en="Hidden Clues of History" data-es="Pistas Ocultas de la Historia" data-fr="Indices Cachés de l'Histoire">Pistas Ocultas da História</h2>
+      <p class="subtitulo-secao-menor" data-pt-BR="Da Colônia à República — o que os livros não te contam" data-en="From Colony to Republic — what books don't tell you" data-es="De la Colonia a la República — lo que los libros no cuentan" data-fr="De la Colonie à la République — ce que les livres ne disent pas">Da Colônia à República — o que os livros não te contam</p>
+      <p class="texto-intro" data-pt-BR="Evidências que ficaram escondidas nos arquivos da Torre do Tombo, nos casarões coloniais e nos bastidores do Império. Clique em cada pista para abrir o dossiê completo." data-en="Evidence hidden in the Torre do Tombo archives, colonial mansions, and Empire backstage. Click each clue to open the full dossier." data-es="Evidencias escondidas en los archivos de la Torre do Tombo, casonas coloniales y entretelones del Imperio. Haz clic en cada pista para abrir el dossier." data-fr="Preuves cachées dans les archives de la Torre do Tombo, les demeures coloniales et les coulisses de l'Empire. Cliquez sur chaque indice pour ouvrir le dossier.">Evidências que ficaram escondidas nos arquivos da Torre do Tombo, nos casarões coloniais e nos bastidores do Império. Clique em cada pista para abrir o dossiê completo.</p>
 
-      <h3 class="titulo-categoria"><span class="barra-laranja"></span><span data-pt-BR="Medicina e Doenças Bizarras" data-en="Medicine and Bizarre Diseases" data-es="Medicina y Enfermedades Extrañas" data-fr="Médecine et Maladies Bizarres">Medicina e Doenças Bizarras</span></h3>
+      <!-- CATEGORIA 1 -->
+      <h3 class="titulo-categoria"><span class="barra-laranja"></span><span data-pt-BR="Medicina e Cotidiano Colonial" data-en="Medicine and Colonial Daily Life" data-es="Medicina y Cotidiano Colonial" data-fr="Médecine et Quotidien Colonial">Medicina e Cotidiano Colonial</span></h3>
       <div class="grid-3">
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Fezes de cavalo na roupa" data-en="Horse feces on clothes" data-es="Heces de caballo en la ropa" data-fr="Crottin de cheval sur les vêtements">Fezes de cavalo na roupa</h3><p data-pt-BR="Sem sabão? Lavadeiras misturavam fezes de cavalo com gordura pra 'clarear' sua camisa branca." data-en="No soap? Washerwomen mixed horse feces with fat to 'bleach' your white shirt." data-es="¿Sin jabón? Las lavanderas mezclaban heces de caballo con grasa para 'blanquear' tu camisa." data-fr="Pas de savon? Les lavandières mélangeaient du crottin de cheval avec de la graisse pour 'blanchir' votre chemise.">Sem sabão? Lavadeiras misturavam fezes de cavalo com gordura pra "clarear" sua camisa branca.</p></div></article>
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Tratamentos com mercúrio" data-en="Mercury treatments" data-es="Tratamientos con mercurio" data-fr="Traitements au mercure">Tratamentos com mercúrio</h3><p data-pt-BR="Pegou sífilis? O médico passava mercúrio na pele. Matava mais que a doença." data-en="Got syphilis? The doctor rubbed mercury on your skin. It killed more than the disease." data-es="¿Sífilis? El médico frotaba mercurio en la piel. Mataba más que la enfermedad." data-fr="Syphilis? Le médecin frottait du mercure sur la peau. Ça tuait plus que la maladie.">Pegou sífilis? O médico passava mercúrio na pele. Matava mais que a doença.</p></div></article>
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Sangrias para tudo" data-en="Bloodletting for everything" data-es="Sangrías para todo" data-fr="Saignées pour tout">Sangrias para tudo</h3><p data-pt-BR="Com febre? Te cortavam. Com dor de cabeça? Te cortavam. Era tirar o 'sangue ruim'." data-en="Fever? They cut you. Headache? They cut you. It was about removing 'bad blood'." data-es="¿Fiebre? Te cortaban. ¿Dolor de cabeza? Te cortaban. Era quitar la 'sangre mala'." data-fr="Fièvre? On vous coupait. Mal de tête? On vous coupait. Il fallait enlever le 'mauvais sang'.">Com febre? Te cortavam. Com dor de cabeça? Te cortavam. Era tirar o "sangue ruim".</p></div></article>
+        <article class="card" onclick="abrirDossie(0)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Fezes de cavalo na roupa" data-en="Horse feces on clothes" data-es="Heces de caballo en la ropa" data-fr="Crottin de cheval sur les vêtements">Fezes de cavalo na roupa</h3><p data-pt-BR="Sem sabão? Lavadeiras misturavam fezes de cavalo com gordura pra 'clarear' sua camisa branca." data-en="No soap? Washerwomen mixed horse feces with fat to 'bleach' your white shirt." data-es="¿Sin jabón? Las lavanderas mezclaban heces de caballo con grasa para 'blanquear' tu camisa." data-fr="Pas de savon? Les lavandières mélangeaient du crottin de cheval avec de la graisse pour 'blanchir' votre chemise.">Sem sabão? Lavadeiras misturavam fezes de cavalo com gordura pra "clarear" sua camisa branca.</p></div></article>
+        <article class="card" onclick="abrirDossie(1)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Tratamentos com mercúrio" data-en="Mercury treatments" data-es="Tratamientos con mercurio" data-fr="Traitements au mercure">Tratamentos com mercúrio</h3><p data-pt-BR="Pegou sífilis? O médico passava mercúrio na pele. Matava mais que a doença." data-en="Got syphilis? The doctor rubbed mercury on your skin. It killed more than the disease." data-es="¿Sífilis? El médico frotaba mercurio en la piel. Mataba más que la enfermedad." data-fr="Syphilis? Le médecin frottait du mercure sur la peau. Ça tuait plus que la maladie.">Pegou sífilis? O médico passava mercúrio na pele. Matava mais que a doença.</p></div></article>
+        <article class="card" onclick="abrirDossie(2)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Sangrias para tudo" data-en="Bloodletting for everything" data-es="Sangrías para todo" data-fr="Saignées pour tout">Sangrias para tudo</h3><p data-pt-BR="Com febre? Te cortavam. Com dor de cabeça? Te cortavam. Era tirar o 'sangue ruim'." data-en="Fever? They cut you. Headache? They cut you. It was about removing 'bad blood'." data-es="¿Fiebre? Te cortaban. ¿Dolor de cabeza? Te cortaban. Era quitar la 'sangre mala'." data-fr="Fièvre? On vous coupait. Mal de tête? On vous coupait. Il fallait enlever le 'mauvais sang'.">Com febre? Te cortavam. Com dor de cabeça? Te cortavam. Era tirar o "sangue ruim".</p></div></article>
       </div>
 
-      <h3 class="titulo-categoria"><span class="barra-vermelha"></span><span data-pt-BR="Ditados e Torturas" data-en="Sayings and Tortures" data-es="Dichos y Torturas" data-fr="Dictons et Tortures">Ditados e Torturas</span></h3>
+      <!-- CATEGORIA 2 -->
+      <h3 class="titulo-categoria"><span class="barra-vermelha"></span><span data-pt-BR="Ditados, Repressão e Mineração" data-en="Sayings, Repression and Mining" data-es="Dichos, Represión y Minería" data-fr="Dictons, Répression et Exploitation Minière">Ditados, Repressão e Mineração</span></h3>
       <div class="grid-3">
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Origem do 'sem eira nem beira'" data-en="Origin of 'no eaves nor trim'" data-es="Origen del 'sin alero ni borde'" data-fr="Origine du 'sans auvent ni bordure'">Origem do "sem eira nem beira"</h3><p data-pt-BR="Quem não tinha ornamento no telhado era pobre. Daí o ditado." data-en="Those without roof ornaments were poor. Hence the saying." data-es="Quien no tenía adorno en el techo era pobre. De ahí el dicho." data-fr="Ceux sans ornements sur le toit étaient pauvres. D'où le dicton.">Quem não tinha ornamento no telhado era pobre. Daí o ditado.</p></div></article>
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="O tronco" data-en="The stocks" data-es="El cepo" data-fr="Le carcan">O tronco</h3><p data-pt-BR="Instrumento de tortura em praça pública. Ficava dias ao sol." data-en="Torture instrument in public square. Days under the sun." data-es="Instrumento de tortura en plaza pública. Días al sol." data-fr="Instrument de torture sur la place publique. Des jours au soleil.">Instrumento de tortura em praça pública. Ficava dias ao sol.</p></div></article>
-        <article class="card"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="A máscara de flandres" data-en="The Flanders mask" data-es="La máscara de Flandes" data-fr="Le masque de Flandre">A máscara de flandres</h3><p data-pt-BR="Escravizados que trabalhavam na mineração usavam máscara de ferro pra não engolir ouro." data-en="Enslaved miners wore iron masks to not swallow gold." data-es="Esclavizados en la minería usaban máscara de hierro para no tragar oro." data-fr="Les esclaves mineurs portaient un masque de fer pour ne pas avaler d'or.">Escravizados que trabalhavam na mineração usavam máscara de ferro pra não engolir ouro.</p></div></article>
+        <article class="card" onclick="abrirDossie(3)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Origem do 'sem eira nem beira'" data-en="Origin of 'no eaves nor trim'" data-es="Origen del 'sin alero ni borde'" data-fr="Origine du 'sans auvent ni bordure'">Origem do "sem eira nem beira"</h3><p data-pt-BR="Quem não tinha ornamento no telhado era pobre. Daí o ditado." data-en="Those without roof ornaments were poor. Hence the saying." data-es="Quien no tenía adorno en el techo era pobre. De ahí el dicho." data-fr="Ceux sans ornements sur le toit étaient pauvres. D'où le dicton.">Quem não tinha ornamento no telhado era pobre. Daí o ditado.</p></div></article>
+        <article class="card" onclick="abrirDossie(4)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="O tronco e o pelourinho" data-en="The stocks and pillory" data-es="El cepo y la picota" data-fr="Le carcan et le pilori">O tronco e o pelourinho</h3><p data-pt-BR="Instrumento de tortura e símbolo da autoridade da Coroa em praça pública." data-en="Torture instrument and symbol of Crown authority in public squares." data-es="Instrumento de tortura y símbolo de la autoridad de la Corona en plazas." data-fr="Instrument de torture et symbole de l'autorité de la Couronne sur les places.">Instrumento de tortura e símbolo da autoridade da Coroa em praça pública.</p></div></article>
+        <article class="card" onclick="abrirDossie(5)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="A máscara de flandres" data-en="The Flanders mask" data-es="La máscara de Flandes" data-fr="Le masque de Flandre">A máscara de flandres</h3><p data-pt-BR="Escravizados que trabalhavam na mineração usavam máscara de ferro pra não engolir ouro." data-en="Enslaved miners wore iron masks to not swallow gold." data-es="Esclavizados en la minería usaban máscara de hierro para no tragar oro." data-fr="Les esclaves mineurs portaient un masque de fer pour ne pas avaler d'or.">Escravizados que trabalhavam na mineração usavam máscara de ferro pra não engolir ouro.</p></div></article>
+      </div>
+
+      <!-- CATEGORIA 3 (NOVAS PISTAS) -->
+      <h3 class="titulo-categoria"><span class="barra-laranja"></span><span data-pt-BR="Patrimônio, Contrabando e Vigilância" data-en="Heritage, Smuggling and Surveillance" data-es="Patrimonio, Contrabando y Vigilancia" data-fr="Patrimoine, Contrebande et Surveillance">Patrimônio, Contrabando e Vigilância</span></h3>
+      <div class="grid-3">
+        <!-- TROCAR IMAGEM: escultura barroca / santo do pau oco -->
+        <article class="card" onclick="abrirDossie(6)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="O 'Santo do Pau Oco'" data-en="The 'Hollow Wood Saint'" data-es="El 'Santo de Palo Hueco'" data-fr="Le 'Saint de Bois Creux'">O "Santo do Pau Oco"</h3><p data-pt-BR="Imagens sacras esculpidas em madeira oca escondiam ouro em pó e diamantes para driblar os impostos da Coroa." data-en="Sacred wooden sculptures hid gold dust and diamonds to evade Crown taxes." data-es="Imágenes sacras talladas en madera hueca escondían oro en polvo para evadir impuestos." data-fr="Des sculptures sacrées en bois creux cachaient de la poudre d'or pour éviter les impôts.">Imagens sacras esculpidas em madeira oca escondiam ouro em pó e diamantes para driblar os impostos da Coroa.</p></div></article>
+        
+        <!-- TROCAR IMAGEM: janela muxarabi Paraty ou Diamantina -->
+        <article class="card" onclick="abrirDossie(7)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="As Gelosias e Muxarabis" data-en="Lattices and Mashrabiyas" data-es="Celosías y Ajimeces" data-fr="Jalousies et Moucharabiehs">As Gelosias e Muxarabis</h3><p data-pt-BR="Treliças de madeira nas janelas coloniais permitiam que as mulheres observassem a rua sem serem vistas." data-en="Wooden lattices on colonial windows allowed women to watch the street unseen." data-es="Celosías de madera en ventanas coloniales permitían a las mujeres mirar sin ser vistas." data-fr="Des treillis en bois aux fenêtres coloniales permettaient aux femmes d'observer sans être vues.">Treliças de madeira nas janelas coloniais permitiam que as mulheres observassem a rua sem serem vistas.</p></div></article>
+        
+        <!-- TROCAR IMAGEM: gravura Rio de Janeiro século XIX -->
+        <article class="card" onclick="abrirDossie(8)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="Os 'Tigres' do Rio de Janeiro" data-en="The 'Tigers' of Rio de Janeiro" data-es="Los 'Tigres' de Río de Janeiro" data-fr="Les 'Tigres' de Rio de Janeiro">Os "Tigres" do Rio de Janeiro</h3><p data-pt-BR="Sem rede de esgoto até meados do século XIX, barris de dejetos eram carregados até o mar à noite." data-en="With no sewage system until the mid-19th century, waste barrels were carried to the sea at night." data-es="Sin alcantarillado hasta mediados del siglo XIX, barriles de desechos eran llevados al mar de noche." data-fr="Sans égouts jusqu'au milieu du XIXe siècle, des tonneaux de déchets étaient portés à la mer la nuit.">Sem rede de esgoto até meados do século XIX, barris de dejetos eram carregados até o mar à noite.</p></div></article>
+      </div>
+
+      <!-- CATEGORIA 4 (NOVAS PISTAS) -->
+      <h3 class="titulo-categoria"><span class="barra-vermelha"></span><span data-pt-BR="Bastidores do Poder, Leis e República" data-en="Backstage of Power, Laws and Republic" data-es="Entretelones del Poder, Leyes y República" data-fr="Coulisses du Pouvoir, Lois et République">Bastidores do Poder, Leis e República</span></h3>
+      <div class="grid-3">
+        <!-- TROCAR IMAGEM: bandeira provisória 1889 -->
+        <article class="card" onclick="abrirDossie(9)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="A Bandeira de 4 Dias (1889)" data-en="The 4-Day Flag (1889)" data-es="La Bandera de 4 Días (1889)" data-fr="Le Drapeau de 4 Jours (1889)">A Bandeira de 4 Dias (1889)</h3><p data-pt-BR="Logo após a Proclamação da República, o Brasil hasteou uma bandeira listrada copiada dos Estados Unidos." data-en="Right after the Proclamation of the Republic, Brazil hoisted a striped flag copied from the USA." data-es="Tras la Proclamación de la República, Brasil izó una bandera rayada copiada de Estados Unidos." data-fr="Juste après la Proclamation de la République, le Brésil a hissé un drapeau rayé copié des États-Unis.">Logo após a Proclamação da República, o Brasil hasteou uma bandeira listrada copiada dos Estados Unidos.</p></div></article>
+
+        <!-- TROCAR IMAGEM: documento manuscrito século XIX -->
+        <article class="card" onclick="abrirDossie(10)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="A 'Lei para Inglês Ver'" data-en="The 'Law for the English to See'" data-es="La 'Ley para que vea el Inglés'" data-fr="La 'Loi pour la Galerie Anglaise'">A "Lei para Inglês Ver"</h3><p data-pt-BR="A expressão nasceu da Lei Feijó (1831), criada apenas para fingir o fim do tráfico diante da Inglaterra." data-en="The expression came from the Feijó Law (1831), created just to fake ending the slave trade before England." data-es="La expresión nació de la Ley Feijó (1831), creada solo para fingir el fin de la trata ante Inglaterra." data-fr="L'expression vient de la Loi Feijó (1831), créée juste pour feindre la fin de la traite face à l'Angleterre.">A expressão nasceu da Lei Feijó (1831), criada apenas para fingir o fim do tráfico diante da Inglaterra.</p></div></article>
+
+        <!-- TROCAR IMAGEM: bonde antigo Rio de Janeiro -->
+        <article class="card" onclick="abrirDossie(11)" style="cursor:pointer"><img src="../img/colonia-imp-pr.webp" class="card-img"><div class="card-content"><h3 data-pt-BR="A Revolta do Vintém (1880)" data-en="The Vintém Revolt (1880)" data-es="La Revuelta del Vintém (1880)" data-fr="La Révolte du Vintém (1880)">A Revolta do Vintém (1880)</h3><p data-pt-BR="Um imposto de apenas 20 réis na passagem dos bondes derrubou ministros e abalou Dom Pedro II." data-en="A tax of just 20 réis on tram tickets toppled ministers and shook Emperor Pedro II." data-es="Un impuesto de solo 20 réis en los tranvías derribó ministros y sacudió a Dom Pedro II." data-fr="Une taxe de seulement 20 réis sur les tramways a renversé des ministres et ébranlé Dom Pedro II.">Um imposto de apenas 20 réis na passagem dos bondes derrubou ministros e abalou Dom Pedro II.</p></div></article>
       </div>
 
       <div class="cta-ebook">
-       <h3 data-pt-BR="Quer desvendar os costumes ocultos e a verdadeira historiografia da época?" data-en="Want to uncover the hidden customs and true historiography of the era?" data-es="¿Quieres desvelar las costumbres ocultas y la verdadera historiografía de la época?" data-fr="Voulez-vous découvrir les coutumes cachées et la véritable historiographie de l'époque?">Quer desvendar os costumes ocultos e a verdadeira historiografia da época?</h3>
+        <h3 data-pt-BR="Quer desvendar os documentos ocultos e a verdadeira historiografia da época?" data-en="Want to uncover the hidden customs and true historiography of the era?" data-es="¿Quieres desvelar las costumbres ocultas y la verdadera historiografía de la época?" data-fr="Voulez-vous découvrir les coutumes cachées et la véritable historiographie de l'époque?">Quer desvendar os documentos ocultos e a verdadeira historiografia da época?</h3>
+   <p data-pt-BR="O que você leu aqui é apenas uma amostra do nosso método de estudo. Nos e-books da Prisma Histórico Editora Digital, aplicamos o Método Dr. Watson para conectar documentos originais, processos históricos e a história do cotidiano que ficou fora dos livros tradicionais, preparando você com rigor histórico para gabaritar qualquer prova." data-en="What you read here is just a sample of our study method. In Prisma Histórico Digital Publisher e-books, we apply the Dr. Watson Method to connect original documents, historical processes, and the history of daily life left out of traditional textbooks, preparing you with historical rigor to ace any exam." data-es="Lo que leíste aquí es solo una muestra de nuestro método de estudio. En los e-books de Prisma Histórico Editorial Digital aplicamos el Método Dr. Watson para conectar documentos originales, procesos históricos y la historia de la vida cotidiana que quedó fuera de los libros tradicionales, preparándote con rigor histórico para aprobar cualquier examen." data-fr="Ce que vous avez lu ici n'est qu'un échantillon de notre méthode d'étude. Dans les e-books de Prisma Histórico Éditeur Numérique, nous appliquons la Méthode Dr. Watson pour relier documents originaux, processus historiques et histoire du quotidien absente des manuels traditionnels, vous préparant avec rigueur historique à réussir tout examen.">O que você leu aqui é apenas uma amostra do nosso método de estudo. Nos e-books da Prisma Histórico Editora Digital, aplicamos o Método Dr. Watson para conectar documentos originais, processos históricos e a história do cotidiano que ficou fora dos livros tradicionais, preparando você com rigor histórico para gabaritar qualquer prova.</p>
 
-       
-        <p data-pt-BR="O e-book conta com fontes históricas completas para você usar nos Concursos Públicos e nunca mais esquecer." data-en="The e-book features complete historical sources for you to use in Public Exams and never forget." data-es="El e-book cuenta con fuentes históricas completas para que as corrijas en los Concursos Públicos y nunca mais olvides." data-fr="L'e-book dispose de sources historiques complètes à utiliser dans les Concours Publics et à ne jamais oublier.">O e-book conta com fontes históricas completas para você usar nos Concursos Públicos e nunca mais esquecer.</p>
- 
-        
-        <a href="ebook.html" class="btn-cta" data-pt-BR="QUERO O E-BOOK COMPLETO →" data-en="I WANT THE FULL E-BOOK →" data-es="QUIERO EL E-BOOK COMPLETO →" data-fr="JE VEUX L'E-BOOK COMPLET →">QUERO O E-BOOK COMPLETO →</a>
+        <a href="ebook.html" class="btn-cta" data-pt-BR="EXPLORAR VITRINE DE DOSSIÊS →" data-en="EXPLORE DOSSIER SHOWCASE →" data-es="EXPLORAR VITRINA DE DOSSIERES →" data-fr="EXPLORER LA VITRINE DES DOSSIERS →">EXPLORAR VITRINE DE DOSSIÊS →</a>
       </div>
     </div>
   </section>
+
+  <!-- JANELA MODAL DE RESUMO HISTÓRICO -->
+  <div id="modalDossie" class="modal-prisma" onclick="if(event.target===this) fecharDossie()">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="fecharDossie()">✕</button>
+      <span id="mTag" class="modal-tag">ARQUIVO INVESTIGATIVO</span>
+      <h3 id="mTitulo">Título da Pista</h3>
+      <p id="mTexto">Texto completo aqui...</p>
+      <div class="modal-concurso">
+        <strong>🔍 COMO CAI EM PROVA / PATRIMÔNIO:</strong>
+        <span id="mProva">Dica forense...</span>
+      </div>
+      <a href="ebook.html" class="btn-cta" style="display:inline-block;margin-top:20px;text-align:center">APROFUNDAR NO DOSSIÊ COMPLETO →</a>
+    </div>
+  </div>
 </main>
+
 
 <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> <span data-pt-BR="Histórico" data-en="History" data-es="Histórico" data-fr="Historique">Histórico</span></div>
-        <p class="footer-desc" data-pt-BR="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to Brazilian History. From gold mines to colonial tourism, breaking memorization with surgical logic." data-es="Enfoque analítico de la Historia de Brasil. De las minas de oro al turismo colonial." data-fr="Approche analytique de l'Histoire du Brésil. Des mines d'or au tourisme colonial.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+       <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
+
       </div>
       <div class="footer-col">
         <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
@@ -164,7 +301,8 @@ main{padding-top:40px}
       <div class="footer-col">
   <h4 data-pt-BR="Comprar Agora" data-en="Buy Now" data-es="Comprar Ahora" data-fr="Acheter Maintenant">Comprar Agora</h4>
   <div class="footer-news-card">
-    <p data-pt-BR="250 páginas premium com mapas mentais exclusivos. Acesso imediato no seu email." data-en="250 premium pages with exclusive mind maps. Instant access." data-es="250 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="250 pages premium avec cartes exclusives. Accès immédiat.">250 páginas premium com mapas mentais exclusivos. Acesso imediato no seu email.</p>
+    <p data-pt-BR="Dossiê de 250 páginas com mapas forenses e análise de documentos. Acesso imediato no seu e-mail." data-en="250-page dossier with forensic maps and document analysis. Instant access in your email." data-es="Dossier de 250 páginas con mapas forenses y análisis de documentos. Acceso inmediato en tu correo." data-fr="Dossier de 250 pages avec cartes médico-légales et analyse de documents. Accès immédiat par e-mail.">Dossiê de 250 páginas com mapas forenses e análise de documentos. Acesso imediato no seu e-mail.</p>
+
     <a href="ebook.html" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
   </div>
 </div>
@@ -201,5 +339,114 @@ document.getElementById('prismaBtn')?.addEventListener('click', ()=>{
   alert('Salvo! 🚀'); document.getElementById('prismaEmail').value='';
 });
 </script>
+
+<style>
+  .card { transition: transform .25s ease, border-color .25s ease; }
+  .card:hover { transform: translateY(-4px); border-color: var(--ouro); }
+  .modal-prisma { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.88); backdrop-filter: blur(8px); z-index: 99999; justify-content: center; align-items: center; padding: 20px; }
+  .modal-prisma.aberto { display: flex !important; }
+  .modal-box { background: #161616; border: 1px solid var(--ouro); border-radius: 18px; max-width: 620px; width: 100%; padding: 32px 28px; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,.9); max-height: 90vh; overflow-y: auto; }
+  .modal-close { position: absolute; top: 18px; right: 18px; background: transparent; border: 1px solid var(--borda); color: var(--ouro); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 14px; }
+  .modal-tag { font-size: 10px; letter-spacing: .2em; color: var(--ouro); text-transform: uppercase; display: block; margin-bottom: 8px; }
+  .modal-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 28px; color: var(--creme); margin-bottom: 16px; font-weight: 400; padding-right: 30px; }
+  .modal-box p { font-size: 14.5px; line-height: 1.85; color: var(--sepia); margin-bottom: 18px; font-weight: 300; }
+  .modal-concurso { background: #0E0E0E; border-left: 3px solid var(--ouro); padding: 14px 16px; border-radius: 8px; font-size: 13px; line-height: 1.6; color: var(--creme); }
+  .modal-concurso strong { color: var(--ouro); display: block; font-size: 11px; letter-spacing: .12em; margin-bottom: 4px; }
+</style>
+
+<script>
+  const dossiesCuriosidades = [
+    {
+      tag: "PISTA #01 • COTIDIANO COLONIAL",
+      titulo: "Fezes de cavalo e cinzas na lavagem de roupas",
+      texto: "No Brasil Colônia, o sabão industrializado era artigo de luxo importado da Europa. As lavadeiras escravizadas e livres utilizavam soluções alcalinas improvisadas chamadas 'decoadas' — misturas de cinzas de fogão a lenha, gordura animal e esterco de cavalo (rico em amônia) para quebrar a gordura e alvejar os tecidos de linho e algodão nos rios e chafarizes públicos.",
+      prova: "Bancas como FGV e Cebraspe cobram o cotidiano urbano colonial e o papel das 'escravas de ganho' e lavadeiras na economia doméstica das vilas."
+    },
+    {
+      tag: "PISTA #02 • MEDICINA & CIÊNCIA",
+      titulo: "Tratamentos com mercúrio na Colônia e Império",
+      texto: "Antes da descoberta da penicilina no século XX, a sífilis (chamada de 'mal gálico') era tratada com pomadas e vapores de mercúrio metálico. O metal pesado causava queda de dentes, ulcerações graves, danos neurológicos e falência renal — frequentemente matando o paciente antes mesmo da infecção avançar.",
+      prova: "Demonstra o atraso científico do Brasil colonial, agravado pela proibição portuguesa de universidades e imprensa até 1808."
+    },
+    {
+      tag: "PISTA #03 • PRÁTICAS MÉDICAS",
+      titulo: "A teoria dos humores e as sangrias",
+      texto: "Baseada na medicina hipocrática antiga, acreditava-se que toda febre ou inflamação vinha do excesso de 'sangue ruim'. Barbeiros-cirurgiões (muitas vezes homens negros forros ou escravizados especializados) aplicavam sanguessugas ou abriam veias com lancetas, debilitando ainda mais pacientes com malária ou varíola.",
+      prova: "Os 'barbeiros-sangradores' são tema clássico sobre ofícios urbanos e mobilidade social precária no século XVIII e XIX."
+    },
+    {
+      tag: "PISTA #04 • ARQUITETURA & PATRIMÔNIO",
+      titulo: "A verdadeira origem de 'Sem eira nem beira'",
+      texto: "Na arquitetura colonial luso-brasileira, 'eira' e 'beira' eram fileiras de telhas projetadas para fora da parede para proteger a taipa de pilão contra a chuva. Casas de famílias ricas ostentavam eira, beira e tribeira. Casas simples não tinham esse acabamento, fazendo a água escorrer direto na parede.",
+      prova: "Excelente pista de patrimônio arquitetônico para observar nos casarões históricos de Ouro Preto, Paraty, Olinda e São Luís."
+    },
+    {
+      tag: "PISTA #05 • JUSTIÇA & REPRESSÃO",
+      titulo: "O Pelourinho e o Tronco em praça pública",
+      texto: "O pelourinho era uma coluna de pedra erguida no centro das vilas para simbolizar a autoridade da Coroa Portuguesa e aplicar castigos públicos. Já o tronco prendia tornozelos e punhos de pessoas escravizadas nas fazendas e praças, funcionando como mecanismo de controle social pelo terror.",
+      prova: "Importante distinguir: o pelourinho era símbolo jurídico da autonomia municipal da vila, além de local de punição."
+    },
+    {
+      tag: "PISTA #06 • MINERAÇÃO & ESCRAVIDÃO",
+      titulo: "A Máscara de Flandres nas Minas Gerais",
+      texto: "Durante o auge do ciclo do ouro no século XVIII, senhores de minas utilizavam máscaras de folha-de-flandres trancadas com cadeado na nuca dos mineradores escravizados. O objetivo era impedir que engolissem pepitas de ouro ou diamantes escondidos na boca durante a garimpagem.",
+      prova: "Conecta a fiscalização extrema da Coroa (Quinto, Derrama) com a desumanização do trabalho na região mineradora."
+    },
+    {
+      tag: "PISTA #07 • CONTRABANDO & FISCO",
+      titulo: "O 'Santo do Pau Oco'",
+      texto: "Durante o ciclo do ouro no século XVIII, a Coroa Portuguesa cobrava o Quinto (20% de todo ouro extraído) nas Casas de Fundição e fiscalizava as estradas nos postos de Registro. Como clérigos e ordens religiosas tinham imunidade na revista, contrabandistas esculpiam imagens de santos em madeira oca e as preenchiam com ouro em pó e pedras preciosas.",
+      prova: "Cai nas questões sobre fiscalização tributária e sonegação nas Minas Gerais. Nos museus de arte sacra de Ouro Preto e Sabará ainda existem peças originais com compartimentos ocultos."
+    },
+    {
+      tag: "PISTA #08 • PATRIMÔNIO & SOCIEDADE",
+      titulo: "As Gelosias e Muxarabis",
+      texto: "Herança da arquitetura mourisca trazida pelos portugueses, os muxarabis e gelosias eram painéis de madeira entrelaçada instalados nas sacadas dos sobrados coloniais. Eles ventilavam a casa, bloqueavam o sol forte e garantiam a reclusão das mulheres da elite patriarcal, que podiam espiar o movimento das praças sem expor o rosto.",
+      prova: "Conecta arquitetura colonial, sociedade patriarcal e patrimônio histórico (IPHAN). Você encontra exemplares preservados em Paraty (RJ), Olinda (PE) e Diamantina (MG)."
+    },
+    {
+      tag: "PISTA #09 • URBANISMO & ESCRAVIDÃO",
+      titulo: "Os 'Tigres' do Rio de Janeiro",
+      texto: "Antes da inauguração do sistema moderno de esgotos no Segundo Reinado (década de 1860), o saneamento urbano era inexistente. Os dejetos das casas eram acumulados em barris de madeira e transportados à noite por escravizados ('tigres') até as praias. Quando os barris vazavam, a ureia queimava a pele e deixava manchas esbranquiçadas listradas no corpo dos carregadores.",
+      prova: "Tema recorrente sobre escravidão urbana ('escravos de ganho'), insalubridade nas cidades imperiais e as origens históricas das epidemias no Rio de Janeiro."
+    },
+    {
+      tag: "PISTA #10 • SIMBOLOGIA REPUBLICANA",
+      titulo: "A Primeira Bandeira da República (4 Dias de Vida)",
+      texto: "Logo após o golpe militar de 15 de novembro de 1889, o líder republicano Lopes Trovão hasteou uma bandeira inspirada diretamente no modelo norte-americano: 13 listras horizontais verdes e amarelas e um quadrado azul com estrelas brancas no canto. O marechal Deodoro da Fonseca vetou o desenho quatro dias depois por considerá-lo uma cópia estrangeira, adotando a bandeira positivista atual.",
+      prova: "Evidência sobre a influência do federalismo norte-americano e do positivismo na disputa simbólica entre os grupos que proclamaram a República sem participação popular."
+    },
+    {
+      tag: "PISTA #11 • LEGISLAÇÃO IMPERIAL",
+      titulo: "A 'Lei para Inglês Ver' (1831)",
+      texto: "Pressionado pela Inglaterra, o governo regencial aprovou a Lei Feijó em 7 de novembro de 1831, declarando livres todos os africanos escravizados que entrassem no Brasil a partir daquela data. Na prática, o governo imperial fechou os olhos para o desembarque clandestino de centenas de milhares de pessoas até a Lei Eusébio de Queirós (1850).",
+      prova: "Clássico absoluto das bancas FGV, Cebraspe e Cesgranrio sobre a resistência da elite agrária escravista ao fim do tráfico atlântico e as relações Brasil–Inglaterra."
+    },
+    {
+      tag: "PISTA #12 • CRISE DO IMPÉRIO",
+      titulo: "A Revolta do Vintém (1880)",
+      texto: "Para cobrir o déficit fiscal do Império no final de 1879, o governo criou uma taxa de 1 vintém (20 réis) sobre cada passagem de bonde no Rio de Janeiro, entrando em vigor em 1º de janeiro de 1880. A população arrancou trilhos, virou bondes e enfrentou a cavalaria imperial no centro da cidade, forçando o recuo da Coroa.",
+      prova: "Demonstra a crise do Segundo Reinado, a politização das camadas urbanas na capital do Império e o desgaste da monarquia antes mesmo da Abolição."
+    }
+  ];
+
+  function abrirDossie(index) {
+    const item = dossiesCuriosidades[index];
+    if (!item) return;
+    document.getElementById('mTag').textContent = item.tag;
+    document.getElementById('mTitulo').textContent = item.titulo;
+    document.getElementById('mTexto').textContent = item.texto;
+    document.getElementById('mProva').textContent = item.prova;
+    document.getElementById('modalDossie').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function fecharDossie() {
+    document.getElementById('modalDossie').classList.remove('aberto');
+    document.body.style.overflow = '';
+  }
+</script>
+
+
 </body>
 </html>

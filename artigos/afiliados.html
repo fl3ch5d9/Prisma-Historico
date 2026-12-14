@@ -1,33 +1,48 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Afiliados - 40% | Prisma Histórico</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<!--codigo Adsense - MANTIDO-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa de Parceiros & Afiliados (40%) | Prisma Histórico — Editora Digital</title>
+  <meta name="description" content="Seja parceiro da Prisma Histórico Editora Digital e ganhe 40% de comissão divulgando nossos dossiês de História do Brasil para concursos, cultura e patrimônio.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
 <style>
 :root{--ouro:#eebc6c;--ouro2:#D4AF37;--preto:#121212;--preto2:#1A1A1A;--card:#1A1A1A;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,0.14)}
 *{margin:0;padding:0;box-sizing:border-box}html,body{background:#121212;width:100%;overflow-x:hidden;color:var(--creme);font-family:'Inter',sans-serif}
-.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(18,18,18,0.98);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cinzel',serif;font-size:22px;letter-spacing:0.22em;color:var(--creme)}.prisma-logo span{color:var(--ouro);font-weight:700}
-.prisma-menu-hamburguer{width:46px;height:46px;border:1px solid var(--borda);background:transparent;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border-radius:50%;cursor:pointer}
+.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(18,18,18,0.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
+.prisma-logo{font-family:'Cinzel',serif;font-size:22px;letter-spacing:0.22em;color:var(--creme);z-index:10002}
+.prisma-logo span{color:var(--ouro);font-weight:700}
+
+/* BOTÕES DE IDIOMA (PT EN ES FR) */
+.lang-switch{display:flex;gap:6px;align-items:center;z-index:10002}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px;transition:.2s}
+.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:600}
+
+/* BOTÃO HAMBÚRGUER */
+.prisma-menu-hamburguer{width:46px;height:46px;border:1px solid var(--borda);background:transparent;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border-radius:50%;cursor:pointer;z-index:10002}
 .prisma-menu-hamburguer span{width:18px;height:1.5px;background:var(--ouro);display:block;transition:0.35s}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:82vw;height:100dvh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:90px 22px 30px;gap:2px;transform:translateX(-105%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda)}
+
+/* GAVETA LATERAL COM OVERFLOW DOURADO */
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:82vw;height:100dvh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:90px 22px 40px;gap:2px;transform:translateX(-105%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:10px;font-family:'Cinzel',serif}
-.lang-switch{display:flex;gap:6px}.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--sepia);padding:6px 10px;border-radius:20px;font-size:11px;cursor:pointer}
-.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro)}
-.hero-afiliado{padding:120px 5% 60px;text-align:center;background:#121212}.hero-afiliado h1{font-family:'Cinzel',serif;font-size:52px;font-weight:700;line-height:1.1;color:var(--creme)}
-.comissao-box{max-width:520px;margin:28px auto 0;background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:18px 20px;display:flex !important;align-items:center !important;gap:18px !important}
-.comissao-box .pct{font-family:'Cinzel',serif;font-size:34px;font-weight:400;color:var(--ouro);line-height:1;flex-shrink:0;display:flex;align-items:center}
-.grid-afiliados{max-width:1100px;margin:40px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 4%;background:#121212}
-.card-afiliado{background:#1A1A1A;border:1px solid var(--borda);border-radius:16px;padding:28px;width:100%;color:var(--creme)}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
+.prisma-menu-links li a{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:10px;font-family:'Cinzel',serif;transition:.2s}
+.prisma-menu-links li a:hover{background:rgba(238,188,108,0.08);color:var(--ouro)}
+.prisma-menu-links .material-icons{font-size:18px;color:var(--ouro)}
+
+
+
+
 #prismaFooter{background:#0A0A0A;border-top:1px solid var(--borda);padding:60px 5% 22px;margin-top:60px}
 #prismaFooter .footer-wrap{max-width:1240px;margin:0 auto}
 #prismaFooter .footer-grid{display:grid;grid-template-columns:1.3fr 0.6fr 0.8fr 1fr;gap:40px}
@@ -37,8 +52,20 @@
 #prismaFooter .footer-col h4{font-family:'Cinzel',serif;font-weight:400;font-size:9.5px;letter-spacing:0.32em;text-transform:uppercase;color:var(--ouro);margin-bottom:18px;opacity:0.9}
 #prismaFooter .footer-col a{font-family:'Inter',sans-serif;font-weight:300;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;margin-bottom:12px;display:block;opacity:0.8;word-break:break-word}
 #prismaFooter .footer-col a:hover{color:var(--creme);opacity:1}
-#prismaFooter .footer-news-card{background:var(--card);border:1px solid var(--borda);border-radius:14px;padding:18px}
 #prismaFooter .footer-bottom{margin-top:40px;padding-top:18px;border-top:1px solid var(--borda);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--sepia);opacity:0.6}
+#prismaFooter .footer-news-card{background:var(--card);border:1px solid var(--borda);border-radius:14px;padding:18px}
+#prismaFooter .footer-news-card p{font-size:12.5px;line-height:1.7;color:var(--sepia);opacity:.8;font-weight:300;margin-bottom:14px}
+
+
+
+
+
+/* HERO AFILIADO E CAIXA DE COMISSÃO */
+.hero-afiliado{text-align:center;padding:130px 5% 40px;background:radial-gradient(800px 400px at 50% 0%, rgba(238,188,108,0.1) 0%, transparent 70%)}
+.hero-afiliado h1{font-family:'Cinzel',serif;font-size:clamp(38px,5vw,64px);font-weight:400;color:var(--creme);letter-spacing:0.12em;line-height:1.1}
+.comissao-box{display:inline-flex;align-items:center;gap:20px;background:var(--preto2);border:1px solid rgba(238,188,108,0.28);border-radius:18px;padding:18px 28px;margin-top:32px;box-shadow:0 12px 30px rgba(0,0,0,0.5)}
+.comissao-box .pct{font-family:'Cinzel',serif;font-size:clamp(36px,4vw,48px);font-weight:700;color:var(--ouro);line-height:1}
+
 .afiliados-wrap{max-width:1140px;margin:0 auto;padding:80px 16px;width:100%}
 .afiliados-card{background:#1A1A1A;border:1px solid rgba(238,188,108,0.12);border-radius:20px;padding:32px 24px}
 .afiliados-badge{display:inline-block;border:1px solid rgba(238,188,108,0.2);background:rgba(238,188,108,0.06);padding:6px 14px;border-radius:100px;font-family:'Cinzel';font-size:9px;letter-spacing:0.28em;color:#eebc6c}
@@ -54,24 +81,109 @@
 </head>
 <body>
 <nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
-  <div style="display:flex;align-items:center;gap:10px">
-    <div class="lang-switch"><button id="btn-pt-BR" class="active">PT</button><button id="btn-en">EN</button><button id="btn-es">ES</button><button id="btn-fr">FR</button></div>
-    <button type="button" class="prisma-menu-hamburguer" id="hambBtn"><span></span><span></span><span></span></button>
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
   </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
+    </div>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span><span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span><span data-pt-BR="SOBRE" data-en="ABOUT" data-es="SOBRE" data-fr="À PROPOS">SOBRE</span></a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span><span data-pt-BR="AFILIADOS" data-en="AFFILIATES" data-es="AFILIADOS" data-fr="AFFILIÉS">AFILIADOS</span></a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span><span data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</span></a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span><span data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</span></a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span><span data-pt-BR="QUIZ" data-en="QUIZ" data-es="QUIZ" data-fr="QUIZ">QUIZ</span></a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span><span data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</span></a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span><span data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</span></a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span><span data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</span></a></li>
-    <li><a href="banca.html"><span class="material-icons">school</span><span data-pt-BR="BANCA" data-en="EXAM BOARD" data-es="BANCA" data-fr="BANQUE">BANCA</span></a></li>
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
   </ul>
 </nav>
+
 
 <header class="hero-afiliado">
   <h1 data-pt-BR="Lucre <span style='color:var(--ouro)'>40%</span>" data-en="Earn <span style='color:var(--ouro)'>40%</span>" data-es="Gana <span style='color:var(--ouro)'>40%</span>" data-fr="Gagnez <span style='color:var(--ouro)'>40%</span>">Lucre <span style='color:var(--ouro)'>40%</span></h1>
@@ -130,7 +242,9 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc" data-pt-BR="Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica." data-en="Analytical approach to Brazilian History." data-es="Enfoque analítico de la Historia de Brasil." data-fr="Approche analytique de l'Histoire du Brésil.">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+        
+      <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
+
       </div>
       <div class="footer-col">
         <h4 data-pt-BR="NAVEGAR" data-en="NAVIGATE" data-es="NAVEGAR" data-fr="NAVIGUER">NAVEGAR</h4>
@@ -154,7 +268,9 @@
       <div class="footer-col">
         <h4>E-BOOK</h4>
         <div class="footer-news-card">
-          <p data-pt-BR="250 páginas premium com mapas exclusivos." data-en="250 premium pages with exclusive maps." data-es="250 páginas premium con mapas exclusivos." data-fr="250 pages premium avec cartes exclusives.">250 páginas premium com mapas exclusivos. O diferencial para gabaritar Humanas e Nota 1000 na Redação.</p>
+          <p data-pt-BR="Dossiê completo de 250 páginas com mapas forenses, análise de documentos e eliminação de álibis. O método investigativo definitivo para gabaritar Humanas." data-en="Complete 250-page dossier with forensic maps, document analysis, and alibi elimination. The definitive investigative method to ace Humanities exams." data-es="Dossier completo de 250 páginas con mapas forenses, análisis de documentos y eliminación de coartadas. El método investigativo definitivo para dominar Humanidades." data-fr="Dossier complet de 250 pages avec cartes médico-légales, analyse de documents et élimination d'alibis. La méthode d'investigation définitive pour réussir en Sciences Humaines.">Dossiê completo de 250 páginas com mapas forenses, análise de documentos e eliminação de álibis. O método investigativo definitivo para gabaritar Humanas.</p>
+
+          
           <a href="ebook.html" style="display:inline-flex;margin-top:14px;background:var(--ouro);color:#121212;padding:10px 18px;border-radius:20px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
         </div>
       </div>
@@ -181,13 +297,35 @@ function aplicarTraducao(lang){
     var d1=document.getElementById('dataLocalizada'); if(d1) d1.textContent=f.format(new Date());
     var d2=document.getElementById('dataLocalizada2'); if(d2) d2.textContent=f.format(new Date());
   }catch(e){}
-  document.getElementById('anoAtual').textContent=new Date().getFullYear();
+  var anoEl=document.getElementById('anoAtual')||document.getElementById('ano');
+  if(anoEl) anoEl.textContent=new Date().getFullYear();
 }
+
 var nav=document.getElementById('prismaNav');
-document.getElementById('hambBtn').addEventListener('click',function(e){e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';});
-document.addEventListener('click',function(e){if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow='';}});
-document.querySelectorAll('.lang-switch button').forEach(function(btn){btn.addEventListener('click',function(){aplicarTraducao(btn.id.replace('btn-',''));});});
+var btnMenu=document.getElementById('btnMenu');
+
+if(btnMenu && nav){
+  btnMenu.addEventListener('click',function(e){
+    e.stopPropagation();
+    nav.classList.toggle('menu-aberto');
+    document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';
+  });
+  document.addEventListener('click',function(e){
+    if(!nav.contains(e.target)){
+      nav.classList.remove('menu-aberto');
+      document.body.style.overflow='';
+    }
+  });
+}
+
+document.querySelectorAll('.lang-switch button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    aplicarTraducao(btn.id.replace('btn-',''));
+  });
+});
+
 aplicarTraducao(localStorage.getItem('prisma_lang')||'pt-BR');
 </script>
+
 </body>
 </html>
