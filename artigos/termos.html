@@ -10,24 +10,28 @@
      crossorigin="anonymous"></script>
 
 <style>
-:root{--ouro:#eebc6c;--preto:#121212;--creme:#F5F5F0;--sepia:#d8c9a8;--preto2:#1A1A1A;--borda:rgba(238,188,108,0.12);}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;line-height:1.8;font-weight:200;-webkit-font-smoothing:antialiased;padding-top:78px;}
-.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(18,18,18,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cormorant Garamond';font-size:26px;letter-spacing:0.18em;z-index:10002;font-weight:300;}
+:root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
+*{box-sizing:border-box}
+body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased;margin:0}
+.prisma-nav{position:fixed;top:0;left:0;width:100%;box-sizing:border-box;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
 .prisma-logo span{color:var(--ouro);font-weight:400}
-.lang-switch{display:flex;gap:4px;z-index:10002;background:rgba(255,255,255,0.04);padding:4px;border-radius:30px;border:1px solid var(--borda);}
-.lang-switch button{background:transparent;border:1px solid transparent;color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:10px;letter-spacing:0.12em;transition:0.3s;font-weight:200;}
-.lang-switch button.active{background:var(--ouro);color:#121212;font-weight:400}
-.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10002;border-radius:50%}
-.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:0.4s;transform-origin:center}
+.lang-switch{display:flex;gap:6px;align-items:center;z-index:10001;margin-left:auto;margin-right:14px}
+.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
+.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
+.prisma-menu-hamburguer{width:52px;height:52px;flex-shrink:0;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
+.prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-.prisma-nav.menu-aberto.prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7;font-weight:200;}
+.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+
 
 /* TERMOS FINO */
 .wrap{max-width:760px;margin:0 auto;padding:60px 24px 100px 24px}
@@ -69,29 +73,110 @@ article p strong{color:var(--creme);font-weight:400;opacity:0.9}
 </style>
 </head>
 <body>
-<nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
+ <nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
+
   <div style="display:flex;align-items:center;gap:12px">
     <div class="lang-switch">
-      <button data-lang="pt" id="btn-pt" class="active">PT</button>
-      <button data-lang="en" id="btn-en">EN</button>
-      <button data-lang="es" id="btn-es">ES</button>
-      <button data-lang="fr" id="btn-fr">FR</button>
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
     </div>
-    <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+
   <ul class="prisma-menu-links">
-    <li><a href="../index.html"><span class="material-icons">home</span> <span data-pt="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span></a></li>
-    <li><a href="sobre.html"><span class="material-icons">info</span> SOBRE</a></li>
-    <li><a href="afiliados.html"><span class="material-icons">handshake</span> AFILIADOS</a></li>
-    <li><a href="artigos.html"><span class="material-icons">article</span> ARTIGOS</a></li>
-    <li><a href="curiosidades.html"><span class="material-icons">lightbulb</span> CURIOSIDADES</a></li>
-    <li><a href="quiz.html"><span class="material-icons">quiz</span> QUIZ</a></li>
-    <li><a href="ebook.html"><span class="material-icons">menu_book</span> E-BOOK</a></li>
-    <li><a href="loja.html"><span class="material-icons">store</span> LOJA</a></li>
-    <li><a href="turismo.html"><span class="material-icons">public</span> TURISMO COLONIAL</a></li>
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/relaidade.html">
+        <span class="material-icons">analytics</span>
+        <span data-pt-BR="REALIDADE BRASILEIRA" data-en="BRAZILIAN REALITY" data-es="REALIDAD BRASILEÑA" data-fr="RÉALITÉ BRÉSILIENNE">REALIDADE BRASILEIRA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/ebook.html">
+        <span class="material-icons">menu_book</span>
+        <span data-pt-BR="DOSSIÊ COMPLETO (E-BOOK)" data-en="FULL DOSSIER (E-BOOK)" data-es="DOSSIER COMPLETO (E-BOOK)" data-fr="DOSSIER COMPLET (E-BOOK)">DOSSIÊ COMPLETO (E-BOOK)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/loja.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
   </ul>
 </nav>
+
 <div class="wrap">
 <div class="eyebrow" data-i18n="eyebrow">Documento Legal</div>
 <h1 data-i18n="h1">Termos de Uso</h1>
@@ -117,30 +202,31 @@ article p strong{color:var(--creme);font-weight:400;opacity:0.9}
     <div class="footer-grid" style="grid-template-columns: 1.8fr 0.9fr 1fr;">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p>
+        <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
+
       </div>
       <div class="footer-col">
-        <h4>Navegação</h4>
-        <a href="../index.html">Início</a>
-        <a href="sobre.html">Sobre</a>
-        <a href="artigos.html">Artigos</a>
-        <a href="curiosidades.html">Curiosidades</a>
-        <a href="quiz.html">Quiz</a>
-        <a href="turismo-colonial.html" style="color:#eebc6c!important;opacity:0.8!important">🌍 Turismo Colonial</a>
+        <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
+        <a href="../index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
+        <a href="sobre.html" data-pt-BR="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
+        <a href="artigos.html" data-pt-BR="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
+        <a href="curiosidades.html" data-pt-BR="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
+        <a href="quiz.html" data-pt-BR="Quiz" data-en="Quiz" data-es="Quiz" data-fr="Quiz">Quiz</a>
+        <a href="turismo-colonial.html" style="color:#eebc6c!important;opacity:0.8!important" data-pt-BR="🌍 Turismo Colonial" data-en="🌍 Colonial Tourism" data-es="🌍 Turismo Colonial" data-fr="🌍 Tourisme Colonial">🌍 Turismo Colonial</a>
       </div>
       <div class="footer-col">
-        <h4>Produtos</h4>
-        <a href="ebook.html">📘 E-book</a>
-        <a href="loja.html">🛒 Loja</a>
-        <a href="afiliados.html">🤝 Afiliados</a>
-        <a href="doacao.html">💰 Doação</a>
-        <a href="privacidade.html">🔒 Privacidade</a>
-        <a href="termos.html">📄 Termos de Uso</a>
+        <h4 data-pt-BR="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
+        <a href="ebook.html" data-pt-BR="📘 E-book" data-en="📘 E-book" data-es="📘 E-book" data-fr="📘 E-book">📘 E-book</a>
+        <a href="loja.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
+        <a href="afiliados.html" data-pt-BR="🤝 Afiliados" data-en="🤝 Affiliates" data-es="🤝 Afiliados" data-fr="🤝 Affiliés">🤝 Afiliados</a>
+        <a href="doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation" data-es="💰 Donación" data-fr="💰 Don">💰 Doação</a>
+        <a href="privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy" data-es="🔒 Privacidad" data-fr="🔒 Confidentialité">🔒 Privacidade</a>
+        <a href="termos.html" data-pt-BR="📄 Termos de Uso" data-en="📄 Terms of Use" data-es="📄 Términos de Uso" data-fr="📄 Conditions d'Utilisation">📄 Termos de Uso</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Prisma Histórico</span>
-      <span>Feito com ☕</span>
+      <span data-pt-BR="Feito com ☕" data-en="Made with ☕" data-es="Hecho con ☕" data-fr="Fait avec ☕">Feito com ☕</span>
     </div>
   </div>
 </footer>
@@ -151,23 +237,43 @@ en:{eyebrow:"Legal Document",h1:"Terms of Use",sub:"Transparency and responsibil
 es:{eyebrow:"Documento Legal",h1:"Términos de Uso",sub:"Transparencia y responsabilidad para una experiencia segura.",meta:"ACTUALIZADO EL 04.08.2026",t1:"1. Aceptación",p1:"Al acceder a Prisma Histórico, usted acepta estos términos.",t2:"2. Objetivo",p2:"Ofrecer contenido educativo sobre historia.",t3:"3. Uso del Contenido",p3:"Contenido para uso personal y educativo.",t4:"4. Afiliados",p4:"Usamos enlaces de afiliados, como Amazon.",t5:"5. E-books",p5:"Productos digitales de uso personal e intransferible.",t6:"6. Responsabilidades",p6:"No garantizamos que todo contenido esté exento de errores.",t7:"7. Cambios",p7:"Estos términos pueden actualizarse en cualquier momento.",t8:"8. Contacto",p8:"Para dudas, contacta por email oficial.",contact:"Contacto:"},
 fr:{eyebrow:"Document Légal",h1:"Conditions d'Utilisation",sub:"Transparence et responsabilité pour une expérience sûre.",meta:"MIS À JOUR LE 04.08.2026",t1:"1. Acceptation",p1:"En accédant à Prisma Historique, vous acceptez ces conditions.",t2:"2. Objectif",p2:"Offrir du contenu éducatif sur l'histoire.",t3:"3. Utilisation",p3:"Contenu à usage personnel et éducatif.",t4:"4. Affiliés",p4:"Nous utilisons des liens affiliés, comme Amazon.",t5:"5. E-books",p5:"Produits numériques à usage personnel.",t6:"6. Responsabilités",p6:"Nous ne garantissons pas que tout contenu soit exempt d'erreurs.",t7:"7. Modifications",p7:"Ces conditions peuvent être mises à jour.",t8:"8. Contact",p8:"Pour questions, contactez-nous par email officiel.",contact:"Contact:"}
 };
+function norm(l){
+  if(!l) return 'pt';
+  if(l.startsWith('pt')) return 'pt';
+  if(l.startsWith('en')) return 'en';
+  if(l.startsWith('es')) return 'es';
+  if(l.startsWith('fr')) return 'fr';
+  return 'pt';
+}
+function fullCode(l){
+  const n = norm(l);
+  return n === 'pt' ? 'pt-BR' : n;
+}
 function setLang(l){
-  localStorage.setItem('prisma_lang',l);localStorage.setItem('prisma-lang',l);
-  document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b.dataset.lang===l));
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const k=el.getAttribute('data-i18n');
-    if(T[l][k]) el.innerHTML=T[l][k];
+  const n = norm(l);
+  const full = fullCode(l);
+  localStorage.setItem('prisma_lang', full);
+  localStorage.setItem('prisma-lang', full);
+  document.documentElement.lang = full;
+  document.querySelectorAll('.lang-switch button').forEach(b=>{
+    const code = b.id.replace('btn-','');
+    b.classList.toggle('active', norm(code)===n);
   });
-  document.querySelectorAll('[data-pt]').forEach(el=>{
-    const txt=el.getAttribute('data-'+l);
-    if(txt) el.textContent=txt;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(T[n] && T[n][k]) el.innerHTML = T[n][k];
+  });
+  document.querySelectorAll('[data-pt-BR], [data-en], [data-es], [data-fr]').forEach(el=>{
+    const val = el.getAttribute('data-' + full) || el.getAttribute('data-' + n) || el.getAttribute('data-pt-BR');
+    if(val) el.innerHTML = val;
   });
 }
-const nav=document.getElementById('prismaNav');const btnMenu=document.getElementById('btnMenu');
+const nav = document.getElementById('prismaNav');
+const btnMenu = document.getElementById('btnMenu');
 btnMenu.addEventListener('click',(e)=>{e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';});
 document.addEventListener('click',(e)=>{if(nav.classList.contains('menu-aberto')&&!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow='';}});
-document.querySelectorAll('.lang-switch button').forEach(b=> b.addEventListener('click', ()=> setLang(b.dataset.lang)));
-setLang(localStorage.getItem('prisma_lang')||localStorage.getItem('prisma-lang')||'pt');
+document.querySelectorAll('.lang-switch button').forEach(b=> b.addEventListener('click', ()=> setLang(b.id.replace('btn-',''))));
+setLang(localStorage.getItem('prisma_lang') || localStorage.getItem('prisma-lang') || 'pt-BR');
 const btnTop=document.getElementById("btnTop");
 window.addEventListener("scroll",()=>{btnTop.classList.toggle("show",window.scrollY>400)});
 btnTop.addEventListener("click",()=>{window.scrollTo({top:0,behavior:"smooth"})});

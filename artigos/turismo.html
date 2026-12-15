@@ -8,25 +8,45 @@
 <link rel="stylesheet" href="/css/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 <style>
-:root{--ouro:#eebc6c;--preto:#121212;--preto2:#1A1A1A;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,0.12)}
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{overflow-x:hidden;width:100%;max-width:100vw;background:var(--preto);color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:78px;box-sizing:border-box}
-.prisma-nav{position:fixed;top:0;left:0;width:100%;max-width:100vw;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:#121212;border-bottom:1px solid var(--borda);gap:8px;box-sizing:border-box;overflow:hidden}
-.prisma-logo{font-family:'Cormorant Garamond';font-size:18px;letter-spacing:0.18em;z-index:10002;font-weight:300;flex-shrink:1;white-space:nowrap}
-.prisma-logo span{color:var(--ouro);font-weight:400}
-.nav-right{display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto}
-.lang-switch{display:flex;gap:3px;z-index:10002;background:rgba(255,255,255,0.04);padding:3px;border-radius:30px;border:1px solid var(--borda)}
-.lang-switch button{background:transparent;border:1px solid transparent;color:var(--creme);padding:5px 7px;border-radius:20px;cursor:pointer;font-size:9px;letter-spacing:0.08em;min-width:30px;min-height:30px}
-.lang-switch button.active{background:var(--ouro);color:#121212;font-weight:400}
-.prisma-menu-hamburguer{display:flex!important;width:42px;height:42px;min-width:42px;max-width:42px;flex-shrink:0;border:1px solid var(--borda);background:transparent;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;z-index:10002;border-radius:50%}
-.prisma-menu-hamburguer span{width:16px;height:1px;background:var(--ouro);display:block;transition:0.4s}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+ :root{
+    --carvao:#0E0E0E;
+    --carvao2:#161616;
+    --off:#F5F5F0;
+    --sepia:#eebc6c;
+    --sepia2:#d8c9a8;
+    --ouro:#eebc6c;
+    --borda:rgba(238,188,108,0.18);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--carvao);color:var(--off);font-family:'Inter',sans-serif;font-weight:200;padding-top:78px;overflow-x:hidden}
+
+ /* NAV */
+.prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda);box-sizing:border-box}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:0.18em;z-index:10002;color:var(--off)}
+.prisma-logo span{color:var(--sepia)}
+.lang-switch{display:flex;gap:4px;z-index:10002;background:rgba(255,255,255,0.04);padding:4px;border-radius:30px;border:1px solid var(--borda)}
+.lang-switch button{background:transparent;border:0;color:var(--off);padding:6px 11px;border-radius:20px;cursor:pointer;font-size:10px}
+.lang-switch button.active{background:var(--sepia);color:#121212;font-weight:600}
+
+/* HAMBURGUER */
+.prisma-menu-hamburguer{width:50px;height:50px;border:1px solid var(--borda);background:transparent;cursor:pointer;position:relative;display:flex;justify-content:center;align-items:center;z-index:10002;border-radius:50%}
+.prisma-menu-hamburguer span{position:absolute;width:20px;height:1px;background:var(--sepia);display:block;transition:0.4s}
+.prisma-menu-hamburguer span:nth-child(1){transform:translateY(-6px)}
+.prisma-menu-hamburguer span:nth-child(2){transform:translateY(0)}
+.prisma-menu-hamburguer span:nth-child(3){transform:translateY(6px)}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
-.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 0 0 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;z-index:10001;border-right:1px solid var(--borda)}
-.prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.7;font-weight:200}
-.prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
+.prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:rotate(-45deg)}
+
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:0.4s;pointer-events:none;opacity:0;z-index:10001;border-right:1px solid var(--borda);overflow-y:scroll;overscroll-behavior:contain;box-sizing:border-box;margin:0}
+.prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0)!important;pointer-events:all!important;opacity:1!important}
+.prisma-menu-links::-webkit-scrollbar{width:5px}
+.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
+.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--sepia);border-radius:10px}
+.prisma-menu-links li a{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--sepia2);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:0.75}
+.prisma-menu-links li a:hover{color:var(--sepia);opacity:1}
+.prisma-menu-links .material-icons{font-size:18px;color:var(--sepia)}
+
 .hero-tur{max-width:1250px;margin:0 auto;padding:60px 5% 40px;text-align:center;width:100%;box-sizing:border-box}
 .hero-tur .tag{font-size:9px;letter-spacing:0.24em;text-transform:uppercase;color:var(--ouro);background:rgba(238,188,108,0.06);border:1px solid rgba(238,188,108,0.15);padding:8px 18px;border-radius:100px;font-weight:300;display:inline-block;margin-bottom:18px}
 .hero-tur h1{font-family:'Cormorant Garamond';font-size:clamp(32px,6vw,68px);line-height:0.9;font-weight:300;letter-spacing:-0.02em}
@@ -58,145 +78,307 @@ html,body{overflow-x:hidden;width:100%;max-width:100vw;background:var(--preto);c
 .cta-tur p{opacity:0.4;font-weight:200;font-size:14px;margin-bottom:18px}
 .btn-tur{background:var(--ouro);color:#121212;padding:14px 28px;border-radius:100px;text-decoration:none;font-weight:400;font-size:12px;letter-spacing:0.1em;display:inline-block}
 .prisma-cred-date{display:inline-block;margin-top:18px;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:var(--ouro);background:rgba(238,188,108,0.08);border:1px solid rgba(238,188,108,0.14);padding:6px 10px;border-radius:100px;opacity:0.8}
-#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,0.12);margin-top:80px;width:100%;max-width:100vw;box-sizing:border-box;overflow:hidden}
-#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;padding:70px 6% 0;width:100%;box-sizing:border-box}
-#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.8fr 0.8fr 1.1fr;gap:60px;align-items:start;width:100%}
-#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:0.18em;color:#F5F5F0;line-height:0.9;font-weight:300}
-#prismaFooter .footer-logo span{color:var(--ouro);font-weight:400;display:block}
-#prismaFooter .footer-desc{opacity:0.35;font-size:13px;line-height:1.8;margin-top:18px;max-width:320px;color:#F5F5F0;font-weight:200}
-#prismaFooter .footer-col h4{color:var(--ouro);font-size:10px;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:22px;font-weight:400}
-#prismaFooter .footer-col a{display:block;color:#F5F5F0;opacity:0.4;text-decoration:none;font-size:13px;margin-bottom:14px;font-weight:200;transition:0.2s}
-#prismaFooter .footer-col a:hover{opacity:1;color:var(--ouro);transform:translateX(4px)}
-#prismaFooter .footer-news-card{background:#121212;border:1px solid rgba(238,188,108,0.10);border-radius:14px;padding:22px}
-#prismaFooter .footer-news-card p{opacity:0.35;font-size:12px;margin-bottom:14px;line-height:1.6;color:#F5F5F0;font-weight:200}
-#prismaFooter .footer-news-card input{background:#1E1E1E;border:1px solid rgba(238,188,108,0.15);color:#fff;padding:13px 14px;border-radius:10px;width:100%;font-size:13px;margin-bottom:10px;outline:none}
-#prismaFooter .footer-news-card button{background:var(--ouro);color:#121212;border:0;padding:13px 18px;border-radius:10px;width:100%;cursor:pointer;font-size:12px}
-#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);margin-top:60px;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:10px;opacity:0.25;color:#F5F5F0;font-weight:200;flex-wrap:wrap}
+
+#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,0.14);padding:70px 5% 26px}
+  #prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;width:100%}
+  #prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.85fr 0.95fr 1.15fr;gap:52px}
+  #prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;color:var(--off);line-height:.9;font-weight:300}
+  #prismaFooter .footer-logo span{color:var(--sepia);font-weight:400}
+  #prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia2);margin-top:18px;max-width:310px;font-weight:300;opacity:.75}
+  #prismaFooter .footer-col h4{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:11px;letter-spacing:.26em;color:var(--sepia);margin-bottom:20px;text-transform:uppercase}
+  #prismaFooter .footer-col a{font-size:13px;color:var(--sepia2);text-decoration:none;display:block;margin-bottom:13px;font-weight:300;opacity:.75;transition:.2s}
+  #prismaFooter .footer-col a:hover{color:var(--sepia);opacity:1;transform:translateX(4px)}
+  #prismaFooter .footer-news-card{background:#121212;border:1px solid var(--borda);border-radius:16px;padding:22px}
+  #prismaFooter .footer-news-card p{font-size:12.5px;color:var(--sepia2);line-height:1.65;margin-bottom:14px;font-weight:300;opacity:.8}
+  #prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  #prismaFooter .footer-bottom span{font-size:10.5px;color:var(--sepia2);opacity:.4;font-weight:300;letter-spacing:.04em}
+
+
 @media(max-width:850px){.roteiros{grid-template-columns:1fr}.mapa-card{height:420px}}
 @media(max-width:600px){#prismaFooter .footer-wrap{padding:40px 5% 0}#prismaFooter .footer-grid{grid-template-columns:1fr 1fr!important;gap:28px 16px!important}#prismaFooter .footer-grid>div:first-child{grid-column:1 / -1!important}#prismaFooter .footer-grid>div:last-child{grid-column:1 / -1!important}#prismaFooter .footer-bottom{flex-direction:column;align-items:center;text-align:center}}
 </style>
 </head>
 <body>
 <nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo"><span>Prisma</span> <span>Histórico</span></div>
-  <div class="nav-right">
-    <div class="lang-switch"><button data-lang="pt" class="active">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="fr">FR</button></div>
-    <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
   </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
+    </div>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
   <ul class="prisma-menu-links">
-    <li><a href="../index.html">INÍCIO</a></li>
-    <li><a href="sobre.html">SOBRE</a></li>
-    <li><a href="artigos.html">ARTIGOS</a></li>
-    <li><a href="turismo.html">TURISMO COLONIAL</a></li>
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+   
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+   
+    <li>
+      <a href="/artigos/loja-acervo.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
   </ul>
 </nav>
+
 
 <!-- DESTAQUE SALVADOR - ÚNICO, SEM REPETIR -->
 <section style="background:#121212;padding:0 5% 60px;max-width:1250px;margin:0 auto;width:100%;box-sizing:border-box">
   <div style="background:#171410;border:1px solid rgba(212,175,55,0.14);border-left:2px solid #D4AF37;border-radius:0 16px 16px 0;overflow:hidden">
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg/1200px-Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg" alt="Salvador Bahia Pelourinho Colonial" style="width:100%;height:280px;object-fit:cover;display:block">
     <div style="padding:28px 24px;display:flex;flex-direction:column;gap:14px">
-      <span>📍 Salvador • Bahia - 1549 • Primeira Capital</span>
-      <h3 style="font-family:'Cormorant Garamond';font-size:32px;font-weight:400">Salvador - Onde o Brasil Nasceu</h3>
-      <p>Primeira capital do Brasil. Pelourinho com 800 casarões, Igreja do Rosário dos Pretos, acarajé, capoeira, candomblé e axé. Patrimônio UNESCO.</p>
-      <div>Dica: Desembarca 8h, sobe o Elevador Lacerda antes da fila e vai direto pro Pelourinho.</div>
+      <span data-pt-BR="📍 Salvador • Bahia - 1549 • Primeira Capital" data-en="📍 Salvador • Bahia - 1549 • First Capital" data-es="📍 Salvador • Bahía - 1549 • Primera Capital" data-fr="📍 Salvador • Bahia - 1549 • Première Capitale">📍 Salvador • Bahia - 1549 • Primeira Capital</span>
+      <h3 style="font-family:'Cormorant Garamond';font-size:32px;font-weight:400" data-pt-BR="Salvador - Onde o Brasil Nasceu" data-en="Salvador - Where Brazil Was Born" data-es="Salvador - Donde Nació Brasil" data-fr="Salvador - Là où le Brésil est Né">Salvador - Onde o Brasil Nasceu</h3>
+      <p data-pt-BR="Primeira capital do Brasil. Pelourinho com 800 casarões, Igreja do Rosário dos Pretos, acarajé, capoeira, candomblé e axé. Patrimônio UNESCO." data-en="First capital of Brazil. Pelourinho with 800 mansions, Rosário dos Pretos Church, acarajé, capoeira, candomblé and axé. UNESCO Heritage." data-es="Primera capital de Brasil. Pelourinho con 800 casonas, Iglesia del Rosario de los Negros, acarajé, capoeira, candomblé y axé. Patrimonio UNESCO." data-fr="Première capitale du Brésil. Pelourinho avec 800 demeures, Église du Rosaire des Noirs, acarajé, capoeira, candomblé et axé. Patrimoine UNESCO.">Primeira capital do Brasil. Pelourinho com 800 casarões, Igreja do Rosário dos Pretos, acarajé, capoeira, candomblé e axé. Patrimônio UNESCO.</p>
+      <div data-pt-BR="Dica: Desembarca 8h, sobe o Elevador Lacerda antes da fila e vai direto pro Pelourinho." data-en="Tip: Disembark at 8am, go up the Lacerda Elevator before the queue and go straight to Pelourinho." data-es="Consejo: Desembarca a las 8h, sube el Elevador Lacerda antes de la fila y ve directo al Pelourinho." data-fr="Astuce : Débarquez à 8h, montez l'Ascenseur Lacerda avant la file et allez directement au Pelourinho.">Dica: Desembarca 8h, sobe o Elevador Lacerda antes da fila e vai direto pro Pelourinho.</div>
     </div>
   </div>
 </section>
 
 <div class="hero-tur">
-  <span class="tag">16 Roteiros • 4 Idiomas • Guia Credenciado • Para o Mundo Todo</span>
-  <h1>Turismo <span>Colonial</span></h1>
-  <p>Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica.</p>
+  <span class="tag" data-pt-BR="16 Roteiros • 4 Idiomas • Guia Credenciado • Para o Mundo Todo" data-en="16 Routes • 4 Languages • Certified Guide • For the Whole World" data-es="16 Rutas • 4 Idiomas • Guía Acreditado • Para Todo el Mundo" data-fr="16 Itinéraires • 4 Langues • Guide Certifié • Pour le Monde Entier">16 Roteiros • 4 Idiomas • Guia Credenciado • Para o Mundo Todo</span>
+  <h1 data-pt-BR="Turismo <span>Colonial</span>" data-en="Colonial <span>Tourism</span>" data-es="Turismo <span>Colonial</span>" data-fr="Tourisme <span>Colonial</span>">Turismo <span>Colonial</span></h1>
+  <p data-pt-BR="Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica." data-en="No rote memorization. Only the real Brazil traditional manuals don't tell. From economic cycles to the architecture of power, with surgical logic." data-es="Sin memorización. Solo el Brasil real que los manuales tradicionales no cuentan. De los ciclos económicos a la arquitectura del poder, con lógica quirúrgica." data-fr="Pas de par cœur. Seulement le vrai Brésil que les manuels traditionnels ne racontent pas. Des cycles économiques à l'architecture du pouvoir, avec une logique chirurgicale.">Sem decoreba. Só o Brasil real que os manuais tradicionais não contam. Dos ciclos econômicos à arquitetura do poder, com lógica cirúrgica.</p>
 </div>
 
 <div class="tur-grid">
   <div class="mapa-card">
-    <div class="mapa-head"><b>Mapa Colonial Interativo</b><span>16 rotas • 8 estados</span></div>
+    <div class="mapa-head"><b data-pt-BR="Mapa Colonial Interativo" data-en="Interactive Colonial Map" data-es="Mapa Colonial Interactivo" data-fr="Carte Coloniale Interactive">Mapa Colonial Interativo</b><span data-pt-BR="16 rotas • 8 estados" data-en="16 routes • 8 states" data-es="16 rutas • 8 estados" data-fr="16 itinéraires • 8 états">16 rotas • 8 estados</span></div>
     <div class="mapa-img"><div class="pin" style="top:30%;left:45%"></div><div class="pin" style="top:50%;left:60%"></div><div class="pin" style="top:65%;left:40%"></div><div class="pin" style="top:20%;left:70%"></div><div class="pin" style="top:45%;left:80%"></div></div>
   </div>
 </div>
 
 <div class="roteiros">
 
-<!-- 1 SALVADOR - JÁ ESTÁ NO DESTAQUE, NÃO REPETE. COMEÇA AQUI OLINDA -->
+<!-- 1 PALMARES - QUILOMBO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Serra_da_Barriga.jpg?width=1200" alt="Palmares AL"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 União dos Palmares • AL" data-en="📍 União dos Palmares • AL" data-es="📍 União dos Palmares • AL" data-fr="📍 União dos Palmares • AL">📍 União dos Palmares • AL</i><b>1597-1695</b></div><h3 data-pt-BR="Palmares - 100 Anos de Resistência" data-en="Palmares - 100 Years of Resistance" data-es="Palmares - 100 Años de Resistencia" data-fr="Palmares - 100 Ans de Résistance">Palmares - 100 Anos de Resistência</h3><p data-pt-BR="Maior quilombo do Brasil. Zumbi lutou contra a escravidão por 100 anos. Não era fuga, era outro Brasil sendo construído." data-en="Largest quilombo in Brazil. Zumbi fought slavery for 100 years. Not escape, another Brazil being built." data-es="Mayor quilombo de Brasil. Zumbi luchó contra la esclavitud 100 años. No era fuga, era otro Brasil construyéndose." data-fr="Plus grand quilombo du Brésil. Zumbi a lutté contre l'esclavage 100 ans. Pas fuite, un autre Brésil en construction.">Maior quilombo do Brasil. Zumbi lutou contra a escravidão por 100 anos. Não era fuga, era outro Brasil sendo construído.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="✊ Quilombo" data-en="✊ Quilombo" data-es="✊ Quilombo" data-fr="✊ Quilombo">✊ Quilombo</span><span data-pt-BR="📜 Colônia" data-en="📜 Colony" data-es="📜 Colonia" data-fr="📜 Colonie">📜 Colônia</span></div><div class="sep" data-pt-BR="Vai na Serra da Barriga - onde Palmares resistiu." data-en="Go to Serra da Barriga - where Palmares resisted." data-es="Ve a Serra da Barriga - donde Palmares resistió." data-fr="Allez à Serra da Barriga - là où Palmares a résisté.">Vai na Serra da Barriga - onde Palmares resistiu.</div></div></div>
 
-<!-- 2 OLINDA -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Olinda%2C_Pernambuco%2C_Brasil.jpg?width=1200" alt="Olinda PE"><div class="rota-body"><div class="rota-top"><i>📍 Olinda • PE</i><b>1535</b></div><h3>Olinda - Brasil Holandês</h3><p>Capitania mais rica do açúcar. Invasão holandesa 1630-1654, Maurício de Nassau, igrejas barrocas e ladeiras coloridas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Porto Recife</span><span>📜 Holandês</span></div><div class="sep">Roteiro: Alto da Sé 7h, vista do Atlântico + Recife, sem turista.</div></div></div>
+<!-- 2 BECKMAN -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Hist%C3%B3rico_de_S%C3%A3o_Lu%C3%ADs_MA.jpg?width=1200" alt="São Luís MA Beckman"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 São Luís • MA" data-en="📍 São Luís • MA" data-es="📍 São Luís • MA" data-fr="📍 São Luís • MA">📍 São Luís • MA</i><b>1684</b></div><h3 data-pt-BR="Revolta de Beckman - São Luís" data-en="Beckman Revolt - São Luís" data-es="Revuelta de Beckman - São Luís" data-fr="Révolte de Beckman - São Luís">Revolta de Beckman - São Luís</h3><p data-pt-BR="Colonizadores contra o monopólio da Companhia de Comércio do Maranhão. Primeira revolta contra imposto abusivo no Brasil." data-en="Settlers against Maranhão Trade Company monopoly. First revolt against abusive tax in Brazil." data-es="Colonizadores contra el monopolio de la Compañía de Comercio de Maranhão. Primera revuelta contra impuesto abusivo en Brasil." data-fr="Colons contre le monopole de la Compagnie de Commerce du Maranhão. Première révolte contre impôt abusif au Brésil.">Colonizadores contra o monopólio da Companhia de Comércio do Maranhão. Primeira revolta contra imposto abusivo no Brasil.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="📜 Colônia" data-en="📜 Colony" data-es="📜 Colonia" data-fr="📜 Colonie">📜 Colônia</span></div><div class="sep" data-pt-BR="Centro Histórico de São Luís - onde Beckman foi enforcado." data-en="Historic Center of São Luís - where Beckman was hanged." data-es="Centro Histórico de São Luís - donde Beckman fue ahorcado." data-fr="Centre Historique de São Luís - où Beckman a été pendu.">Centro Histórico de São Luís - onde Beckman foi enforcado.</div></div></div>
 
-<!-- 3 OURO PRETO -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ouro_Preto%2C_Minas_Gerais%2C_Brasil_2.JPG?width=1200" alt="Ouro Preto MG"><div class="rota-body"><div class="rota-top"><i>📍 Ouro Preto • MG</i><b>1698</b></div><h3>Ouro Preto - Ciclo do Ouro</h3><p>20% do ouro ia pra Coroa - o quinto. Aleijadinho, Igreja do Pilar, Mina Chico Rei e Inconfidência 1789.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>⛏ Mina</span><span>📜 Ouro</span></div><div class="sep">Chega 7h na Mina Chico Rei, sem fila.</div></div></div>
+<!-- 3 EMBOABAS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ouro_Preto%2C_Minas_Gerais%2C_Brasil_2.JPG?width=1200" alt="Ouro Preto Emboabas"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Ouro Preto / Sabará • MG" data-en="📍 Ouro Preto / Sabará • MG" data-es="📍 Ouro Preto / Sabará • MG" data-fr="📍 Ouro Preto / Sabará • MG">📍 Ouro Preto / Sabará • MG</i><b>1708</b></div><h3 data-pt-BR="Guerra dos Emboabas - Ouro Preto" data-en="Emboabas War - Ouro Preto" data-es="Guerra de los Emboabas - Ouro Preto" data-fr="Guerre des Emboabas - Ouro Preto">Guerra dos Emboabas - Ouro Preto</h3><p data-pt-BR="Paulistas contra forasteiros pelo ouro. Quem era dono do ouro de Minas? A Coroa teve que intervir e criar a Capitania de Minas." data-en="Paulistas vs outsiders for gold. Who owned Minas gold? Crown had to intervene and create Minas Captaincy." data-es="Paulistas contra forasteros por el oro. ¿Quién era dueño del oro de Minas? La Corona tuvo que intervenir y crear la Capitanía de Minas." data-fr="Paulistas contre étrangers pour l'or. À qui appartenait l'or de Minas ? La Couronne a dû intervenir et créer la Capitainerie de Minas.">Paulistas contra forasteiros pelo ouro. Quem era dono do ouro de Minas? A Coroa teve que intervir e criar a Capitania de Minas.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="⛏ Ouro" data-en="⛏ Gold" data-es="⛏ Oro" data-fr="⛏ Or">⛏ Ouro</span></div><div class="sep" data-pt-BR="Ouro Preto - a guerra foi pelo ouro que estava debaixo dessa cidade." data-en="Ouro Preto - war was for gold under this town." data-es="Ouro Preto - la guerra fue por el oro debajo de esta ciudad." data-fr="Ouro Preto - la guerre était pour l'or sous cette ville.">Ouro Preto - a guerra foi pelo ouro que estava debaixo dessa cidade.</div></div></div>
 
-<!-- 4 PARATY -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paraty%20Historic%20Centre.jpg?width=1200" alt="Paraty RJ"><div class="rota-body"><div class="rota-top"><i>📍 Paraty • RJ</i><b>1720</b></div><h3>Paraty - Porto do Ouro</h3><p>O ouro de Minas descia a serra e embarcava aqui pra Lisboa. Centro histórico intacto, mar e cachaça.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>⛏ Caminho do Ouro</span></div><div class="sep">Maré alta alaga o centro - vai de bota, foto fica monstra.</div></div></div>
+<!-- 4 MASCATES -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Olinda%2C_Pernambuco%2C_Brasil.jpg?width=1200" alt="Olinda Mascates"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Olinda / Recife • PE" data-en="📍 Olinda / Recife • PE" data-es="📍 Olinda / Recife • PE" data-fr="📍 Olinda / Recife • PE">📍 Olinda / Recife • PE</i><b>1710</b></div><h3 data-pt-BR="Guerra dos Mascates - Olinda x Recife" data-en="Mascates War - Olinda vs Recife" data-es="Guerra de los Mascates - Olinda vs Recife" data-fr="Guerre des Mascates - Olinda vs Recife">Guerra dos Mascates - Olinda x Recife</h3><p data-pt-BR="Senhores de engenho de Olinda contra comerciantes de Recife. Quem mandava em Pernambuco? Recife ganhou e virou capital." data-en="Olinda mill owners vs Recife merchants. Who ruled Pernambuco? Recife won and became capital." data-es="Señores de ingenio de Olinda contra comerciantes de Recife. ¿Quién mandaba en Pernambuco? Recife ganó y se volvió capital." data-fr="Seigneurs de moulins d'Olinda contre marchands de Recife. Qui commandait Pernambuco ? Recife a gagné et est devenue capitale.">Senhores de engenho de Olinda contra comerciantes de Recife. Quem mandava em Pernambuco? Recife ganhou e virou capital.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="📜 Açúcar" data-en="📜 Sugar" data-es="📜 Azúcar" data-fr="📜 Sucre">📜 Açúcar</span></div><div class="sep" data-pt-BR="Alto da Sé em Olinda - daqui se via Recife crescendo." data-en="Alto da Sé in Olinda - from here you saw Recife growing." data-es="Alto da Sé en Olinda - desde aquí se veía Recife creciendo." data-fr="Alto da Sé à Olinda - d'ici on voyait Recife grandir.">Alto da Sé em Olinda - daqui se via Recife crescendo.</div></div></div>
 
-<!-- 5 RIO -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pa%C3%A7o_Imperial_Rio_de_Janeiro.jpg?width=1200" alt="Rio RJ Paço Imperial"><div class="rota-body"><div class="rota-top"><i>📍 Rio • RJ</i><b>1763</b></div><h3>Rio - Capital do Império</h3><p>Vira capital por causa do ouro. Paço Imperial, Arco do Teles, 1808 chegada da Corte. Do Pier Mauá a pé.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Pier Mauá</span></div><div class="sep">Começa no Boulevard Olímpico 7h, termina no Mosteiro de São Bento.</div></div></div>
+<!-- 5 VILA RICA / FELIPE DOS SANTOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ouro_Preto%2C_Minas_Gerais%2C_Brasil_2.JPG?width=1200" alt="Vila Rica"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Vila Rica / Ouro Preto • MG" data-en="📍 Vila Rica / Ouro Preto • MG" data-es="📍 Vila Rica / Ouro Preto • MG" data-fr="📍 Vila Rica / Ouro Preto • MG">📍 Vila Rica / Ouro Preto • MG</i><b>1720</b></div><h3 data-pt-BR="Revolta de Vila Rica - Felipe dos Santos" data-en="Vila Rica Revolt - Felipe dos Santos" data-es="Revuelta de Vila Rica - Felipe dos Santos" data-fr="Révolte de Vila Rica - Felipe dos Santos">Revolta de Vila Rica - Felipe dos Santos</h3><p data-pt-BR="Contra a Casa de Fundição e o imposto do quinto. Felipe dos Santos foi enforcado e esquartejado. Aviso da Coroa: quem mexe com ouro, morre." data-en="Against Foundry House and fifth tax. Felipe dos Santos was hanged and quartered. Crown warning: who touches gold, dies." data-es="Contra la Casa de Fundición y el impuesto del quinto. Felipe dos Santos fue ahorcado y descuartizado. Aviso de la Corona: quien toca el oro, muere." data-fr="Contre la Maison de Fonderie et l'impôt du cinquième. Felipe dos Santos a été pendu et écartelé. Avertissement de la Couronne : qui touche à l'or, meurt.">Contra a Casa de Fundição e o imposto do quinto. Felipe dos Santos foi enforcado e esquartejado. Aviso da Coroa: quem mexe com ouro, morre.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⛏ Quinto do Ouro" data-en="⛏ Gold Fifth" data-es="⛏ Quinto del Oro" data-fr="⛏ Cinquième de l'Or">⛏ Quinto do Ouro</span></div><div class="sep" data-pt-BR="Praça Tiradentes em Ouro Preto - palco da revolta." data-en="Tiradentes Square in Ouro Preto - revolt stage." data-es="Plaza Tiradentes en Ouro Preto - escenario de la revuelta." data-fr="Place Tiradentes à Ouro Preto - scène de la révolte.">Praça Tiradentes em Ouro Preto - palco da revolta.</div></div></div>
 
-<!-- 6 SÃO ROQUE -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasital_S%C3%A3o_Roque.jpg?width=1200" alt="São Roque SP Brasital"><div class="rota-body"><div class="rota-top"><i>📍 São Roque • SP</i><b>1889</b></div><h3>São Roque - Brasital e Vinho</h3><p>Centro têxtil que virou vinho. Laboratório da imigração italiana, Brasital e vinícolas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>💰 Grátis</span></div><div class="sep">Vai na Brasital 8h, luz sépia perfeita pra foto.</div></div></div>
+<!-- 6 INCONFIDÊNCIA MINEIRA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiradentes_MG_Brasil.jpg?width=1200" alt="Tiradentes Inconfidência"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Ouro Preto • MG" data-en="📍 Ouro Preto • MG" data-es="📍 Ouro Preto • MG" data-fr="📍 Ouro Preto • MG">📍 Ouro Preto • MG</i><b>1789</b></div><h3 data-pt-BR="Inconfidência Mineira - Ouro Preto" data-en="Minas Conspiracy - Ouro Preto" data-es="Inconfidencia Minera - Ouro Preto" data-fr="Inconfidência Mineira - Ouro Preto">Inconfidência Mineira - Ouro Preto</h3><p data-pt-BR="Tiradentes e elite mineira contra a Derrama, o imposto que cobrava ouro que não existia mais. Tiradentes enforcado em 1792." data-en="Tiradentes and Minas elite against Derrama, tax charging gold that no longer existed. Tiradentes hanged in 1792." data-es="Tiradentes y élite minera contra la Derrama, impuesto que cobraba oro que ya no existía. Tiradentes ahorcado en 1792." data-fr="Tiradentes et élite de Minas contre la Derrama, impôt qui exigeait l'or qui n'existait plus. Tiradentes pendu en 1792.">Tiradentes e elite mineira contra a Derrama, o imposto que cobrava ouro que não existia mais. Tiradentes enforcado em 1792.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⚖️ Derrama" data-en="⚖️ Derrama" data-es="⚖️ Derrama" data-fr="⚖️ Derrama">⚖️ Derrama</span></div><div class="sep" data-pt-BR="Museu da Inconfidência em Ouro Preto - documentos originais." data-en="Inconfidência Museum in Ouro Preto - original documents." data-es="Museo de la Inconfidencia en Ouro Preto - documentos originales." data-fr="Musée de l'Inconfidência à Ouro Preto - documents originaux.">Museu da Inconfidência em Ouro Preto - documentos originais.</div></div></div>
 
-<!-- 7 SANTOS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Museu_do_Caf%C3%A9_Santos.jpg?width=1200" alt="Santos SP Museu do Café"><div class="rota-body"><div class="rota-top"><i>📍 Santos • SP</i><b>1892</b></div><h3>Santos - Porto do Café</h3><p>Maior porto da América Latina. Museu do Café, bondinho e centro histórico do café.</p><div class="rota-meta"><span>⏱ 4h</span><span>🛳️ Porto Santos</span></div><div class="sep">Desembarcou 8h, vai direto pro Museu do Café antes dos ônibus.</div></div></div>
+<!-- 7 ALFAIATES / CONJURAÇÃO BAIANA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg/1200px-Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg?width=1200" alt="Salvador Alfaiates"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Salvador • BA" data-en="📍 Salvador • BA" data-es="📍 Salvador • BA" data-fr="📍 Salvador • BA">📍 Salvador • BA</i><b>1798</b></div><h3 data-pt-BR="Revolta dos Alfaiates - Salvador" data-en="Tailors Revolt - Salvador" data-es="Revuelta de los Sastres - Salvador" data-fr="Révolte des Tailleurs - Salvador">Revolta dos Alfaiates - Salvador</h3><p data-pt-BR="Negros, pardos e pobres de Salvador queriam fim da escravidão e República. 4 líderes enforcados no Pelourinho. Era revolta popular, não de elite." data-en="Black, mixed and poor people of Salvador wanted end of slavery and Republic. 4 leaders hanged in Pelourinho. Popular revolt, not elite." data-es="Negros, pardos y pobres de Salvador querían fin de la esclavitud y República. 4 líderes ahorcados en Pelourinho. Revuelta popular, no de élite." data-fr="Noirs, métis et pauvres de Salvador voulaient fin de l'esclavage et République. 4 leaders pendus à Pelourinho. Révolte populaire, pas d'élite.">Negros, pardos e pobres de Salvador queriam fim da escravidão e República. 4 líderes enforcados no Pelourinho. Era revolta popular, não de elite.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="✊ Abolição" data-en="✊ Abolition" data-es="✊ Abolición" data-fr="✊ Abolition">✊ Abolição</span></div><div class="sep" data-pt-BR="Pelourinho - onde os 4 foram executados." data-en="Pelourinho - where the 4 were executed." data-es="Pelourinho - donde los 4 fueron ejecutados." data-fr="Pelourinho - où les 4 ont été exécutés.">Pelourinho - onde os 4 foram executados.</div></div></div>
 
-<!-- 8 BÚZIOS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios_RJ.jpg?width=1200" alt="Búzios RJ"><div class="rota-body"><div class="rota-top"><i>📍 Búzios • RJ</i><b>1740</b></div><h3>Búzios - Descanso dos Navios</h3><p>Parada clássica de cruzeiro. Rua das Pedras, praia e o mar que os navios viram.</p><div class="rota-meta"><span>⏱ 6h</span><span>🛳️ Tender Boat</span></div><div class="sep">Desce de tender 8h, vai pra Ferradura antes de lotar.</div></div></div>
+<!-- 8 CABANAGEM -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Belem_Para.jpg?width=1200" alt="Belém Cabanagem"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Belém • PA" data-en="📍 Belém • PA" data-es="📍 Belém • PA" data-fr="📍 Belém • PA">📍 Belém • PA</i><b>1835-1840</b></div><h3 data-pt-BR="Cabanagem - Belém" data-en="Cabanagem - Belém" data-es="Cabanagem - Belém" data-fr="Cabanagem - Belém">Cabanagem - Belém</h3><p data-pt-BR="Pobres, cabanos, indígenas e negros tomaram Belém por 5 anos. A mais sangrenta: 30 mil mortos, 30% da população do Pará morreu." data-en="Poor, cabanos, indigenous and Black people took Belém for 5 years. Bloodiest: 30k dead, 30% of Pará population died." data-es="Pobres, cabanos, indígenas y negros tomaron Belém por 5 años. La más sangrienta: 30 mil muertos, 30% de la población de Pará murió." data-fr="Pauvres, cabanos, indigènes et Noirs ont pris Belém pendant 5 ans. La plus sanglante : 30 000 morts, 30% de la population du Pará est morte.">Pobres, cabanos, indígenas e negros tomaram Belém por 5 anos. A mais sangrenta: 30 mil mortos, 30% da população do Pará morreu.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Ver-o-Peso em Belém - mercado onde os cabanos se reuniam." data-en="Ver-o-Peso in Belém - market where cabanos met." data-es="Ver-o-Peso en Belém - mercado donde se reunían los cabanos." data-fr="Ver-o-Peso à Belém - marché où les cabanos se réunissaient.">Ver-o-Peso em Belém - mercado onde os cabanos se reuniam.</div></div></div>
 
-<!-- 9 DIAMANTINA - AGORA BRASIL, NÃO MARROCOS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diamantina_MG_Brasil_-_Rua_da_Quitanda_-_panoramio_%283%29.jpg?width=1200" alt="Diamantina MG Rua da Quitanda - Brasil"><div class="rota-body"><div class="rota-top"><i>📍 Diamantina • MG</i><b>1729</b></div><h3>Diamantina - Terra de Chica da Silva</h3><p>Capital do diamante. Chica da Silva, seresta, casarões e a Vesperata com música nas janelas.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>💎 Diamante</span></div><div class="sep">Vesperata sábado à noite, chega 18h pra pegar lugar.</div></div></div>
+<!-- 9 SABINADA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg/1200px-Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg?width=1200" alt="Salvador Sabinada"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Salvador • BA" data-en="📍 Salvador • BA" data-es="📍 Salvador • BA" data-fr="📍 Salvador • BA">📍 Salvador • BA</i><b>1837-1838</b></div><h3 data-pt-BR="Sabinada - Salvador" data-en="Sabinada - Salvador" data-es="Sabinada - Salvador" data-fr="Sabinada - Salvador">Sabinada - Salvador</h3><p data-pt-BR="Sabino e classe média de Salvador queriam República e fim do recrutamento forçado. Tomaram Salvador por 4 meses." data-en="Sabino and Salvador middle class wanted Republic and end of forced recruitment. Took Salvador for 4 months." data-es="Sabino y clase media de Salvador querían República y fin del reclutamiento forzado. Tomaron Salvador por 4 meses." data-fr="Sabino et classe moyenne de Salvador voulaient République et fin du recrutement forcé. Ont pris Salvador pendant 4 mois.">Sabino e classe média de Salvador queriam República e fim do recrutamento forçado. Tomaram Salvador por 4 meses.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Pelourinho de novo - Salvador é a cidade com mais revoltas do Brasil." data-en="Pelourinho again - Salvador is the city with most revolts in Brazil." data-es="Pelourinho de nuevo - Salvador es la ciudad con más revueltas de Brasil." data-fr="Pelourinho encore - Salvador est la ville avec le plus de révoltes du Brésil.">Pelourinho de novo - Salvador é a cidade com mais revoltas do Brasil.</div></div></div>
 
-<!-- 10 TIRADENTES -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiradentes_MG_Brasil.jpg?width=1200" alt="Tiradentes MG"><div class="rota-body"><div class="rota-top"><i>📍 Tiradentes • MG</i><b>1718</b></div><h3>Tiradentes - Inconfidência</h3><p>Cidade de Tiradentes, Maria Fumaça, Matriz de Santo Antônio e rua de pedra mais fotogênica de Minas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚂 Maria Fumaça</span></div><div class="sep">Pega Maria Fumaça 8h Tiradentes → São João del Rei.</div></div></div>
+<!-- 10 BALAIADA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Caxias_Maranhao.jpg?width=1200" alt="Caxias Balaiada"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Caxias • MA" data-en="📍 Caxias • MA" data-es="📍 Caxias • MA" data-fr="📍 Caxias • MA">📍 Caxias • MA</i><b>1838-1841</b></div><h3 data-pt-BR="Balaiada - Caxias" data-en="Balaiada - Caxias" data-es="Balaiada - Caxias" data-fr="Balaiada - Caxias">Balaiada - Caxias</h3><p data-pt-BR="Vaqueiros, escravizados e pobres do Maranhão contra os grandes proprietários. O nome vem de Balaio, fazedor de balaios. Durou 3 anos." data-en="Cowboys, enslaved and poor of Maranhão against big landowners. Name from Balaio, basket maker. Lasted 3 years." data-es="Vaqueros, esclavizados y pobres de Maranhão contra grandes propietarios. El nombre viene de Balaio, hacedor de cestas. Duró 3 años." data-fr="Cowboys, esclaves et pauvres du Maranhão contre grands propriétaires. Nom de Balaio, fabricant de paniers. A duré 3 ans.">Vaqueiros, escravizados e pobres do Maranhão contra os grandes proprietários. O nome vem de Balaio, fazedor de balaios. Durou 3 anos.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Caxias - memorial da Balaiada no centro." data-en="Caxias - Balaiada memorial downtown." data-es="Caxias - memorial de la Balaiada en el centro." data-fr="Caxias - mémorial de la Balaiada au centre.">Caxias - memorial da Balaiada no centro.</div></div></div>
 
-<!-- 11 CONGONHAS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Santu%C3%A1rio_de_Bom_Jesus_de_Matosinhos_Congonhas.jpg?width=1200" alt="Congonhas MG Profetas"><div class="rota-body"><div class="rota-top"><i>📍 Congonhas • MG</i><b>1757</b></div><h3>Congonhas - Profetas de Aleijadinho</h3><p>12 Profetas em pedra-sabão, obra-prima de Aleijadinho. Patrimônio UNESCO, o maior museu a céu aberto do Brasil.</p><div class="rota-meta"><span>⏱ 4h</span><span>⛪ Santuário</span></div><div class="sep">Vai no pôr do sol, os profetas ficam dourados.</div></div></div>
+<!-- 11 FARROUPILHA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Porto_Alegre.jpg?width=1200" alt="Porto Alegre Farroupilha"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Porto Alegre / Piratini • RS" data-en="📍 Porto Alegre / Piratini • RS" data-es="📍 Porto Alegre / Piratini • RS" data-fr="📍 Porto Alegre / Piratini • RS">📍 Porto Alegre / Piratini • RS</i><b>1835-1845</b></div><h3 data-pt-BR="Farroupilha - Porto Alegre" data-en="Farroupilha - Porto Alegre" data-es="Farroupilha - Porto Alegre" data-fr="Farroupilha - Porto Alegre">Farroupilha - Porto Alegre</h3><p data-pt-BR="Gaúchos contra o imposto do charque. 10 anos de guerra, República Rio-Grandense. A mais longa do Império." data-en="Gauchos against charque tax. 10 years war, Rio-Grandense Republic. Longest in Empire." data-es="Gauchos contra el impuesto del charque. 10 años de guerra, República Rio-Grandense. La más larga del Imperio." data-fr="Gauchos contre l'impôt du charque. 10 ans de guerre, République Rio-Grandense. La plus longue de l'Empire.">Gaúchos contra o imposto do charque. 10 anos de guerra, República Rio-Grandense. A mais longa do Império.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="🥩 Charque" data-en="🥩 Charque" data-es="🥩 Charque" data-fr="🥩 Charque">🥩 Charque</span></div><div class="sep" data-pt-BR="Piratini - onde foi proclamada a República Rio-Grandense." data-en="Piratini - where Rio-Grandense Republic was proclaimed." data-es="Piratini - donde se proclamó la República Rio-Grandense." data-fr="Piratini - où la République Rio-Grandense a été proclamée.">Piratini - onde foi proclamada a República Rio-Grandense.</div></div></div>
 
-<!-- 12 SÃO LUÍS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Hist%C3%B3rico_de_S%C3%A3o_Lu%C3%ADs_MA.jpg?width=1200" alt="São Luís MA"><div class="rota-body"><div class="rota-top"><i>📍 São Luís • MA</i><b>1612</b></div><h3>São Luís - Azulejos Franceses</h3><p>Única capital fundada por franceses no Brasil. 3.500 casarões com azulejos portugueses, reggae e Bumba Meu Boi.</p><div class="rota-meta"><span>⏱ 2 dias</span><span>🇫🇷 França</span></div><div class="sep">Visita de manhã, calor de 30° à tarde é pesado.</div></div></div>
+<!-- 12 MALÊS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg/1200px-Pelourinho_-_Igreja_Rosario_dos_Pretos.jpg?width=1200" alt="Salvador Malês"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Salvador • BA" data-en="📍 Salvador • BA" data-es="📍 Salvador • BA" data-fr="📍 Salvador • BA">📍 Salvador • BA</i><b>1835</b></div><h3 data-pt-BR="Revolta dos Malês - Salvador" data-en="Malês Revolt - Salvador" data-es="Revuelta de los Malês - Salvador" data-fr="Révolte des Malês - Salvador">Revolta dos Malês - Salvador</h3><p data-pt-BR="Africanos muçulmanos escravizados de Salvador se levantaram na madrugada de 25 de janeiro. Queriam liberdade e fim da escravidão. Foram massacrados." data-en="Enslaved Muslim Africans in Salvador rose on Jan 25 dawn. Wanted freedom and end of slavery. Massacred." data-es="Africanos musulmanes esclavizados de Salvador se levantaron la madrugada del 25 de enero. Querían libertad y fin de la esclavitud. Fueron masacrados." data-fr="Africains musulmans esclaves de Salvador se sont levés à l'aube du 25 janvier. Voulaient liberté et fin de l'esclavage. Massacrés.">Africanos muçulmanos escravizados de Salvador se levantaram na madrugada de 25 de janeiro. Queriam liberdade e fim da escravidão. Foram massacrados.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="✊ Abolição" data-en="✊ Abolition" data-es="✊ Abolición" data-fr="✊ Abolition">✊ Abolição</span></div><div class="sep" data-pt-BR="Ladeira do Pelourinho - por onde os Malês subiram." data-en="Pelourinho hill - where Malês went up." data-es="Ladera del Pelourinho - por donde subieron los Malês." data-fr="Pente de Pelourinho - par où les Malês sont montés.">Ladeira do Pelourinho - por onde os Malês subiram.</div></div></div>
 
-<!-- 13 ALCÂNTARA -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alc%C3%A2ntara_Maranh%C3%A3o_Brasil.jpg?width=1200" alt="Alcântara MA"><div class="rota-body"><div class="rota-top"><i>📍 Alcântara • MA</i><b>1612</b></div><h3>Alcântara - Cidade Fantasma</h3><p>Cidade que era rica e virou ruína. Casarões abandonados, pelourinho e vista pro mar. Viagem de barco de São Luís.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚢 Barco</span></div><div class="sep">Barco 8h São Luís → Alcântara, volta 17h.</div></div></div>
+<!-- 13 PRAIEIRA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Recife_Pernambuco.jpg?width=1200" alt="Recife Praieira"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Recife / Olinda • PE" data-en="📍 Recife / Olinda • PE" data-es="📍 Recife / Olinda • PE" data-fr="📍 Recife / Olinda • PE">📍 Recife / Olinda • PE</i><b>1848-1850</b></div><h3 data-pt-BR="Revolução Praieira - Recife" data-en="Praieira Revolution - Recife" data-es="Revolución Praieira - Recife" data-fr="Révolution Praieira - Recife">Revolução Praieira - Recife</h3><p data-pt-BR="Liberais de Recife, do jornal Diário Novo na Rua da Praia, contra os conservadores. Última revolta liberal do Império. Queriam voto livre e fim do poder dos portugueses no comércio." data-en="Recife liberals, from Diário Novo on Praia Street, vs conservatives. Last liberal revolt in Empire. Wanted free vote and end of Portuguese power in trade." data-es="Liberales de Recife, del diario Diário Novo en Calle de la Playa, contra conservadores. Última revuelta liberal del Imperio. Querían voto libre y fin del poder portugués en el comercio." data-fr="Libéraux de Recife, du journal Diário Novo rue de la Plage, contre conservateurs. Dernière révolte libérale de l'Empire. Voulaient vote libre et fin du pouvoir portugais dans le commerce.">Liberais de Recife, do jornal Diário Novo na Rua da Praia, contra os conservadores. Última revolta liberal do Império. Queriam voto livre e fim do poder dos portugueses no comércio.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Rua da Praia no Recife Antigo - nome da revolta vem daqui." data-en="Praia Street in Old Recife - revolt name comes from here." data-es="Calle de la Playa en Recife Antiguo - el nombre de la revuelta viene de aquí." data-fr="Rue de la Plage dans le Vieux Recife - le nom de la révolte vient d'ici.">Rua da Praia no Recife Antigo - nome da revolta vem daqui.</div></div></div>
 
-<!-- 14 GOIÁS VELHO -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cidade_de_Goi%C3%A1s_GO.jpg?width=1200" alt="Goiás Velho GO"><div class="rota-body"><div class="rota-top"><i>📍 Goiás Velho • GO</i><b>1727</b></div><h3>Goiás Velho - Cora Coralina</h3><p>Primeira capital de Goiás, terra de Cora Coralina. Rio Vermelho, ponte, becos e pamonha.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🏛️ UNESCO</span></div><div class="sep">Visita a casa de Cora Coralina, museu da poetisa.</div></div></div>
+<!-- 14 CANUDOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Canudos_Bahia.jpg?width=1200" alt="Canudos BA"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Canudos • BA" data-en="📍 Canudos • BA" data-es="📍 Canudos • BA" data-fr="📍 Canudos • BA">📍 Canudos • BA</i><b>1896-1897</b></div><h3 data-pt-BR="Guerra de Canudos - Canudos" data-en="Canudos War - Canudos" data-es="Guerra de Canudos - Canudos" data-fr="Guerre de Canudos - Canudos">Guerra de Canudos - Canudos</h3><p data-pt-BR="Antônio Conselheiro e 25 mil sertanejos sem terra ocuparam Canudos. 4 expedições do Exército pra destruir. Abolição sem terra = Canudos." data-en="Antônio Conselheiro and 25k landless sertanejos occupied Canudos. 4 Army expeditions to destroy. Abolition without land = Canudos." data-es="Antônio Conselheiro y 25 mil sertanejos sin tierra ocuparon Canudos. 4 expediciones del Ejército para destruir. Abolición sin tierra = Canudos." data-fr="Antônio Conselheiro et 25 000 sertanejos sans terre ont occupé Canudos. 4 expéditions de l'Armée pour détruire. Abolition sans terre = Canudos.">Antônio Conselheiro e 25 mil sertanejos sem terra ocuparam Canudos. 4 expedições do Exército pra destruir. Abolição sem terra = Canudos.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="🌵 Sertão" data-en="🌵 Sertão" data-es="🌵 Sertão" data-fr="🌵 Sertão">🌵 Sertão</span></div><div class="sep" data-pt-BR="Canudos Novo - memorial, a cidade velha está debaixo do açude." data-en="New Canudos - memorial, old town is under the dam." data-es="Canudos Nuevo - memorial, la ciudad vieja está bajo la represa." data-fr="Nouveau Canudos - mémorial, la vieille ville est sous le barrage.">Canudos Novo - memorial, a cidade velha está debaixo do açude.</div></div></div>
 
-<!-- 15 RECIFE - AGORA BRASIL, NÃO MARROCOS -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rua_do_Bom_Jesus_-_Recife_Antigo_-_Recife%2C_Pernambuco%2C_Brasil.jpg?width=1200" alt="Recife PE Rua do Bom Jesus"><div class="rota-body"><div class="rota-top"><i>📍 Recife • PE</i><b>1537</b></div><h3>Recife Antigo - Marco Zero</h3><p>Marco Zero, Rua do Bom Jesus com a primeira sinagoga das Américas, Paço do Frevo e porto.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🛳️ Porto Recife</span></div><div class="sep">Domingo é grátis no Paço do Frevo, vai cedo.</div></div></div>
+<!-- 15 VACINA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rio_de_Janeiro_RJ.jpg?width=1200" alt="Rio Vacina"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Rio de Janeiro • RJ" data-en="📍 Rio de Janeiro • RJ" data-es="📍 Río de Janeiro • RJ" data-fr="📍 Rio de Janeiro • RJ">📍 Rio de Janeiro • RJ</i><b>1904</b></div><h3 data-pt-BR="Revolta da Vacina - Rio" data-en="Vaccine Revolt - Rio" data-es="Revuelta de la Vacuna - Río" data-fr="Révolte du Vaccin - Rio">Revolta da Vacina - Rio</h3><p data-pt-BR="Brigada entrava nas casas e despia mulheres pra vacinar à força. O povo não era antivacina, era contra invasão de domicílio. Rio parou 5 dias." data-en="Brigade entered houses and stripped women to vaccinate by force. People weren't anti-vaccine, were against home invasion. Rio stopped 5 days." data-es="La brigada entraba en las casas y desnudaba mujeres para vacunar a la fuerza. El pueblo no era antivacunas, era contra la invasión de domicilio. Río paró 5 días." data-fr="La brigade entrait dans les maisons et déshabillait les femmes pour vacciner de force. Le peuple n'était pas antivaccin, était contre l'invasion de domicile. Rio s'est arrêté 5 jours.">Brigada entrava nas casas e despia mulheres pra vacinar à força. O povo não era antivacina, era contra invasão de domicílio. Rio parou 5 dias.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="🇧🇷 República" data-en="🇧🇷 Republic" data-es="🇧🇷 República" data-fr="🇧🇷 République">🇧🇷 República</span></div><div class="sep" data-pt-BR="Centro do Rio - Saúde, Praça da Harmonia, onde começou." data-en="Downtown Rio - Saúde, Harmonia Square, where it started." data-es="Centro de Río - Saúde, Plaza de la Harmonía, donde empezó." data-fr="Centre de Rio - Saúde, Place de l'Harmonie, où ça a commencé.">Centro do Rio - Saúde, Praça da Harmonia, onde começou.</div></div></div>
 
-<!-- 16 MARIANA - FOTO DIFERENTE DE OURO PRETO -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_da_S%C3%A9_de_Mariana.jpg?width=1200" alt="Mariana MG Catedral da Sé"><div class="rota-body"><div class="rota-top"><i>📍 Mariana • MG</i><b>1696</b></div><h3>Mariana - Primeira Capital de Minas</h3><p>Primeira capital de Minas Gerais. Catedral da Sé, minas de ouro e a cidade mais velha de Minas.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>📜 1696</span></div><div class="sep">Faz Mariana + Ouro Preto no mesmo dia, são 15km.</div></div></div>
+<!-- 16 CHIBATA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rio_de_Janeiro_RJ.jpg?width=1200" alt="Rio Chibata"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Rio de Janeiro • RJ" data-en="📍 Rio de Janeiro • RJ" data-es="📍 Río de Janeiro • RJ" data-fr="📍 Rio de Janeiro • RJ">📍 Rio de Janeiro • RJ</i><b>1910</b></div><h3 data-pt-BR="Revolta da Chibata - Rio" data-en="Lash Revolt - Rio" data-es="Revuelta del Látigo - Río" data-fr="Révolte du Fouet - Rio">Revolta da Chibata - Rio</h3><p data-pt-BR="Marinheiro morto com 250 chibatadas. João Cândido e marinheiros negros tomaram os navios de guerra e apontaram canhões pro Rio. Fim da chibata na Marinha." data-en="Sailor killed with 250 lashes. João Cândido and Black sailors took warships and pointed cannons at Rio. End of lash in Navy." data-es="Marinero muerto con 250 latigazos. João Cândido y marineros negros tomaron los buques de guerra y apuntaron cañones a Río. Fin del látigo en la Marina." data-fr="Marin tué avec 250 coups de fouet. João Cândido et marins noirs ont pris les navires de guerre et pointé les canons sur Rio. Fin du fouet dans la Marine.">Marinheiro morto com 250 chibatadas. João Cândido e marinheiros negros tomaram os navios de guerra e apontaram canhões pro Rio. Fim da chibata na Marinha.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⚓ Marinha" data-en="⚓ Navy" data-es="⚓ Marina" data-fr="⚓ Marine">⚓ Marinha</span></div><div class="sep" data-pt-BR="Baía de Guanabara - os navios ficaram aqui apontados pra cidade." data-en="Guanabara Bay - ships stayed here pointed at the city." data-es="Bahía de Guanabara - los barcos quedaron aquí apuntando a la ciudad." data-fr="Baie de Guanabara - les navires sont restés ici pointés sur la ville.">Baía de Guanabara - os navios ficaram aqui apontados pra cidade.</div></div></div>
 
-<!-- 17 SÃO JOÃO DEL REI - NOVA, PRA FECHAR 16 SEM REPETIR SALVADOR -->
-<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A3o_Jo%C3%A3o_del_Rei_MG.jpg?width=1200" alt="São João del Rei MG"><div class="rota-body"><div class="rota-top"><i>📍 São João del Rei • MG</i><b>1713</b></div><h3>São João del Rei - Maria Fumaça</h3><p>Fim da linha da Maria Fumaça vindo de Tiradentes. Igrejas barrocas, sino que fala e centro histórico vivo.</p><div class="rota-meta"><span>⏱ 1 dia</span><span>🚂 Maria Fumaça</span></div><div class="sep">Desce em São João, volta de Maria Fumaça 10h pra Tiradentes.</div></div></div>
+<!-- 17 CONTESTADO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Canoinhas_SC.jpg?width=1200" alt="Contestado SC PR"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Irani / Canoinhas • SC/PR" data-en="📍 Irani / Canoinhas • SC/PR" data-es="📍 Irani / Canoinhas • SC/PR" data-fr="📍 Irani / Canoinhas • SC/PR">📍 Irani / Canoinhas • SC/PR</i><b>1912-1916</b></div><h3 data-pt-BR="Guerra do Contestado - Irani" data-en="Contestado War - Irani" data-es="Guerra del Contestado - Irani" data-fr="Guerre du Contestado - Irani">Guerra do Contestado - Irani</h3><p data-pt-BR="Caboclos sem terra contra ferrovia e madeireira gringa. Monges José Maria e Maria Rosa. 10 mil mortos por terra que era deles." data-en="Landless caboclos vs railway and foreign timber company. Monks José Maria and Maria Rosa. 10k dead for land that was theirs." data-es="Caboclos sin tierra contra ferrocarril y maderera gringa. Monjes José Maria y Maria Rosa. 10 mil muertos por tierra que era de ellos." data-fr="Caboclos sans terre contre chemin de fer et compagnie de bois étrangère. Moines José Maria et Maria Rosa. 10 000 morts pour terre qui était à eux.">Caboclos sem terra contra ferrovia e madeireira gringa. Monges José Maria e Maria Rosa. 10 mil mortos por terra que era deles.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="🚂 Ferrovia" data-en="🚂 Railway" data-es="🚂 Ferrocarril" data-fr="🚂 Chemin de Fer">🚂 Ferrovia</span></div><div class="sep" data-pt-BR="Irani e Canoinhas - fronteira SC/PR, terra contestada." data-en="Irani and Canoinhas - SC/PR border, contested land." data-es="Irani y Canoinhas - frontera SC/PR, tierra contestada." data-fr="Irani et Canoinhas - frontière SC/PR, terre contestée.">Irani e Canoinhas - fronteira SC/PR, terra contestada.</div></div></div>
+
+<!-- 18 JUAZEIRO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Juazeiro_do_Norte.jpg?width=1200" alt="Juazeiro do Norte"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Juazeiro do Norte • CE" data-en="📍 Juazeiro do Norte • CE" data-es="📍 Juazeiro do Norte • CE" data-fr="📍 Juazeiro do Norte • CE">📍 Juazeiro do Norte • CE</i><b>1914</b></div><h3 data-pt-BR="Sedição de Juazeiro - Juazeiro do Norte" data-en="Juazeiro Sedition - Juazeiro do Norte" data-es="Sedición de Juazeiro - Juazeiro do Norte" data-fr="Sédition de Juazeiro - Juazeiro do Norte">Sedição de Juazeiro - Juazeiro do Norte</h3><p data-pt-BR="Padre Cícero e Floro Bartolomeu contra o governo do Ceará. O sertão inteiro marchou pra Juazeiro. O Padre mandava mais que o governo." data-en="Padre Cícero and Floro Bartolomeu vs Ceará government. Whole sertão marched to Juazeiro. Padre ruled more than government." data-es="Padre Cícero y Floro Bartolomeu contra el gobierno de Ceará. Todo el sertão marchó a Juazeiro. El Padre mandaba más que el gobierno." data-fr="Padre Cícero et Floro Bartolomeu contre le gouvernement du Ceará. Tout le sertão a marché vers Juazeiro. Le Padre commandait plus que le gouvernement.">Padre Cícero e Floro Bartolomeu contra o governo do Ceará. O sertão inteiro marchou pra Juazeiro. O Padre mandava mais que o governo.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⛪ Padre Cícero" data-en="⛪ Padre Cícero" data-es="⛪ Padre Cícero" data-fr="⛪ Padre Cícero">⛪ Padre Cícero</span></div><div class="sep" data-pt-BR="Horto do Padre Cícero - estátua gigante, vista do sertão." data-en="Padre Cícero Hill - giant statue, sertão view." data-es="Huerto del Padre Cícero - estatua gigante, vista del sertão." data-fr="Colline du Padre Cícero - statue géante, vue du sertão.">Horto do Padre Cícero - estátua gigante, vista do sertão.</div></div></div>
+
+<!-- 19 CANGAÇO -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Serra_Talhada.jpg?width=1200" alt="Cangaço Serra Talhada"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Serra Talhada • PE / Juazeiro • BA" data-en="📍 Serra Talhada • PE / Juazeiro • BA" data-es="📍 Serra Talhada • PE / Juazeiro • BA" data-fr="📍 Serra Talhada • PE / Juazeiro • BA">📍 Serra Talhada • PE / Juazeiro • BA</i><b>1870-1938</b></div><h3 data-pt-BR="Cangaço - Lampião" data-en="Cangaço - Lampião" data-es="Cangaço - Lampião" data-fr="Cangaço - Lampião">Cangaço - Lampião</h3><p data-pt-BR="Lampião, Maria Bonita e Corisco. Não era banditismo, era revolta do sertão sem terra, sem justiça e sem governo. 70 anos de cangaço, acabou em 1938 em Angico, Sergipe." data-en="Lampião, Maria Bonita and Corisco. Not banditry, revolt of landless sertão, no justice, no government. 70 years of cangaço, ended 1938 in Angico, Sergipe." data-es="Lampião, Maria Bonita y Corisco. No era bandidaje, era revuelta del sertão sin tierra, sin justicia y sin gobierno. 70 años de cangaço, terminó en 1938 en Angico, Sergipe." data-fr="Lampião, Maria Bonita et Corisco. Pas banditisme, révolte du sertão sans terre, sans justice et sans gouvernement. 70 ans de cangaço, terminé en 1938 à Angico, Sergipe.">Lampião, Maria Bonita e Corisco. Não era banditismo, era revolta do sertão sem terra, sem justiça e sem governo. 70 anos de cangaço, acabou em 1938 em Angico, Sergipe.</p><div class="rota-meta"><span data-pt-BR="⏱ 3 dias" data-en="⏱ 3 days" data-es="⏱ 3 días" data-fr="⏱ 3 jours">⏱ 3 dias</span><span data-pt-BR="🤠 Cangaço" data-en="🤠 Cangaço" data-es="🤠 Cangaço" data-fr="🤠 Cangaço">🤠 Cangaço</span><span data-pt-BR="🌵 Sertão" data-en="🌵 Sertão" data-es="🌵 Sertão" data-fr="🌵 Sertão">🌵 Sertão</span></div><div class="sep" data-pt-BR="Serra Talhada - museu do Cangaço, terra de Lampião. Angico SE - onde ele morreu." data-en="Serra Talhada - Cangaço museum, Lampião's land. Angico SE - where he died." data-es="Serra Talhada - museo del Cangaço, tierra de Lampião. Angico SE - donde murió." data-fr="Serra Talhada - musée du Cangaço, terre de Lampião. Angico SE - où il est mort.">Serra Talhada - museu do Cangaço, terra de Lampião. Angico SE - onde ele morreu.</div></div></div>
+
+<!-- COLUNA PRESTES - LUGAR DA ÉPOCA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Angelo_RS.jpg?width=1200" alt="Santo Ângelo Coluna Prestes"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Santo Ângelo • RS → todo Brasil" data-en="📍 Santo Ângelo • RS → all Brazil" data-es="📍 Santo Ângelo • RS → todo Brasil" data-fr="📍 Santo Ângelo • RS → tout le Brésil">📍 Santo Ângelo • RS → todo Brasil</i><b>1924-1927</b></div><h3 data-pt-BR="Coluna Prestes - Santo Ângelo" data-en="Prestes Column - Santo Ângelo" data-es="Columna Prestes - Santo Ângelo" data-fr="Colonne Prestes - Santo Ângelo">Coluna Prestes - Santo Ângelo</h3><p data-pt-BR="Luís Carlos Prestes e 1.500 soldados andaram 25 mil km pelo Brasil fugindo do governo. Começou em Santo Ângelo, RS, passou por 11 estados e terminou na Bolívia. Não perderam nenhuma batalha." data-en="Luís Carlos Prestes and 1,500 soldiers walked 25k km across Brazil fleeing government. Started in Santo Ângelo, RS, crossed 11 states and ended in Bolivia. Lost no battle." data-es="Luís Carlos Prestes y 1.500 soldados caminaron 25 mil km por Brasil huyendo del gobierno. Empezó en Santo Ângelo, RS, cruzó 11 estados y terminó en Bolivia. No perdieron ninguna batalla." data-fr="Luís Carlos Prestes et 1 500 soldats ont marché 25 000 km à travers le Brésil fuyant le gouvernement. Commencé à Santo Ângelo, RS, traversé 11 états et terminé en Bolivie. N'ont perdu aucune bataille.">Luís Carlos Prestes e 1.500 soldados andaram 25 mil km pelo Brasil fugindo do governo. Começou em Santo Ângelo, RS, passou por 11 estados e terminou na Bolívia. Não perderam nenhuma batalha.</p><div class="rota-meta"><span data-pt-BR="⏱ 2 dias" data-en="⏱ 2 days" data-es="⏱ 2 días" data-fr="⏱ 2 jours">⏱ 2 dias</span><span data-pt-BR="🥾 25 mil km" data-en="🥾 25k km" data-es="🥾 25 mil km" data-fr="🥾 25 000 km">🥾 25 mil km</span><span data-pt-BR="🇧🇷 República" data-en="🇧🇷 Republic" data-es="🇧🇷 República" data-fr="🇧🇷 République">🇧🇷 República</span></div><div class="sep" data-pt-BR="Lugar da época: Catedral Angelopolitana em Santo Ângelo - onde a Coluna saiu em 1924." data-en="Place of the time: Angelopolitana Cathedral in Santo Ângelo - where Column left in 1924." data-es="Lugar de la época: Catedral Angelopolitana en Santo Ângelo - donde salió la Columna en 1924." data-fr="Lieu de l'époque : Cathédrale Angelopolitana à Santo Ângelo - où la Colonne est partie en 1924.">Lugar da época: Catedral Angelopolitana em Santo Ângelo - onde a Coluna saiu em 1924.</div></div></div>
+
+<!-- QUEBRA-QUILOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Campina_Grande.jpg?width=1200" alt="Campina Grande Quebra-Quilos"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Campina Grande • PB / Feira de Santana • BA" data-en="📍 Campina Grande • PB / Feira de Santana • BA" data-es="📍 Campina Grande • PB / Feira de Santana • BA" data-fr="📍 Campina Grande • PB / Feira de Santana • BA">📍 Campina Grande • PB / Feira de Santana • BA</i><b>1874-1875</b></div><h3 data-pt-BR="Quebra-Quilos - Campina Grande" data-en="Quebra-Quilos - Campina Grande" data-es="Quebra-Quilos - Campina Grande" data-fr="Quebra-Quilos - Campina Grande">Quebra-Quilos - Campina Grande</h3><p data-pt-BR="O governo trocou litro e arroba por quilo e metro. O povo achou que era novo imposto e quebrou os pesos nas feiras. Começou em Campina Grande, PB, e espalhou por 5 estados do Nordeste." data-en="Government swapped liter and arroba for kilo and meter. People thought it was new tax and broke weights at fairs. Started in Campina Grande, PB, spread to 5 Northeast states." data-es="El gobierno cambió litro y arroba por kilo y metro. El pueblo pensó que era nuevo impuesto y rompió las pesas en las ferias. Empezó en Campina Grande, PB, y se extendió a 5 estados del Nordeste." data-fr="Le gouvernement a remplacé litre et arroba par kilo et mètre. Le peuple a pensé que c'était un nouvel impôt et a cassé les poids aux foires. Commencé à Campina Grande, PB, étendu à 5 états du Nordeste.">O governo trocou litro e arroba por quilo e metro. O povo achou que era novo imposto e quebrou os pesos nas feiras. Começou em Campina Grande, PB, e espalhou por 5 estados do Nordeste.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⚖️ Pesos Quebrados" data-en="⚖️ Broken Weights" data-es="⚖️ Pesas Rotas" data-fr="⚖️ Poids Cassés">⚖️ Pesos Quebrados</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Lugar da época: Feira Central de Campina Grande - onde quebraram os quilos em 1874." data-en="Place of the time: Central Fair of Campina Grande - where kilos were broken in 1874." data-es="Lugar de la época: Feria Central de Campina Grande - donde rompieron los kilos en 1874." data-fr="Lieu de l'époque : Foire Centrale de Campina Grande - où les kilos ont été cassés en 1874.">Lugar da época: Feira Central de Campina Grande - onde quebraram os quilos em 1874.</div></div></div>
+
+<!-- CONFEDERAÇÃO DO EQUADOR -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Recife_Pernambuco.jpg?width=1200" alt="Recife Confederação do Equador"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Recife • PE" data-en="📍 Recife • PE" data-es="📍 Recife • PE" data-fr="📍 Recife • PE">📍 Recife • PE</i><b>1824</b></div><h3 data-pt-BR="Confederação do Equador - Recife" data-en="Ecuador Confederation - Recife" data-es="Confederación del Ecuador - Recife" data-fr="Confédération de l'Équateur - Recife">Confederação do Equador - Recife</h3><p data-pt-BR="Frei Caneca e o Nordeste contra D. Pedro I. Queriam República e fim do poder do Imperador. Frei Caneca fuzilado em Recife. O Nordeste quase virou outro país." data-en="Frei Caneca and Northeast vs D. Pedro I. Wanted Republic and end of Emperor power. Frei Caneca shot in Recife. Northeast almost became another country." data-es="Frei Caneca y el Nordeste contra D. Pedro I. Querían República y fin del poder del Emperador. Frei Caneca fusilado en Recife. El Nordeste casi se vuelve otro país." data-fr="Frei Caneca et le Nordeste contre D. Pedro I. Voulaient République et fin du pouvoir de l'Empereur. Frei Caneca fusillé à Recife. Le Nordeste a failli devenir un autre pays.">Frei Caneca e o Nordeste contra D. Pedro I. Queriam República e fim do poder do Imperador. Frei Caneca fuzilado em Recife. O Nordeste quase virou outro país.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="👑 Império" data-en="👑 Empire" data-es="👑 Imperio" data-fr="👑 Empire">👑 Império</span></div><div class="sep" data-pt-BR="Lugar da época: Forte das Cinco Pontas no Recife - onde Frei Caneca foi preso e fuzilado." data-en="Place of the time: Cinco Pontas Fort in Recife - where Frei Caneca was arrested and shot." data-es="Lugar de la época: Fuerte de las Cinco Puntas en Recife - donde Frei Caneca fue preso y fusilado." data-fr="Lieu de l'époque : Fort des Cinq Pointes à Recife - où Frei Caneca a été arrêté et fusillé.">Lugar da época: Forte das Cinco Pontas no Recife - onde Frei Caneca foi preso e fuzilado.</div></div></div>
+
+<!-- REVOLTA DA ARMADA -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rio_de_Janeiro_RJ.jpg?width=1200" alt="Rio Armada"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Rio de Janeiro • RJ / Niterói • RJ" data-en="📍 Rio de Janeiro • RJ / Niterói • RJ" data-es="📍 Río de Janeiro • RJ / Niterói • RJ" data-fr="📍 Rio de Janeiro • RJ / Niterói • RJ">📍 Rio de Janeiro • RJ / Niterói • RJ</i><b>1893-1894</b></div><h3 data-pt-BR="Revolta da Armada - Rio" data-en="Armada Revolt - Rio" data-es="Revuelta de la Armada - Río" data-fr="Révolte de l'Armada - Rio">Revolta da Armada - Rio</h3><p data-pt-BR="Marinha contra Floriano Peixoto. Navios de guerra bombardearam o Rio e Niterói por 6 meses. Foi a República quase caindo nos primeiros anos." data-en="Navy vs Floriano Peixoto. Warships bombed Rio and Niterói for 6 months. Republic almost fell in first years." data-es="Marina contra Floriano Peixoto. Buques de guerra bombardearon Río y Niterói por 6 meses. La República casi cayó en los primeros años." data-fr="Marine contre Floriano Peixoto. Navires de guerre ont bombardé Rio et Niterói pendant 6 mois. La République a failli tomber dans ses premières années.">Marinha contra Floriano Peixoto. Navios de guerra bombardearam o Rio e Niterói por 6 meses. Foi a República quase caindo nos primeiros anos.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="⚓ Marinha" data-en="⚓ Navy" data-es="⚓ Marina" data-fr="⚓ Marine">⚓ Marinha</span></div><div class="sep" data-pt-BR="Lugar da época: Baía de Guanabara e Fortaleza de Santa Cruz em Niterói - de onde os navios atiravam." data-en="Place of the time: Guanabara Bay and Santa Cruz Fort in Niterói - where ships fired from." data-es="Lugar de la época: Bahía de Guanabara y Fortaleza de Santa Cruz en Niterói - desde donde disparaban los barcos." data-fr="Lieu de l'époque : Baie de Guanabara et Fort de Santa Cruz à Niterói - d'où les navires tiraient.">Lugar da época: Baía de Guanabara e Fortaleza de Santa Cruz em Niterói - de onde os navios atiravam.</div></div></div>
+
+<!-- GUERRA DOS CABANOS -->
+<div class="rota-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Recife_Pernambuco.jpg?width=1200" alt="Cabanos PE AL"><div class="rota-body"><div class="rota-top"><i data-pt-BR="📍 Zona da Mata • PE / AL" data-en="📍 Zona da Mata • PE / AL" data-es="📍 Zona da Mata • PE / AL" data-fr="📍 Zona da Mata • PE / AL">📍 Zona da Mata • PE / AL</i><b>1832-1835</b></div><h3 data-pt-BR="Guerra dos Cabanos - Mata Sul" data-en="Cabanos War - Mata Sul" data-es="Guerra de los Cabanos - Mata Sur" data-fr="Guerre des Cabanos - Mata Sul">Guerra dos Cabanos - Mata Sul</h3><p data-pt-BR="Cabanos, caboclos e pobres da Zona da Mata contra os grandes senhores de engenho. Não confundir com a Cabanagem do Pará. Durou 3 anos na mata." data-en="Cabanos, caboclos and poor of Zona da Mata vs big mill owners. Not to confuse with Pará Cabanagem. Lasted 3 years in forest." data-es="Cabanos, caboclos y pobres de la Zona da Mata contra grandes señores de ingenio. No confundir con la Cabanagem de Pará. Duró 3 años en la selva." data-fr="Cabanos, caboclos et pauvres de la Zona da Mata contre grands seigneurs de moulins. Ne pas confondre avec la Cabanagem du Pará. A duré 3 ans dans la forêt.">Cabanos, caboclos e pobres da Zona da Mata contra os grandes senhores de engenho. Não confundir com a Cabanagem do Pará. Durou 3 anos na mata.</p><div class="rota-meta"><span data-pt-BR="⏱ 1 dia" data-en="⏱ 1 day" data-es="⏱ 1 día" data-fr="⏱ 1 jour">⏱ 1 dia</span><span data-pt-BR="🌴 Mata Sul" data-en="🌴 Mata Sul" data-es="🌴 Mata Sur" data-fr="🌴 Mata Sul">🌴 Mata Sul</span></div><div class="sep" data-pt-BR="Lugar da época: Engenhos da Mata Sul de Pernambuco - onde os cabanos se escondiam." data-en="Place of the time: Mata Sul mills in Pernambuco - where cabanos hid." data-es="Lugar de la época: Ingenios de la Mata Sur de Pernambuco - donde se escondían los cabanos." data-fr="Lieu de l'époque : Moulins de la Mata Sul de Pernambuco - où les cabanos se cachaient.">Lugar da época: Engenhos da Mata Sul de Pernambuco - onde os cabanos se escondiam.</div></div></div>
+
 
 </div>
+
 
 <div class="cta-tur">
-  <h3>Quer o mapa completo com GPS offline?</h3>
-  <p>16 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística. Em 4 idiomas.</p>
-  <a href="ebook.html" class="btn-tur">Baixar roteiros no e-book →</a>
+  <h3 data-pt-BR="Quer o mapa completo com GPS offline?" data-en="Want the full map with offline GPS?" data-es="¿Quieres el mapa completo con GPS sin conexión?" data-fr="Vous voulez la carte complète avec GPS hors ligne ?">Quer o mapa completo com GPS offline?</h3>
+  <p data-pt-BR="16 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística. Em 4 idiomas." data-en="16 routes with coordinates, audio history and where to eat without falling into tourist traps. In 4 languages." data-es="16 rutas con coordenadas, historia en audio y dónde comer sin caer en trampas turísticas. En 4 idiomas." data-fr="16 itinéraires avec coordonnées, histoire audio et où manger sans tomber dans les pièges touristiques. En 4 langues.">16 roteiros com coordenadas, história em áudio e onde comer sem cair em cilada turística. Em 4 idiomas.</p>
+  <a href="loja-acervo.html" class="btn-tur" data-pt-BR="Baixar roteiros no e-book →" data-en="Download routes in the e-book →" data-es="Descargar rutas en el e-book →" data-fr="Télécharger les itinéraires dans l'e-book →">Baixar roteiros no e-book →</a>
 </div>
-
 <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
-      <div><div class="footer-logo"><span>Prisma</span> <span>Histórico</span></div><p class="footer-desc">Abordagem analítica da História do Brasil. Das minas de ouro ao turismo colonial, quebrando a decoreba com lógica cirúrgica.</p></div>
-      <div class="footer-col"><h4>Navegação</h4><a href="../index.html">Início</a><a href="sobre.html">Sobre</a><a href="artigos.html">Artigos</a><a href="quiz.html">Quiz</a></div>
-      <div class="footer-col"><h4>Produtos</h4><a href="ebook.html">📘 E-book</a><a href="loja.html">🛒 Loja</a><a href="afiliados.html">🤝 Afiliados</a></div>
-      <div><div class="footer-news-card"><h4>Receba roteiros</h4><p>Novos roteiros coloniais direto no seu e-mail.</p><input type="email" placeholder="Seu e-mail"><button>Assinar</button></div></div>
+      <div>
+        <div class="footer-logo"><span>Prisma</span> Histórico</div>
+        
+      <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
+
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="NAVEGAR" data-en="NAVIGATE" data-es="NAVEGAR" data-fr="NAVIGUER">NAVEGAR</h4>
+        <a href="../index.html" data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</a>
+        <a href="artigos.html" data-pt-BR="ARTIGOS" data-en="ARTICLES" data-es="ARTÍCULOS" data-fr="ARTICLES">ARTIGOS</a>
+        <a href="ebook.html" data-pt-BR="E-BOOK" data-en="E-BOOK" data-es="E-BOOK" data-fr="E-BOOK">E-BOOK</a>
+        <a href="quiz.html" data-pt-BR="QUIZ HISTÓRICO" data-en="HISTORY QUIZ" data-es="QUIZ HISTÓRICO" data-fr="QUIZ HISTORIQUE">QUIZ HISTÓRICO</a>
+        <a href="curiosidades.html" data-pt-BR="CURIOSIDADES" data-en="CURIOSITIES" data-es="CURIOSIDADES" data-fr="CURIOSITÉS">CURIOSIDADES</a>
+        <a href="turismo.html" data-pt-BR="TURISMO COLONIAL" data-en="COLONIAL TOURISM" data-es="TURISMO COLONIAL" data-fr="TOURISME COLONIAL">TURISMO COLONIAL</a>
+        <a href="loja.html" data-pt-BR="LOJA" data-en="SHOP" data-es="TIENDA" data-fr="BOUTIQUE">LOJA</a>
+        <a href="banca.html" data-pt-BR="BANCA" data-en="EXAM BOARD" data-es="BANCA" data-fr="BANQUE">BANCA</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-pt-BR="SUPORTE" data-en="SUPPORT" data-es="SOPORTE" data-fr="SUPPORT">SUPORTE</h4>
+        <a href="sobre.html" data-pt-BR="Sobre o Projeto" data-en="About the Project" data-es="Sobre el Proyecto" data-fr="À propos du Projet">Sobre o Projeto</a>
+        <a href="afiliados.html" style="color:var(--ouro2);font-weight:700" data-pt-BR="Afiliados 40%" data-en="Affiliates 40%" data-es="Afiliados 40%" data-fr="Affiliés 40%">Afiliados 40%</a>
+        <a href="doacao.html" data-pt-BR="Doação PIX / PayPal" data-en="Donation PIX / PayPal" data-es="Donación PIX / PayPal" data-fr="Don PIX / PayPal">Doação PIX / PayPal</a>
+        <a href="privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy" data-es="🔒 Privacidad" data-fr="🔒 Confidentialité">🔒 Privacidade</a>
+        <a href="termos.html" data-pt-BR="📄 Termos de Uso" data-en="📄 Terms of Use" data-es="📄 Términos" data-fr="📄 Conditions">📄 Termos de Uso</a>
+      </div>
+      <div class="footer-col">
+        <h4>E-BOOK</h4>
+        <div class="footer-news-card">
+          <p data-pt-BR="Dossiê completo de 250 páginas com mapas forenses, análise de documentos e eliminação de álibis. O método investigativo definitivo para gabaritar Humanas." data-en="Complete 250-page dossier with forensic maps, document analysis, and alibi elimination. The definitive investigative method to ace Humanities exams." data-es="Dossier completo de 250 páginas con mapas forenses, análisis de documentos y eliminación de coartadas. El método investigativo definitivo para dominar Humanidades." data-fr="Dossier complet de 250 pages avec cartes médico-légales, analyse de documents et élimination d'alibis. La méthode d'investigation définitive pour réussir en Sciences Humaines.">Dossiê completo de 250 páginas com mapas forenses, análise de documentos e eliminação de álibis. O método investigativo definitivo para gabaritar Humanas.</p>
+
+          
+          <a href="ebook.html" style="display:inline-flex;margin-top:14px;background:var(--ouro);color:#121212;padding:10px 18px;border-radius:20px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
+        </div>
+      </div>
     </div>
-    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada">Feito com ☕ e 4h de sono em São Paulo • 25 de novembro de 2026</span></div>
+    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico • Todos os direitos reservados</span><span id="dataLocalizada2"></span></div>
   </div>
 </footer>
 
 <script>
+function norm(l){
+  if(!l) return 'pt';
+  if(l.startsWith('pt')) return 'pt';
+  if(l.startsWith('en')) return 'en';
+  if(l.startsWith('es')) return 'es';
+  if(l.startsWith('fr')) return 'fr';
+  return 'pt';
+}
+function fullCode(l){
+  const n = norm(l);
+  return n === 'pt' ? 'pt-BR' : n;
+}
+function setLang(l){
+  const n = norm(l);
+  const full = fullCode(l);
+  localStorage.setItem('prisma_lang', full);
+  localStorage.setItem('prisma-lang', full);
+  document.documentElement.lang = full;
+  document.querySelectorAll('.lang-switch button').forEach(b=>{
+    const code = b.id.replace('btn-','');
+    b.classList.toggle('active', norm(code)===n);
+  });
+  document.querySelectorAll('[data-pt-BR], [data-en], [data-es], [data-fr]').forEach(el=>{
+    const val = el.getAttribute('data-' + full) || el.getAttribute('data-' + n) || el.getAttribute('data-pt-BR');
+    if(val) el.innerHTML = val;
+  });
+}
 const nav=document.getElementById('prismaNav');
 const btnMenu=document.getElementById('btnMenu');
-btnMenu.addEventListener('click',(e)=>{e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
-document.addEventListener('click',(e)=>{if(nav.classList.contains('menu-aberto')&&!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow=''}});
-function setLang(l){localStorage.setItem('prisma_lang',l);document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));}
-document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-setLang(localStorage.getItem('prisma_lang')||'pt');
+btnMenu.addEventListener('click',(e)=>{e.stopPropagation();nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';});
+document.addEventListener('click',(e)=>{if(nav.classList.contains('menu-aberto')&&!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow='';}});
+document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>setLang(b.id.replace('btn-',''))));
+setLang(localStorage.getItem('prisma_lang')||localStorage.getItem('prisma-lang')||'pt-BR');
+try{ document.getElementById('anoAtual').textContent = new Date().getFullYear(); }catch(e){}
+try{ document.getElementById('dataLocalizada2').textContent = new Date().toLocaleDateString(fullCode(localStorage.getItem('prisma_lang')||'pt-BR'),{dateStyle:'long'}); }catch(e){}
 </script>
 </body>
 </html>
