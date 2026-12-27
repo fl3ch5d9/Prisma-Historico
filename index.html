@@ -6,10 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-
-<title>• 
-	• Prisma Histórico | História do Brasil e Realidade Brasileira
-</title>
+<title>Prisma Histórico | História do Brasil e Realidade Brasileira</title>
 <meta name="description" content="O que mais cai no CNU e concursos: Colônia, Império, República e Realidade Brasileira (1930-2026) para Cesgranrio, Cebraspe, FGV e FCC.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Prisma Histórico">
@@ -17,7 +14,7 @@
 <link rel="canonical" href="https://www.prismahistorico.com.br/">
 <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
 
-<!-- Fontes e Ícones (Cinzel para títulos clássicos, Inter para leitura limpa) -->
+<!-- Fontes e Ícones (Cinzel, Inter e Courier Prime para carimbos de Watson) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://googleapis.com" rel="stylesheet">
@@ -46,6 +43,8 @@
     --borda: rgba(238, 188, 108, .12);
     --preto: #121212;
     --preto2: #1A1A1A;
+    --sangue: #8B1E1E;
+
   }
 
   body {
@@ -845,6 +844,161 @@
       gap: 28px;
     }
   }
+
+  /*detetive modo watson*/
+  /* =========================================================
+   ESTILOS DR. WATSON & NOIR (FRANK MILLER)
+   ========================================================= */
+
+.carimbo-caso {
+  display: inline-block;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #e05252;
+  background: rgba(139, 30, 30, 0.18);
+  border: 1px solid var(--sangue);
+  padding: 3px 10px;
+  transform: rotate(-1.5deg);
+  margin-bottom: 10px;
+}
+
+.tarja-watson {
+  background-color: var(--preto);
+  color: transparent;
+  border: 1px dashed var(--ouro);
+  padding: 2px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+}
+.tarja-watson::before {
+  content: "🔍 [PASSAR A LUPA]";
+  color: var(--ouro);
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+.tarja-watson.revelada {
+  background-color: rgba(238, 188, 108, 0.12);
+  color: var(--ouro);
+  border-style: solid;
+  cursor: default;
+}
+.tarja-watson.revelada::before {
+  content: none;
+}
+
+.btn-evidencia {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--preto);
+  border: 1px solid var(--ouro);
+  color: var(--ouro);
+  padding: 9px 16px;
+  border-radius: 4px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: all 0.25s ease;
+}
+.btn-evidencia:hover {
+  background: rgba(238, 188, 108, 0.15);
+  box-shadow: 0 0 12px rgba(238, 188, 108, 0.25);
+}
+.btn-evidencia.coletada {
+  background: var(--ouro);
+  color: var(--preto);
+  cursor: default;
+}
+
+.maleta-watson {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 280px;
+  background: var(--preto2);
+  border: 1px solid var(--ouro);
+  border-left: 4px solid var(--sangue);
+  border-radius: 6px;
+  color: var(--creme);
+  z-index: 9999;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.9);
+}
+.maleta-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.82rem;
+  font-weight: bold;
+  color: var(--ouro);
+  background: var(--preto);
+  border-radius: 4px 4px 0 0;
+}
+.maleta-badge {
+  background: var(--sangue);
+  color: var(--creme);
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 0.78rem;
+}
+.maleta-corpo {
+  padding: 14px;
+  border-top: 1px solid var(--borda);
+  font-size: 0.82rem;
+}
+.maleta-corpo.oculto {
+  display: none;
+}
+.maleta-dica {
+  color: var(--sepia);
+  font-size: 0.78rem;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+#lista-pistas-watson {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+#lista-pistas-watson li {
+  padding: 5px 0;
+  border-bottom: 1px solid var(--borda);
+  color: var(--creme);
+  font-size: 0.8rem;
+}
+#lista-pistas-watson li.vazio {
+  color: var(--sepia);
+  opacity: 0.6;
+  font-style: italic;
+  border: none;
+}
+.btn-reset-watson {
+  background: transparent;
+  border: 1px solid var(--borda);
+  color: var(--sepia);
+  padding: 4px 8px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.btn-reset-watson:hover {
+  border-color: var(--sangue);
+  color: #e05252;
+}
+
 </style>
 
 <style>
@@ -929,112 +1083,6 @@
 
 </style>
 
-
-</head>
-<body>
-  <nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo">
-    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
-  </div>
-
-  <div style="display:flex;align-items:center;gap:12px">
-    <div class="lang-switch">
-      <button id="btn-pt-BR" class="active">PT</button>
-      <button id="btn-en">EN</button>
-      <button id="btn-es">ES</button>
-      <button id="btn-fr">FR</button>
-    </div>
-    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
-  <ul class="prisma-menu-links">
-    <li>
-      <a href="/index.html">
-        <span class="material-icons">home</span>
-        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/sobre.html">
-        <span class="material-icons">badge</span>
-        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/artigos.html">
-        <span class="material-icons">folder_special</span>
-        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/colonia_imperio.html">
-        <span class="material-icons">history_edu</span>
-        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
-      </a>
-    </li>
-
-    
-
-    <li>
-      <a href="/artigos/curiosidades.html">
-        <span class="material-icons">search</span>
-        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/quiz.html">
-        <span class="material-icons">psychology</span>
-        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/turismo.html">
-        <span class="material-icons">explore</span>
-        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
-      </a>
-    </li>
-
-  
-
-    <li>
-      <a href="/artigos/loja-acervo.html">
-        <span class="material-icons">inventory_2</span>
-        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/afiliados.html">
-        <span class="material-icons">handshake</span>
-        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/doacao.html">
-        <span class="material-icons">volunteer_activism</span>
-        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
-      </a>
-    </li>
-  </ul>
-</nav>
-
-
-<!-- =====================================================================
-     PRISMA HISTÓRICO — BANNER DE VENDAS & NOTA DE CAMPO (MÉTODO DR. WATSON)
-     Paleta: --ouro: #eebc6c | --creme: #F5F5F0 | --sepia: #d8c9a8
-     ===================================================================== -->
-
-<!-- =====================================================================
-     PRISMA HISTÓRICO — SEÇÃO DE AUTORIDADE (METODOLOGIA DR. WATSON)
-     ===================================================================== -->
 
 <style>
   .ph-manifesto {
@@ -1170,17 +1218,131 @@
     }
   }
 </style>
+<style>
+  #prismaFooter {
+    display: block !important;
+    width: 100% !important;
+    clear: both !important;
+    flex-basis: 100% !important;
+    position: relative !important;
+    margin-top: 60px !important;
+  }
+</style>
 
+</head>
+<body>
+  <nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo">
+    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
+  </div>
+
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-switch">
+      <button id="btn-pt-BR" class="active">PT</button>
+      <button id="btn-en">EN</button>
+      <button id="btn-es">ES</button>
+      <button id="btn-fr">FR</button>
+    </div>
+    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <ul class="prisma-menu-links">
+    <li>
+      <a href="/index.html">
+        <span class="material-icons">home</span>
+        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/sobre.html">
+        <span class="material-icons">badge</span>
+        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/artigos.html">
+        <span class="material-icons">folder_special</span>
+        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/colonia_imperio.html">
+        <span class="material-icons">history_edu</span>
+        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
+      </a>
+    </li>
+
+    
+
+    <li>
+      <a href="/artigos/curiosidades.html">
+        <span class="material-icons">search</span>
+        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/quiz.html">
+        <span class="material-icons">psychology</span>
+        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/turismo.html">
+        <span class="material-icons">explore</span>
+        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
+      </a>
+    </li>
+
+  
+
+    <li>
+      <a href="/artigos/loja-acervo.html">
+        <span class="material-icons">inventory_2</span>
+        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/afiliados.html">
+        <span class="material-icons">handshake</span>
+        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="/artigos/doacao.html">
+        <span class="material-icons">volunteer_activism</span>
+        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+
+<!-- =====================================================================
+     PRISMA HISTÓRICO — BANNER DE VENDAS & NOTA DE CAMPO (MÉTODO DR. WATSON)
+     Paleta: --ouro: #eebc6c | --creme: #F5F5F0 | --sepia: #d8c9a8
+     ===================================================================== -->
+
+<!-- =====================================================================
+     PRISMA HISTÓRICO — SEÇÃO DE AUTORIDADE (METODOLOGIA DR. WATSON)
+     ===================================================================== -->
 <section class="ph-manifesto">
   <div class="ph-manifesto-top">
     <span class="ph-manifesto-kicker">METODOLOGIA DR. WATSON • ABORDAGEM EXCLUSIVA</span>
     <h1 class="ph-manifesto-headline">
       O primeiro material a aplicar a <strong>lógica de investigação forense</strong> aos editais de História do Brasil.
     </h1>
-        <p class="ph-manifesto-desc">
+    <p class="ph-manifesto-desc">
       Desenvolvida para quem precisa de resultado objetivo em provas de alto nível, nossa metodologia substitui a leitura passiva pela análise rigorosa de evidências. Você aprende a dissecar o enunciado, cruzar documentos históricos e eliminar alternativas falsas por lógica dedutiva — sem depender de decoreba.
     </p>
-
   </div>
 
   <div class="ph-forensic-steps">
@@ -1246,7 +1408,7 @@
         </li>
         <li>
           <span class="ph-icon-check">✦</span>
-          <span><strong>Laudo Médico-Forense:</strong> Análise comentada de leis, tratados e gráficos econômicos oficiais.</span>
+          <span><strong>Autópsia Documental:</strong> Análise comentada de leis, tratados e gráficos econômicos oficiais.</span>
         </li>
       </ul>
     </div>
@@ -1255,7 +1417,7 @@
     <div class="ph-offer-card">
       <div class="ph-offer-tag">EDIÇÃO COMPLETA • PDF</div>
       <div class="ph-offer-book">Dossiê Prisma Histórico</div>
-      <div class="ph-offer-specs">250 Páginas Premium • Acesso Imediato + Cronograma</div>
+      <div class="ph-offer-specs">236 Páginas Premium • Acesso Imediato + Cronograma</div>
 
       <div class="ph-price-box">
         <span class="ph-price-label">Investimento Único</span>
@@ -1275,9 +1437,21 @@
   </div>
 </section>
 
+<!-- PISTA OCULTA #01 • INDEX (ALINHADA AO LAYOUT) -->
+<div style="max-width: 1140px; margin: 28px auto; padding: 0 20px;">
+  <div style="padding: 22px 24px; background: var(--preto2); border: 1px solid var(--borda); border-left: 4px solid var(--sangue); border-radius: 6px; box-shadow: 0 10px 25px rgba(0,0,0,0.6);">
+    <span class="carimbo-caso">ARQUIVO SIGILOSO • PISTA #01</span>
+    
+    <p style="color: var(--creme); font-size: 0.95rem; line-height: 1.65; margin: 8px 0 14px 0;">
+      <strong>O álibi do acaso em 1500:</strong> A versão oficial fala em desvio de rota por calmarias, mas o navegador Duarte Pacheco Pereira já havia relatado terras a oeste em 1498 no manuscrito 
+      <span class="tarja-watson">Esmeraldo de Situ Orbis (mantido sob segredo de Estado por Portugal)</span>.
+    </p>
 
-
-
+    <button type="button" class="btn-evidencia" data-id="pista-01" data-titulo="Pista #01: O Segredo de 1498">
+      🔍 Coletar Evidência #01
+    </button>
+  </div>
+</div>
 
 
 
@@ -1305,19 +1479,19 @@
       </h2>
 
       <div style="font-size:15px; line-height:1.9; font-weight:200; color:var(--creme); opacity:.7;">
-       <p data-pt-BR="O leitor que encontra prazer no estudo da História do Brasil larga na frente. Longe de ser apenas uma matéria isolada, ela funciona como o alicerce para compreender a formação do país. Sob as lentes das principais bancas, compreender os períodos Colonial, Imperial e a Primeira República não é mera decoreba, mas a base indispensável para entender a engenharia do Estado brasileiro."
-   data-en="Readers who find pleasure in studying Brazilian History get a head start. Far from being just an isolated subject, it serves as the foundation for understanding the formation of the country. Through the lens of the main exam boards, understanding the Colonial, Imperial, and First Republic periods is not mere rote learning, but the indispensable basis for understanding the mechanics of the Brazilian State."
-   data-es="El lector que encuentra placer en el estudio de la Historia de Brasil toma la delantera. Lejos de ser solo una materia aislada, funciona como el pilar para comprender la formación del país. Bajo la mirada de los principales tribunales, comprender los períodos Colonial, Imperial y la Primera República no es simple memorización, sino la base indispensable para entender la ingeniería del Estado brasileño."
-   data-fr="Le lecteur qui trouve du plaisir dans l'étude de l'Histoire du Brésil prend une longueur d'avance. Loin d'être une simple matière isolée, elle sert de fondement pour comprendre la formation du pays. Sous le prisme des principaux jurys, comprendre les périodes Coloniale, Impériale et la Première République n'est pas du simple par cœur, mais la base indispensable pour comprendre l'ingénierie de l'État brésilien.">
-   O leitor que encontra prazer no estudo da História do Brasil larga na frente. Longe de ser apenas uma matéria isolada, ela funciona como o alicerce para compreender a formação do país. Sob as lentes das principais bancas, compreender os períodos Colonial, Imperial e a Primeira República não é mera decoreba, mas a base indispensável para entender a engenharia do Estado brasileiro.
-</p>
+        <p data-pt-BR="O leitor que encontra prazer no estudo da História do Brasil larga na frente. Longe de ser apenas uma matéria isolada, ela funciona como o alicerce para compreender a formação do país. Sob as lentes das principais bancas, compreender os períodos Colonial, Imperial e a Primeira República não é mera decoreba, mas a base indispensável para entender a engenharia do Estado brasileiro."
+           data-en="Readers who find pleasure in studying Brazilian History get a head start. Far from being just an isolated subject, it serves as the foundation for understanding the formation of the country. Through the lens of the main exam boards, understanding the Colonial, Imperial, and First Republic periods is not mere rote learning, but the indispensable basis for understanding the mechanics of the Brazilian State."
+           data-es="El lector que encuentra placer en el estudio de la Historia de Brasil toma la delantera. Lejos de ser solo una materia aislada, funciona como el pilar para comprender la formación del país. Bajo la mirada de los principales tribunales, comprender los períodos Colonial, Imperial y la Primera República no es simple memorización, sino la base indispensable para entender la ingeniería del Estado brasileño."
+           data-fr="Le lecteur qui trouve du plaisir dans l'étude de l'Histoire du Brésil prend une longueur d'avance. Loin d'être une simple matière isolée, elle sert de fondement pour comprendre la formation du pays. Sous le prisme des principaux jurys, comprendre les périodes Coloniale, Impériale et la Première République n'est pas du simple par cœur, mais la base indispensable pour comprendre l'ingénierie de l'État brésilien.">
+          O leitor que encontra prazer no estudo da História do Brasil larga na frente. Longe de ser apenas uma matéria isolada, ela funciona como o alicerce para compreender a formação do país. Sob as lentes das principais bancas, compreender os períodos Colonial, Imperial e a Primeira República não é mera decoreba, mas a base indispensável para entender a engenharia do Estado brasileiro.
+        </p>
 
         <p style="margin-top:18px;"
            data-pt-BR="O que mais cai: Colônia - economia do ouro e interiorização; Império - formação do Estado e Leis Abolicionistas; Primeira República - coronelismo, voto de cabresto e industrialização. Cebraspe para professor cobra como ensinar isso com BNCC. FGV e FCC cobram letra de lei e interpretação de documento histórico."
            data-en="What most appears: Colony - gold economy and interiorization; Empire - State formation and Abolitionist Laws; First Republic - coronelism, rigged voting and industrialization. Cebraspe for teachers asks how to teach this with BNCC. FGV and FCC ask law and historical document interpretation."
            data-es="Lo que más cae: Colonia - economía del oro; Imperio - formación del Estado y Leyes Abolicionistas; Primera República - coronelismo y voto cautivo. Cebraspe para profesor cobra BNCC. FGV y FCC cobran ley."
            data-fr="Ce qui tombe le plus: Colonie - économie de l'or; Empire - formation de l'État et Lois Abolitionnistes; Première République - coronélisme et vote sous contrôle. Cebraspe pour professeur demande BNCC.">
-           O que mais cai: Colônia - economia do ouro e interiorização; Império - formação do Estado e Leis Abolicionistas; Primeira República - coronelismo, voto de cabresto e industrialização. Cebraspe para professor cobra como ensinar isso com BNCC. FGV e FCC cobram letra de lei e interpretação de documento histórico.
+          O que mais cai: Colônia - economia do ouro e interiorização; Império - formação do Estado e Leis Abolicionistas; Primeira República - coronelismo, voto de cabresto e industrialização. Cebraspe para professor cobra como ensinar isso com BNCC. FGV e FCC cobram letra de lei e interpretação de documento histórico.
         </p>
       </div>
 
@@ -1330,6 +1504,25 @@
           <div><span style="color:var(--ouro); opacity:.6;">FGV, FCC, VUNESP:</span> Crise do Império e República Oligárquica</div>
         </div>
       </div>
+
+      <!-- PISTA OCULTA #02 • IMPÉRIO & BANCAS -->
+      <div style="margin-top:22px; border:1px solid var(--borda); border-left:3px solid var(--sangue); border-radius:12px; padding:18px; background:var(--preto);">
+        <span class="carimbo-caso">ARQUIVO SIGILOSO • PISTA #02</span>
+        <p style="font-size:13.5px; line-height:1.7; color:var(--creme); margin:6px 0 12px 0;"
+           data-pt-BR="Armadilha de prova sobre Abolição: A primeira lei a proibir o tráfico negreiro no Brasil não foi a Eusébio de Queirós (1850), mas sim a"
+           data-en="Exam trap on Abolition: The first law banning the slave trade in Brazil was not Eusébio de Queirós (1850), but the"
+           data-es="Trampa de examen sobre Abolición: La primera ley en prohibir la trata de esclavos en Brasil no fue Eusébio de Queirós (1850), sino la"
+           data-fr="Piège d'examen sur l'Abolition : La première loi interdisant la traite négrière au Brésil ne fut pas Eusébio de Queirós (1850), mais la">
+          Armadilha de prova sobre Abolição: A primeira lei a proibir o tráfico negreiro no Brasil não foi a Eusébio de Queirós (1850), mas sim a
+        </p>
+        <div style="margin-bottom:12px;">
+          <span class="tarja-watson">Lei Feijó de 07/11/1831 — apelidada de "Lei para Inglês Ver" por não ser fiscalizada</span>
+        </div>
+        <button type="button" class="btn-evidencia" data-id="pista-02" data-titulo="Pista #02: A Lei para Inglês Ver (1831)">
+          🔍 Coletar Evidência #02
+        </button>
+      </div>
+
     </div>
 
     <div style="flex:0.85; min-width:320px; display:flex; flex-direction:column; gap:12px;">
@@ -1405,7 +1598,7 @@
            data-pt-BR="Era Vargas (1930-45): criação do IBGE, CLT, industrialização e Estado Novo. Ditadura Militar (1964-85): milagre econômico, inflação e endividamento. Redemocratização: Constituição de 88, Plano Real, Bolsa Família e Novo Arcabouço Fiscal. Para quem estuda com dados, aqui cai estatística do IBGE, IDH, PIB e gráficos do IPEA."
            data-en="Vargas Era (1930-45): creation of IBGE, CLT, industrialization. Military Dictatorship (1964-85): economic miracle, inflation. Redemocratization: 1988 Constitution, Real Plan, Bolsa Família. For data study, IBGE statistics, HDI, GDP and IPEA charts appear."
            data-es="Era Vargas: creación del IBGE, CLT. Dictadura: milagro económico. Redemocratización: Constitución del 88, Plan Real. Para datos, cae estadística del IBGE, IDH, PIB."
-           data-fr="Ère Vargas: création de l'IBGE, CLT. Dictature Militaire: miracle économique. Redémocratisation: Constitution de 88, Plan Real. Pour les données, statistiques IBGE, IDH, PIB.">
+           data-fr="Ère Vargas: création de l'IBGE, CLT. Dictature Militaire: miracle économique. Redemocratisation: Constitution de 88, Plan Real. Pour les données, statistiques IBGE, IDH, PIB.">
            Era Vargas (1930-45): criação do IBGE, CLT, industrialização e Estado Novo. Ditadura Militar (1964-85): milagre econômico, inflação e endividamento. Redemocratização: Constituição de 88, Plano Real, Bolsa Família e Novo Arcabouço Fiscal. Para quem estuda com dados, aqui cai estatística do IBGE, IDH, PIB e gráficos do IPEA.
         </p>
         <p style="margin-top:18px; padding-left:16px; border-left:2px solid var(--ouro); font-style:italic; opacity:.6;"
@@ -1421,6 +1614,24 @@
         <span style="font-size:10px; letter-spacing:.18em; background:rgba(212,184,122,.15); border:1px solid var(--borda); color:var(--ouro); padding:8px 16px; border-radius:100px;">IBGE</span>
         <span style="font-size:10px; letter-spacing:.18em; background:rgba(212,184,122,.15); border:1px solid var(--borda); color:var(--ouro); padding:8px 16px; border-radius:100px;">IPEA</span>
         <span style="font-size:10px; letter-spacing:.18em; background:rgba(212,184,122,.15); border:1px solid var(--borda); color:var(--ouro); padding:8px 16px; border-radius:100px;">HISTÓRIA DO BRASIL</span>
+      </div>
+
+      <!-- PISTA OCULTA #03 • ERA VARGAS / DOCUMENTO FORJADO -->
+      <div style="margin-top:24px; border:1px solid var(--borda); border-left:3px solid var(--sangue); border-radius:12px; padding:18px; background:var(--preto);">
+        <span class="carimbo-caso">ARQUIVO SIGILOSO • PISTA #03</span>
+        <p style="font-size:13.5px; line-height:1.7; color:var(--creme); margin:6px 0 12px 0;"
+           data-pt-BR="Autópsia do Golpe de 1937: O documento usado por Getúlio Vargas na rádio Hora do Brasil para fechar o Congresso e cancelar as eleições foi o"
+           data-en="Autopsy of the 1937 Coup: The document used by Getúlio Vargas on Hora do Brasil radio to close Congress and cancel elections was the"
+           data-es="Autopsia del Golpe de 1937: El documento usado por Getúlio Vargas en la radio Hora do Brasil para cerrar el Congreso fue el"
+           data-fr="Autopsie du Coup de 1937 : Le document utilisé par Getúlio Vargas à la radio Hora do Brasil pour fermer le Congrès fut le">
+          Autópsia do Golpe de 1937: O documento usado por Getúlio Vargas na rádio Hora do Brasil para fechar o Congresso e cancelar as eleições foi o
+        </p>
+        <div style="margin-bottom:12px;">
+          <span class="tarja-watson">Plano Cohen — farsa redigida pelo capitão integralista Olímpio Mourão Filho</span>
+        </div>
+        <button type="button" class="btn-evidencia" data-id="pista-03" data-titulo="Pista #03: A Farsa do Plano Cohen (1937)">
+          🔍 Coletar Evidência #03
+        </button>
       </div>
 
     </div>
@@ -1483,6 +1694,24 @@
         </div>
       </div>
 
+      <!-- PISTA OCULTA #04 • CONSTITUIÇÃO DE 1824 -->
+      <div style="margin-top:22px; border:1px solid var(--borda); border-left:3px solid var(--sangue); border-radius:12px; padding:18px; background:var(--preto);">
+        <span class="carimbo-caso">ARQUIVO SIGILOSO • PISTA #04</span>
+        <p style="font-size:13.5px; line-height:1.7; color:var(--creme); margin:6px 0 12px 0;"
+           data-pt-BR="Perícia Constitucional (1824): D. Pedro I dissolveu a Assembleia Constituinte na 'Noite da Agonia' e outorgou uma Carta inspirada no pensador Benjamin Constant, criando o quarto poder exclusivo do Imperador:"
+           data-en="Constitutional Forensics (1824): D. Pedro I dissolved the Constituent Assembly on the 'Night of Agony' and granted a Charter inspired by Benjamin Constant, creating the Emperor's exclusive fourth power:"
+           data-es="Pericia Constitucional (1824): D. Pedro I disolvió la Asamblea Constituyente en la 'Noche de la Agonía' y otorgó una Carta inspirada en Benjamin Constant, creando el cuarto poder:"
+           data-fr="Expertise Constitutionnelle (1824) : D. Pedro I a dissous l'Assemblée Constituante lors de la 'Nuit de l'Agonie' et octroyé une Charte créant le quatrième pouvoir de l'Empereur :">
+          Perícia Constitucional (1824): D. Pedro I dissolveu a Assembleia Constituinte na 'Noite da Agonia' e outorgou uma Carta inspirada no pensador Benjamin Constant, criando o quarto poder exclusivo do Imperador:
+        </p>
+        <div style="margin-bottom:12px;">
+          <span class="tarja-watson">Poder Moderador (Art. 98 — "chave de toda a organização política", irresponsável juridicamente)</span>
+        </div>
+        <button type="button" class="btn-evidencia" data-id="pista-04" data-titulo="Pista #04: O Quarto Poder de 1824">
+          🔍 Coletar Evidência #04
+        </button>
+      </div>
+
     </div>
 
     <!-- Coluna da Direita: Imagem e Legenda -->
@@ -1491,17 +1720,16 @@
         <img src="img/Cronograma_Historia_Brasil.png" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Cronograma de História do Brasil: Pré-Colônia, Colônia, Império e República">
       </div>
       <p style="font-size:9px; color:var(--sepia); text-align:right; font-weight:200; letter-spacing:.18em; opacity:.4;"
-         data-pt-BR="FIG. 02 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL"
-         data-en="FIG. 02 — SCHEDULE • BRAZILIAN TIMELINE"
-         data-es="FIG. 02 — CRONOGRAMA • LÍNEA DE TIEMPO DE BRASIL"
-         data-fr="FIG. 02 — CALENDRIER • CHRONOLOGIE DU BRÉSIL">
-         FIG. 02 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL
+         data-pt-BR="FIG. 03 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL"
+         data-en="FIG. 03 — SCHEDULE • BRAZILIAN TIMELINE"
+         data-es="FIG. 03 — CRONOGRAMA • LÍNEA DE TIEMPO DE BRASIL"
+         data-fr="FIG. 03 — CALENDRIER • CHRONOLOGIE DU BRÉSIL">
+         FIG. 03 — CRONOGRAMA • LINHA DO TEMPO DO BRASIL
       </p>
     </div>
 
   </div>
 </section>
-
 
 <!-- SEMANA 01 • CRONOGRAMA INVESTIGATIVO (No padrão exato do seu .lab) -->
 <div class="war">
@@ -1726,6 +1954,24 @@
     <h3 data-pt-BR="Sexta: Mapa Mental • Domingo: Eliminação do Impossível" data-en="Friday: Mind Map • Sunday: Eliminating the Impossible" data-es="Viernes: Mapa Mental • Domingo: Eliminar lo Imposible" data-fr="Vendredi : Carte Mentale • Dimanche : Éliminer l'Impossible">Sexta: Mapa Mental • Domingo: Eliminação do Impossível</h3>
     <p data-pt-BR="Sexta/Sábado: reconstrua a linha da semana em folha em branco ligando pista e consequência. Domingo: resolva 15 questões eliminando o impossível. Watson: caso encerrado." data-en="Friday/Saturday: rebuild the week's timeline on a blank sheet linking clue and consequence. Sunday: solve 15 questions eliminating the impossible. Watson: case closed." data-es="Viernes/Sábado: reconstruye la línea de la semana en blanco uniendo pista y consecuencia. Domingo: resuelve 15 preguntas eliminando lo imposible. Watson: caso cerrado." data-fr="Vendredi/Samedi : reconstruisez la ligne de la semaine sur feuille blanche. Dimanche : résolvez 15 questions en éliminant l'impossible. Watson : affaire classée.">Sexta/Sábado: reconstrua a linha da semana em folha em branco ligando pista e consequência. Domingo: resolva 15 questões eliminando o impossível. Watson: caso encerrado.</p>
   </section>
+
+  <!-- PISTA OCULTA #05 • REDEMOCRATIZAÇÃO & CARTA DE 1988 -->
+  <div style="margin-top:20px; border:1px solid var(--borda); border-left:3px solid var(--sangue); border-radius:12px; padding:18px; background:var(--preto);">
+    <span class="carimbo-caso">ARQUIVO SIGILOSO • PISTA #05</span>
+    <p style="font-size:13.5px; line-height:1.7; color:var(--creme); margin:6px 0 12px 0;"
+       data-pt-BR="Laudo Final da Nova República: A Constituição de 1988 foi promulgada em 05/10/1988 sob a presidência de Ulysses Guimarães, rompendo com a Carta autoritária de 1967 ao instituir o voto facultativo aos 16 anos e o"
+       data-en="Final Report of the New Republic: The 1988 Constitution was enacted on Oct 5, 1988 under Ulysses Guimarães, breaking with the 1967 Charter by establishing optional voting at age 16 and"
+       data-es="Informe Final de la Nueva República: La Constitución de 1988 fue promulgada el 05/10/1988 bajo Ulysses Guimarães, instituyendo el voto facultativo a los 16 años y el"
+       data-fr="Rapport Final de la Nouvelle République : La Constitution de 1988 a été promulguée le 05/10/1988 sous Ulysses Guimarães, instituant le vote facultatif à 16 ans et le">
+      Laudo Final da Nova República: A Constituição de 1988 foi promulgada em 05/10/1988 sob a presidência de Ulysses Guimarães, rompendo com a Carta autoritária de 1967 ao instituir o voto facultativo aos 16 anos e o
+    </p>
+    <div style="margin-bottom:12px;">
+      <span class="tarja-watson">Sistema Único de Saúde (SUS — Art. 196: saúde como direito de todos e dever do Estado)</span>
+    </div>
+    <button type="button" class="btn-evidencia" data-id="pista-05" data-titulo="Pista #05: A Carta Cidadã de 1988">
+      🔍 Coletar Evidência #05
+    </button>
+  </div>
 </section>
 
 <aside class="ph-field-note">
@@ -1734,79 +1980,60 @@
     <span class="ph-field-note-banca">ALVO: FGV / CESGRANRIO</span>
   </div>
   <p>
-    Ao cobrar as Grandes Navegações de 1500, as bancas costumam inserir um <strong>anacronismo clássico</strong>: afirmar que os portugueses já calculavam a <em>longitude</em> com precisão usando cronômetros marítimos. Falso — o astrolábio e o quadrante mediam apenas a <strong>latitude</strong> pela altura dos astros.
+    Ao cobrar a <strong>Era Vargas (1930–1945)</strong>, as bancas costumam plantar um distrator clássico: afirmar que Getúlio Vargas criou o <em>salário mínimo</em> e a <em>CLT</em> apenas após o fim da Segunda Guerra Mundial. Falso — o salário mínimo foi instituído em <strong>1940</strong> e a CLT em <strong>1943</strong>, ainda em plena ditadura do Estado Novo.
   </p>
   <a href="#dossie-watson" class="ph-field-note-link">
-    Explorar o Dossiê Completo: 🔍 mapas mentais, infográficos e análises visuais  →
+    Explorar o Dossiê Completo: 🔍 mapas mentais, infográficos e análises visuais →
   </a>
 </aside>
 
-
 </main>
-
-<!-- =====================================================================
-     COMPONENTE 2: ISCA CONTEXTUAL PARA DENTRO DOS ARTIGOS DO SITE
-     ===================================================================== -->
+</div>
 
 
-
-
-    </div>
-  </div>
-</section>
-
-<style>
-  #prismaFooter {
-    display: block !important;
-    width: 100% !important;
-    clear: both !important;
-    flex-basis: 100% !important;
-    position: relative !important;
-    margin-top: 60px !important;
-  }
-</style>
 <footer id="prismaFooter">
-
-
-  <footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
         <p class="footer-desc" data-pt-BR="Abordagem investigativa da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba das bancas com lógica cirúrgica." data-en="Investigative approach to Brazilian History. From Colony to modern Brazilian Reality, breaking exam memorization with surgical logic." data-es="Enfoque investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Approche d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Abordagem investigativa da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba das bancas com lógica cirúrgica.</p>
-
       </div>
+
       <div class="footer-col">
         <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
-        <a href="../index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
+        <a href="/index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
         <a href="/artigos/sobre.html" data-pt-BR="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
         <a href="/artigos/artigos.html" data-pt-BR="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
         <a href="/artigos/curiosidades.html" data-pt-BR="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
         <a href="/artigos/quiz.html">Quiz</a>
       </div>
+
       <div class="footer-col">
         <h4 data-pt-BR="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
         <a href="/artigos/ebook.html">📘 E-book</a>
-        <a href="/artigos/loja.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
-        <a href="/artigos/afiliados.html" data-pt-BR="🤝 Afiliados 40%" data-en="🤝 Affiliates 40%">🤝 Afiliados 40%</a>
-        <a href="/artigos/doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation">💰 Doação</a>
-        <a href="/artigos/privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy">🔒 Privacidade</a>
-        <a href="/artigos/termos.html" data-pt-BR="📄 Termos" data-en="📄 Terms">📄 Termos</a>
+        <a href="/artigos/loja-acervo.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
+        <a href="/artigos/afiliados.html" data-pt-BR="🤝 Afiliados 40%" data-en="🤝 Affiliates 40%" data-es="🤝 Afiliados 40%" data-fr="🤝 Partenaires 40%">🤝 Afiliados 40%</a>
+        <a href="/artigos/doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation" data-es="💰 Donación" data-fr="💰 Donation">💰 Doação</a>
+        <a href="/artigos/privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy" data-es="🔒 Privacidad" data-fr="🔒 Confidentialité">🔒 Privacidade</a>
+        <a href="/artigos/termos.html" data-pt-BR="📄 Termos" data-en="📄 Terms" data-es="📄 Términos" data-fr="📄 Conditions">📄 Termos</a>
       </div>
+
       <div class="footer-col">
         <h4 data-pt-BR="Comprar Agora" data-en="Buy Now" data-es="Comprar Ahora" data-fr="Acheter Maintenant">Comprar Agora</h4>
         <div class="footer-news-card">
-          <p data-pt-BR=" 250 páginas premium com mapas mentais exclusivos. Acesso imediato." data-en="250 premium pages with exclusive mind maps. Instant access." data-es="250 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="250 pages premium avec cartes exclusives. Accès immédiat.">250 páginas premium com mapas mentais exclusivos. Acesso imediato.</p>
-          <a href="/artigos/ebook.html" class="footer-buy-btn" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;width:100%;margin-top:10px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
+          <p data-pt-BR="236 páginas premium com mapas mentais exclusivos. Acesso imediato." data-en="236 premium pages with exclusive mind maps. Instant access." data-es="236 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="236 pages premium avec cartes exclusives. Accès immédiat.">236 páginas premium com mapas mentais exclusivos. Acesso imediatо.</p>
+          <a href="/artigos/ebook.html" class="footer-buy-btn" style="background:var(--ouro);color:var(--preto);padding:12px 18px;border-radius:30px;font-family:'Cinzel',serif;font-size:10px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;width:100%;margin-top:10px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
         </div>
       </div>
     </div>
-    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada"></span></div>
+    <div class="footer-bottom">
+      <span>© <span id="anoAtual">2026</span> Prisma Histórico</span>
+      <span id="dataLocalizada"></span>
+    </div>
   </div>
 </footer>
 
-
-  <button class="btn-topo" id="btnTopo"><span class="material-icons">arrow_upward</span></button>
+<button class="btn-topo" id="btnTopo"><span class="material-icons">arrow_upward</span></button>
 
 <script>
     function aplicarTraducao(l){
@@ -1855,6 +2082,93 @@
   });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const TOTAL_EVIDENCIAS = 6;
+  const CHAVE_STORAGE = "prisma_historico_dossie";
+
+  function obterPistas() {
+    const dados = localStorage.getItem(CHAVE_STORAGE);
+    return dados ? JSON.parse(dados) : [];
+  }
+
+  function registrarPista(id, titulo) {
+    const pistas = obterPistas();
+    if (!pistas.some(p => p.id === id)) {
+      pistas.push({ id, titulo });
+      localStorage.setItem(CHAVE_STORAGE, JSON.stringify(pistas));
+    }
+    renderizarMaleta();
+  }
+
+  // Cria a Maleta Flutuante no canto inferior esquerdo
+  const htmlMaleta = `
+    <aside class="maleta-watson" aria-label="Maleta de Evidências">
+      <div class="maleta-topo" id="toggle-maleta">
+        <span>🕵️ MALETA DE WATSON</span>
+        <span class="maleta-badge" id="watson-contador">0 / ${TOTAL_EVIDENCIAS}</span>
+      </div>
+      <div class="maleta-corpo oculto" id="maleta-corpo">
+        <p class="maleta-dica">Passe a lupa nos trechos ocultos e colete evidências pelas abas do site:</p>
+        <ul id="lista-pistas-watson"></ul>
+        <button type="button" class="btn-reset-watson" id="btn-zerar-dossie">Reiniciar Caso</button>
+      </div>
+    </aside>
+  `;
+  document.body.insertAdjacentHTML("beforeend", htmlMaleta);
+
+  document.getElementById("toggle-maleta").addEventListener("click", () => {
+    document.getElementById("maleta-corpo").classList.toggle("oculto");
+  });
+
+  function renderizarMaleta() {
+    const pistas = obterPistas();
+    const contador = document.getElementById("watson-contador");
+    const listaUI = document.getElementById("lista-pistas-watson");
+
+    contador.textContent = `${pistas.length} / ${TOTAL_EVIDENCIAS}`;
+    listaUI.innerHTML = "";
+
+    if (pistas.length === 0) {
+      listaUI.innerHTML = `<li class="vazio">Nenhuma evidência arquivada ainda...</li>`;
+    } else {
+      pistas.forEach(p => {
+        const li = document.createElement("li");
+        li.textContent = `✔ ${p.titulo}`;
+        listaUI.appendChild(li);
+      });
+    }
+
+    document.querySelectorAll(".btn-evidencia").forEach(btn => {
+      const id = btn.dataset.id;
+      if (pistas.some(p => p.id === id)) {
+        btn.classList.add("coletada");
+        btn.textContent = "✔ Evidência Arquivada";
+      }
+    });
+  }
+
+  document.querySelectorAll(".btn-evidencia").forEach(btn => {
+    btn.addEventListener("click", () => {
+      registrarPista(btn.dataset.id, btn.dataset.titulo);
+    });
+  });
+
+  document.querySelectorAll(".tarja-watson").forEach(tarja => {
+    tarja.addEventListener("click", () => {
+      tarja.classList.add("revelada");
+    });
+  });
+
+  document.getElementById("btn-zerar-dossie").addEventListener("click", () => {
+    localStorage.removeItem(CHAVE_STORAGE);
+    location.reload();
+  });
+
+  renderizarMaleta();
+});
+</script>
 
 
 
