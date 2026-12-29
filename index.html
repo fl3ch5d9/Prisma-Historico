@@ -1219,6 +1219,21 @@
     min-height: 260px !important;
   }
 }
+
+@media (max-width: 768px) {
+  section[style] > div {
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+  section[style] > div > div {
+    min-width: 0 !important;
+    width: 100% !important;
+    flex: none !important;
+  }
+  .dupla {
+    grid-template-columns: 1fr !important;
+  }
+}
 </style>
 
 </head>
