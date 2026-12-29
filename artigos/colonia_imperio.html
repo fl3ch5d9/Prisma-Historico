@@ -149,12 +149,7 @@ body{background:#0A0A0A;color:var(--creme);font-family:'Inter',sans-serif;font-w
   </div>
 
   <div style="display:flex;align-items:center;gap:12px">
-    <div class="lang-switch">
-      <button id="btn-pt-BR" class="active">PT</button>
-      <button id="btn-en">EN</button>
-      <button id="btn-es">ES</button>
-      <button id="btn-fr">FR</button>
-    </div>
+    
     <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
       <span></span><span></span><span></span>
     </button>
@@ -824,11 +819,22 @@ Pensa comigo, leitor. Em 1534, Portugal dividiu o Brasil e entregou pra 12 homen
 
 
 <script>
-document.getElementById('btnMenu').addEventListener('click',function(){document.getElementById('prismaNav').classList.toggle('menu-aberto')});
-window.addEventListener('scroll',()=>{let h=document.documentElement.scrollHeight-innerHeight;let sc=h>0?(scrollY/h)*100:0;document.getElementById('progress').style.width=sc+'%'});
-const btns={'pt-BR':'btn-pt-BR','en':'btn-en','es':'btn-es','fr':'btn-fr'};
-Object.entries(btns).forEach(([lang,id])=>{const b=document.getElementById(id); if(!b) return; b.addEventListener('click',()=>{document.documentElement.lang=lang; document.querySelectorAll('.lang-switch button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); document.querySelectorAll('[data-'+lang+']').forEach(el=>{let t=el.getAttribute('data-'+lang); if(t) el.innerHTML=t;}); try{localStorage.setItem('prisma-lang',lang);}catch(e){}});});
-try{const s=localStorage.getItem('prisma-lang'); if(s&&btns[s]) document.getElementById(btns[s]).click();}catch(e){}
+const nav=document.getElementById('prismaNav');
+document.getElementById('btnMenu').addEventListener('click',e=>{
+  e.stopPropagation();
+  nav.classList.toggle('menu-aberto');
+  document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';
+});
+document.addEventListener('click',e=>{
+  if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow='';}
+});
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-innerHeight;
+  document.getElementById('progress').style.width=(h>0?(scrollY/h)*100:0)+'%';
+});
+document.getElementById('anoAtual').textContent=new Date().getFullYear();
+document.getElementById('dataLocalizada2').textContent=
+  new Intl.DateTimeFormat('pt-BR',{dateStyle:'long',timeZone:'America/Sao_Paulo'}).format(new Date());
 </script>
 </body>
 </html>

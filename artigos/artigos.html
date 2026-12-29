@@ -1,529 +1,214 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dossiês e Artigos | Prisma Histórico — Editora Digital</title>
-  <meta name="description" content="Explore os dossiês investigativos da Prisma Histórico Editora Digital: Colônia, Império, República, Realidade Brasileira, Patrimônio e Turismo Histórico.">
-  <meta name="theme-color" content="#121212">
-  <link rel="canonical" href="https://prismahistorico.com.br">
-  <link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
-
-  <!-- Open Graph (Compartilhamento WhatsApp/Redes Sociais) -->
-  <meta property="og:title" content="Dossiês & Artigos | Prisma Histórico Editora Digital">
-  <meta property="og:description" content="Investigação histórica sem decoreba: dossiês para concursos públicos, cultura e patrimônio brasileiro.">
-  <meta property="og:url" content="https://prismahistorico.com.br">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://prismahistorico.com.br">
-
-  <!-- Fontes e Ícones -->
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
-  <!-- Código Adsense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dossiês e Artigos | Prisma Histórico</title>
+<meta name="description" content="Dossiês investigativos da Prisma Histórico: Colônia, Império, República, Realidade Brasileira, Patrimônio e Turismo Histórico.">
+<link rel="icon" type="image/webp" href="/img/mapa-atlantico-1500-safe.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1150917586987745" crossorigin="anonymous"></script>
 <style>
-
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--ouro:#eebc6c;--creme:#F5F5F0;--sepia:#d8c9a8;--borda:rgba(238,188,108,.12);--preto:#121212;--preto2:#1A1A1A}
-body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-
-/* NAV */
+body{background:#0E0E0E;color:var(--creme);font-family:'Inter',sans-serif;font-weight:200;padding-top:72px;overflow-x:hidden}
 .prisma-nav{position:fixed;top:0;left:0;width:100%;z-index:9999;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(18,18,18,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--borda)}
-.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;z-index:10001;font-weight:300}
-.prisma-logo span{color:var(--ouro);font-weight:400}
-.lang-switch{display:flex;gap:6px;align-items:center;z-index:10001}
-.lang-switch button{background:transparent;border:1px solid var(--borda);color:var(--creme);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:11px;min-width:38px;min-height:34px}
-.lang-switch button.active{background:var(--ouro);color:#121212;border-color:var(--ouro);font-weight:400}
-.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;z-index:10001;border-radius:50%}
+.prisma-logo{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.18em;font-weight:300}
+.prisma-logo span{color:var(--ouro)}
+.prisma-menu-hamburguer{width:52px;height:52px;border:1px solid var(--borda);background:transparent;cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;border-radius:50%}
 .prisma-menu-hamburguer span{width:20px;height:1px;background:var(--ouro);display:block;transition:.25s}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(2){opacity:0}
 .prisma-nav.menu-aberto .prisma-menu-hamburguer span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-
-.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;max-height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;overscroll-behavior:contain;box-shadow:20px 0 50px rgba(0,0,0,.85)}
-
-/* BARRA DE ROLAGEM DOURADA NO MENU */
-.prisma-menu-links::-webkit-scrollbar{width:5px}
-.prisma-menu-links::-webkit-scrollbar-track{background:#0A0A0A}
-.prisma-menu-links::-webkit-scrollbar-thumb{background:var(--ouro);border-radius:10px}
-
-
-
+.prisma-menu-links{position:fixed;top:0;left:0;width:320px;max-width:80vw;height:100vh;background:#0A0A0A;list-style:none;display:flex;flex-direction:column;padding:110px 20px 60px 30px;gap:22px;transform:translateX(-100%);transition:.28s;z-index:10000;border-right:1px solid var(--borda);overflow-y:auto;pointer-events:none}
 .prisma-nav.menu-aberto .prisma-menu-links{transform:translateX(0);pointer-events:all}
-.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7;font-weight:200}
+.prisma-menu-links li a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);text-decoration:none;display:flex;align-items:center;gap:12px;opacity:.7}
 .prisma-menu-links li a:hover{color:var(--ouro);opacity:1}
-
-/* HERO */
-
-.hero{background:linear-gradient(rgba(14,14,14,.55),rgba(14,14,14,.92)),url('/img/patrimonio-ouro-preto.jpg');background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px;width:100vw;margin-left:calc(-50vw + 50%)}
-
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,68px);color:var(--creme);line-height:.9;font-weight:300}
-.hero p{color:var(--ouro);margin:18px 0 30px;font-weight:200;letter-spacing:.06em;opacity:.8}
-.hero span{font-size:9px;opacity:.4;letter-spacing:.3em;font-weight:200;text-transform:uppercase}
-
-/* CONTEUDO */
+.hero{background-size:cover;background-position:center;text-align:center;padding:130px 20px 70px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,68px);line-height:.9;font-weight:300}
+.hero p{color:var(--ouro);margin:18px 0 30px;letter-spacing:.06em;opacity:.8}
+.hero span{font-size:9px;opacity:.4;letter-spacing:.3em;text-transform:uppercase}
 .conteudo{max-width:1280px;margin:60px auto;display:flex;gap:50px;padding:0 5%;align-items:flex-start}
 .texto-principal{flex:1.8;min-width:0}
 .texto-principal h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,38px);margin-bottom:14px;font-weight:300;line-height:1.1}
 .texto-principal h3{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--ouro);margin:32px 0 12px;font-weight:300}
-.texto-principal p{margin:20px 0;line-height:1.9;opacity:.6;font-weight:200;font-size:15px;text-align:justify}
+.texto-principal p{margin:20px 0;line-height:1.9;opacity:.6;font-size:15px;text-align:justify}
 .tag{border:1px solid rgba(238,188,108,.18);background:rgba(238,188,108,.06);display:inline-block;padding:7px 16px;border-radius:100px;font-size:9px;color:var(--ouro);margin-bottom:22px;letter-spacing:.2em}
-.ficha{flex:0 0 340px;border:1px solid var(--borda);padding:28px;border-radius:16px;height:fit-content;position:sticky;top:90px;background:var(--preto2)}
-.ficha h4{color:var(--ouro);margin-bottom:18px;font-size:10px;letter-spacing:.22em;font-weight:400}
-.ficha label{font-size:9px;color:var(--ouro);display:block;margin:18px 0 6px;letter-spacing:.18em;opacity:.7;font-weight:300}
-.box{background:rgba(245,245,240,.06);border:1px solid rgba(255,255,255,.06);color:var(--sepia);padding:12px 14px;border-radius:10px;font-size:13px;font-weight:200;word-break:break-word}
-blockquote{border-left:1px solid var(--ouro);padding-left:22px;margin:36px 0;font-style:italic;color:var(--sepia);font-size:19px;font-family:'Cormorant Garamond';font-weight:300;line-height:1.5;opacity:.8}
-.btn-topo{position:fixed;bottom:28px;right:28px;z-index:9998;width:48px;height:48px;border-radius:50%;background:#1E1E1E;border:1px solid rgba(238,188,108,.25);color:var(--ouro);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(20px);transition:.35s}
-.btn-topo.mostrar{opacity:1;visibility:visible;transform:translateY(0)}
-
-/* FOOTER */
-#prismaFooter{background:#0A0A0A;border-top:1px solid rgba(238,188,108,.14);padding:70px 5% 26px}
-#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto;width:100%}
-#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr 0.85fr 0.95fr 1.15fr;gap:52px}
-#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;color:#F5F5F0;line-height:.85;font-weight:300}
-#prismaFooter .footer-logo span{color:var(--ouro);display:block;font-weight:400}
-#prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia);margin-top:18px;max-width:310px;font-weight:300;opacity:.8}
-#prismaFooter .footer-col h4{font-size:10px;letter-spacing:.24em;color:var(--ouro);margin-bottom:20px;font-weight:600;text-transform:uppercase}
-#prismaFooter .footer-col a{font-size:13px;color:var(--sepia);text-decoration:none;display:block;margin-bottom:13px;font-weight:300;opacity:.75;transition:.2s}
-#prismaFooter .footer-col a:hover{color:var(--ouro);opacity:1;transform:translateX(4px)}
-#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-#prismaFooter .footer-bottom span{font-size:10.5px;color:var(--sepia);opacity:.4;font-weight:300;letter-spacing:.04em}
-#prismaFooter .footer-news-card p{font-size:12.5px;line-height:1.7;color:var(--sepia);opacity:.8;font-weight:300;margin-bottom:14px}
-
-
-/* RESPONSIVO */
+.ficha{flex:0 0 340px;border:1px solid var(--borda);padding:28px;border-radius:16px;position:sticky;top:90px;background:var(--preto2)}
+.ficha h4{color:var(--ouro);margin-bottom:18px;font-size:10px;letter-spacing:.22em}
+.ficha label{font-size:9px;color:var(--ouro);display:block;margin:18px 0 6px;letter-spacing:.18em;opacity:.7}
+.box{background:rgba(245,245,240,.06);border:1px solid rgba(255,255,255,.06);color:var(--sepia);padding:12px 14px;border-radius:10px;font-size:13px}
+blockquote{border-left:1px solid var(--ouro);padding-left:22px;margin:36px 0;font-style:italic;color:var(--sepia);font-size:19px;font-family:'Cormorant Garamond',serif;line-height:1.5;opacity:.8}
+.btn-topo{position:fixed;bottom:28px;right:28px;z-index:9998;width:48px;height:48px;border-radius:50%;background:#1E1E1E;border:1px solid rgba(238,188,108,.25);color:var(--ouro);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.35s}
+.btn-topo.mostrar{opacity:1;visibility:visible}
+.secao-card{background:#0E0E0E;padding:60px 5%;max-width:1280px;margin:0 auto}
+.secao-card .linha{display:flex;gap:48px;align-items:stretch;flex-wrap:wrap}
+.secao-card .card{flex:1.3;min-width:340px;background:var(--preto2);border:1px solid var(--borda);border-radius:18px;padding:38px}
+.secao-card .foto{flex:.85;min-width:320px;display:flex;flex-direction:column;gap:12px}
+.secao-card .foto div{flex:1;background:#0A0A0A;border:1px solid var(--borda);border-radius:18px;overflow:hidden;min-height:420px}
+.secao-card .foto img{width:100%;height:100%;object-fit:cover;display:block}
+.secao-card h2{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,4.5vw,58px);font-weight:300;line-height:.9;margin:0 0 26px}
+.secao-card p{font-size:15px;line-height:1.9;opacity:.75;text-align:justify}
+#prismaFooter{background:#0A0A0A;border-top:1px solid var(--borda);padding:70px 5% 26px}
+#prismaFooter .footer-wrap{max-width:1280px;margin:0 auto}
+#prismaFooter .footer-grid{display:grid;grid-template-columns:1.6fr .85fr .95fr 1.15fr;gap:52px}
+#prismaFooter .footer-logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;line-height:.85}
+#prismaFooter .footer-logo span{color:var(--ouro);display:block}
+#prismaFooter .footer-desc{font-size:13px;line-height:1.8;color:var(--sepia);margin-top:18px;opacity:.8}
+#prismaFooter .footer-col h4{font-size:10px;letter-spacing:.24em;color:var(--ouro);margin-bottom:20px;text-transform:uppercase}
+#prismaFooter .footer-col a{font-size:13px;color:var(--sepia);text-decoration:none;display:block;margin-bottom:13px;opacity:.75}
+#prismaFooter .footer-bottom{border-top:1px solid rgba(255,255,255,.06);margin-top:54px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:10.5px;color:var(--sepia);opacity:.6}
 @media(max-width:1024px){
-  #prismaFooter .footer-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
-  .conteudo{flex-direction:column;gap:28px}
-  .ficha{flex:1;width:100%;position:relative;top:0}
+#prismaFooter .footer-grid{grid-template-columns:1fr 1fr;gap:36px}
+.conteudo{flex-direction:column;gap:28px}
+.ficha{flex:1;width:100%;position:relative;top:0}
+}
+@media(max-width:768px){
+.secao-card .linha{flex-direction:column!important;gap:24px}
+.secao-card .card,.secao-card .foto{min-width:0;width:100%;flex:none}
+.secao-card .card{padding:24px 20px}
 }
 @media(max-width:600px){
-  #prismaFooter{padding:44px 5% 20px}
-  #prismaFooter .footer-grid{grid-template-columns:1fr;gap:28px}
-  .conteudo{padding:0 4%;margin:30px auto}
-  .hero{padding:110px 16px 50px}
+#prismaFooter .footer-grid{grid-template-columns:1fr;gap:28px}
+.conteudo{padding:0 4%;margin:30px auto}
+.hero{padding:110px 16px 50px}
+.prisma-logo{font-size:20px}
 }
-
-
 </style>
-  
 </head>
 <body>
-  <nav class="prisma-nav" id="prismaNav">
-  <div class="prisma-logo">
-    <span data-pt-BR="Prisma" data-en="Prisma" data-es="Prisma" data-fr="Prisma">Prisma</span> Histórico
-  </div>
-
-  <div style="display:flex;align-items:center;gap:12px">
-    <div class="lang-switch">
-      <button id="btn-pt-BR" class="active">PT</button>
-      <button id="btn-en">EN</button>
-      <button id="btn-es">ES</button>
-      <button id="btn-fr">FR</button>
-    </div>
-    <button type="button" class="prisma-menu-hamburguer" id="btnMenu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
+<nav class="prisma-nav" id="prismaNav">
+  <div class="prisma-logo"><span>Prisma</span> Histórico</div>
+  <button type="button" class="prisma-menu-hamburguer" id="btnMenu"><span></span><span></span><span></span></button>
   <ul class="prisma-menu-links">
-    <li>
-      <a href="/index.html">
-        <span class="material-icons">home</span>
-        <span data-pt-BR="INÍCIO" data-en="HOME" data-es="INICIO" data-fr="ACCUEIL">INÍCIO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/sobre.html">
-        <span class="material-icons">badge</span>
-        <span data-pt-BR="O MÉTODO" data-en="THE METHOD" data-es="EL MÉTODO" data-fr="LA MÉTHODE">O MÉTODO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/artigos.html">
-        <span class="material-icons">folder_special</span>
-        <span data-pt-BR="DOSSIÊS" data-en="DOSSIERS" data-es="DOSSIERES" data-fr="DOSSIERS">DOSSIÊS</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/colonia_imperio.html">
-        <span class="material-icons">history_edu</span>
-        <span data-pt-BR="COLÔNIA & IMPÉRIO" data-en="COLONY & EMPIRE" data-es="COLONIA E IMPERIO" data-fr="COLONIE & EMPIRE">COLÔNIA & IMPÉRIO</span>
-      </a>
-    </li>
-
-    
-    <li>
-      <a href="/artigos/curiosidades.html">
-        <span class="material-icons">search</span>
-        <span data-pt-BR="PISTAS OCULTAS" data-en="HIDDEN CLUES" data-es="PISTAS OCULTAS" data-fr="INDICES CACHÉS">PISTAS OCULTAS</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/quiz.html">
-        <span class="material-icons">psychology</span>
-        <span data-pt-BR="TESTE DE DEDUÇÃO" data-en="DEDUCTION TEST" data-es="PRUEBA DE DEDUCCIÓN" data-fr="TEST DE DÉDUCTION">TESTE DE DEDUÇÃO</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/turismo.html">
-        <span class="material-icons">explore</span>
-        <span data-pt-BR="INVESTIGAÇÃO DE CAMPO" data-en="FIELD INVESTIGATION" data-es="INVESTIGACIÓN DE CAMPO" data-fr="ENQUÊTE DE TERRAIN">INVESTIGAÇÃO DE CAMPO</span>
-      </a>
-    </li>
-
-    
-
-    <li>
-      <a href="/artigos/loja-acervo.html">
-        <span class="material-icons">inventory_2</span>
-        <span data-pt-BR="ACERVO & LOJA" data-en="ARCHIVE & SHOP" data-es="ARCHIVO Y TIENDA" data-fr="ARCHIVES & BOUTIQUE">ACERVO & LOJA</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/afiliados.html">
-        <span class="material-icons">handshake</span>
-        <span data-pt-BR="PARCEIROS (40%)" data-en="PARTNERS (40%)" data-es="SOCIOS (40%)" data-fr="PARTENAIRES (40%)">PARCEIROS (40%)</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="/artigos/doacao.html">
-        <span class="material-icons">volunteer_activism</span>
-        <span data-pt-BR="APOIAR O PROJETO" data-en="SUPPORT PROJECT" data-es="APOYAR PROYECTO" data-fr="SOUTENIR LE PROJET">APOIAR O PROJETO</span>
-      </a>
-    </li>
+    <li><a href="/index.html"><span class="material-icons">home</span>INÍCIO</a></li>
+    <li><a href="/artigos/sobre.html"><span class="material-icons">badge</span>O MÉTODO</a></li>
+    <li><a href="/artigos/artigos.html"><span class="material-icons">folder_special</span>DOSSIÊS</a></li>
+    <li><a href="/artigos/colonia_imperio.html"><span class="material-icons">history_edu</span>COLÔNIA &amp; IMPÉRIO</a></li>
+    <li><a href="/artigos/curiosidades.html"><span class="material-icons">search</span>PISTAS OCULTAS</a></li>
+    <li><a href="/artigos/quiz.html"><span class="material-icons">psychology</span>TESTE DE DEDUÇÃO</a></li>
+    <li><a href="/artigos/turismo.html"><span class="material-icons">explore</span>INVESTIGAÇÃO DE CAMPO</a></li>
+    <li><a href="/artigos/loja-acervo.html"><span class="material-icons">inventory_2</span>ACERVO &amp; LOJA</a></li>
+    <li><a href="/artigos/afiliados.html"><span class="material-icons">handshake</span>PARCEIROS (40%)</a></li>
+    <li><a href="/artigos/doacao.html"><span class="material-icons">volunteer_activism</span>APOIAR O PROJETO</a></li>
   </ul>
 </nav>
 
-
-<section class="hero">
-    <h1 data-pt-BR="Patrimônio é Cor Original" data-en="Heritage is Original Color" data-es="Patrimonio es Color Original" data-fr="Le patrimoine est couleur originale">Patrimônio é Cor Original</h1>
-    <p data-pt-BR="A restauração da cor histórica na Ladeira Marília de Dirceu • Minas Gerais" data-en="Restoring historic color at Ladeira Marília de Dirceu • Minas Gerais" data-es="La restauración del color histórico en Ladeira Marília de Dirceu" data-fr="Restauration de la couleur historique à Ladeira Marília de Dirceu">A restauração da cor histórica na Ladeira Marília de Dirceu • Minas Gerais</p>
-    <span data-pt-BR="rolar para ler — arquivo 1780" data-en="scroll to read — archive 1780" data-es="desplaza para leer — archivo 1780" data-fr="faire défiler — archive 1780">rolar para ler — arquivo 1780</span>
+<section class="hero" style="background-image:linear-gradient(rgba(14,14,14,.55),rgba(14,14,14,.92)),url('/img/patrimonio-ouro-preto.jpg')">
+  <h1>Patrimônio é Cor Original</h1>
+  <p>A restauração da cor histórica na Ladeira Marília de Dirceu • Minas Gerais</p>
+  <span>rolar para ler — arquivo 1780</span>
 </section>
 
 <main class="conteudo">
-    <div class="texto-principal">
-      <div class="tag" data-pt-BR="REPORTAGEM • CONSERVAÇÃO E PATRIMÔNIO" data-en="REPORT • CONSERVATION & HERITAGE" data-es="REPORTAJE • CONSERVACIÓN Y PATRIMONIO" data-fr="REPORTAGE • CONSERVATION ET PATRIMOINE">REPORTAGEM • CONSERVAÇÃO E PATRIMÔNIO</div>
-      <h2 data-pt-BR="Quando a tinta conta a história: a busca pela cor original de 1780" data-en="When paint tells the story: searching for the original color from 1780" data-es="Cuando la pintura cuenta la historia: búsqueda del color original de 1780" data-fr="Quand la peinture raconte l'histoire: recherche de la couleur originale de 1780">Quando a tinta conta a história: a busca pela cor original de 1780</h2>
-      <small style="opacity:.3;font-weight:200" data-pt-BR="Por Ana Ribeiro • 23 de setembro de 2024 • 6 min" data-en="By Ana Ribeiro • Sep 23, 2024 • 6 min" data-es="Por Ana Ribeiro • 23 sept 2024 • 6 min" data-fr="Par Ana Ribeiro • 23 sept 2024 • 6 min">Por Ana Ribeiro • 23 de setembro de 2024 • 6 min</small><br><br><hr style="border:0;border-top:1px solid rgba(238,188,108,.12)"><br>
-      
-      <p data-pt-BR="Nas ruas de pedra de Ouro Preto, o tempo se acumula em camadas." data-en="In Ouro Preto's stone streets, time accumulates in layers." data-es="En las calles de piedra de Ouro Preto, el tempo se acumula en capas." data-fr="Dans les rues pavées d'Ouro Preto, le temps s'accumule en couches.">Nas ruas de pedra de Ouro Preto, o tempo se acumula em camadas.</p>
-      
-      <blockquote data-pt-BR="“ A cor original é memória material. Removê-la é apagar décadas de mãos, clima e história registrada na parede.”" data-en="“ The original color is material memory. Removing it erases decades of hands, climate and history.”" data-es="“ El color original es memoria material. Quitarlo es borrar décadas de historia.”" data-fr="“ La couleur originale est mémoire matérielle. La retirer efface des décennies d'histoire.”">“ A cor original é memória material. Removê-la é apagar décadas de mãos, clima e história registrada na parede.”</blockquote>
-
-      <!-- Início dos novos blocos de conteúdo integrado -->
-      <p data-pt-BR="O processo de prospecção pictórica realizado na Ladeira Marília de Dirceu revela como a arquitetura colonial de Ouro Preto dialogava com o meio ambiente. Ao raspar milímetros de cal e tinta plástica adicionados ao longo dos séculos, restauradores encontraram o tom exato de Ocre Amarelo usado em 1780." 
-         data-en="The pictorial prospection process carried out at Ladeira Marília de Dirceu reveals how Ouro Preto's colonial architecture dialogued with the environment. By scraping away millimeters of lime and plastic paint added over centuries, restorers found the exact shade of Yellow Ochre used in 1780."
-         data-es="El proceso de prospección pictórica realizado na Ladeira Marília de Dirceu revela cómo la arquitectura colonial de Ouro Preto dialogaba con el medio ambiente. Al raspar milímetros de cal y pintura plástica agregadas a lo largo de los siglos, los restauradores encontraron el tono exacto de Ocre Amarillo utilizado en 1780."
-         data-fr="Le processus de prospection picturale réalisé à la Ladeira Marília de Dirceu révèle comment l'architecture coloniale d'Ouro Preto dialoguait avec l'environnement. En grattant des millimètres de chaux et de peinture plastique ajoutés au fil des siècles, les restaurateurs ont retrouvé la nuance exacte d'Ocre Jaune utilisée en 1780.">O processo de prospecção pictórica realizado na Ladeira Marília de Dirceu revela como a arquitetura colonial de Ouro Preto dialogava com o meio ambiente. Ao raspar milímetros de cal e tinta plástica adicionados ao longo dos séculos, restauradores encontraram o tom exato de Ocre Amarelo usado em 1780.</p>
-
-      <h3 data-pt-BR="Como funciona a descoberta da cor original de um patrimônio?" 
-          data-en="How does discovering the original color of a heritage site work?"
-          data-es="¿Cómo funciona el descubrimiento del color original de un patrimonio?"
-          data-fr="Comment fonctionne la découverte de la couleur originale d'un patrimoine ?">Como funciona a descoberta da cor original de um patrimônio?</h3>
-
-      <p data-pt-BR="Diferente do que muitos pensam, as cidades históricas mineiras não eram predominantemente brancas. Os pigmentos minerais, como o ocre e o óxido de ferro, eram misturados à cal para proteger as paredes de taipa e alvenaria da umidade. Recuperar essas cores originais é um resgate da verdadeira paisagem urbana do Brasil colonial." 
-         data-en="Unlike what many think, Minas Gerais' historic cities were not predominantly white. Mineral pigments, such as ochre and iron oxide, were mixed with lime to protect the mud and masonry walls from moisture. Recovering these original colors rescues the true urban landscape of colonial Brazil."
-         data-es="A diferencia de lo que muchos piensan, las ciudades históricas de Minas Gerais no eran predominantemente blancas. Los pigmentos minerales, como el ocre y el óxido de hierro, se mezclaban con cal para proteger las paredes de barro y mampostería de la humedad. Recuperar estos colores originales es un rescate del verdadero paisaje urbano del Brasil colonial."
-         data-fr="Contrairement à ce que l'on pense souvent, les villes historiques du Minas Gerais n'étaient pas majoritairement blanches. Les pigments minéraux, comme l'ocre et l'oxyde de fer, étaient mélangés à de la chaux para protéger les murs de bauge et de maçonnerie de l'humidité. Retrouver ces couleurs originales permet de sauver le véritable paysage urbain du Brésil colonial.">Diferente do que muitos pensam, as cidades históricas mineiras não eram predominantemente brancas. Os pigmentos minerais, como o ocre e o óxido de ferro, eram misturados à cal para proteger as paredes de taipa e alvenaria da umidade. Recuperar essas cores originais é um resgate da verdadeira paisagem urbana do Brasil colonial.</p>
-
-      <h3 data-pt-BR="A importância da preservação da memória material" 
-          data-en="The importance of preserving material memory"
-          data-es="La importancia de la preservación de la memoria material"
-          data-fr="L'importance de la préservation de la mémoire matérielle">A importância da preservação da memória material</h3>
-
-      <p data-pt-BR="Mais do que estética, a preservação do patrimônio histórico brasileiro garante a sobrevivência de técnicas construtivas que desapareceram com o tempo. Cada camada de tinta preservada funciona como uma página de um documento histórico exposto ao céu aberto." 
-         data-en="More than aesthetics, the preservation of Brazilian historic heritage ensures the survival of construction techniques that disappeared over time. Each preserved layer of paint acts as a page of a historical document exposed to the open sky."
-         data-es="Más que estética, la preservación del patrimonio histórico brasileño garantiza la supervivencia de técnicas de construcción que desaparecieron con el tiempo. Cada capa de pintura preservada funciona como una página de un documento histórico expuesto al cielo abierto."
-         data-fr="Plus qu'une simple esthétique, la préservation du patrimoine historique brésilien garantit la survie de techniques de construction disparues avec le temps. Chaque couche de peinture préservée fonctionne comme la page d'un document historique exposé à ciel ouvert.">Mais do que estética, a preservação do patrimônio histórico brasileiro garante a sobrevivência de técnicas construtivas que desapareceram com o tempo. Cada camada de tinta preservada funciona como uma página de um documento histórico exposto ao céu aberto.</p>
-    </div>
-
-    <aside class="ficha">
-      <h4 data-pt-BR="FICHA TÉCNICA DA COR" data-en="COLOR TECHNICAL SHEET" data-es="FICHA TÉCNICA DEL COLOR" data-fr="FICHE TECHNIQUE COULEUR">FICHA TÉCNICA DA COR</h4>
-      <label data-pt-BR="PIGMENTO" data-en="PIGMENT" data-es="PIGMENTO" data-fr="PIGMENT">PIGMENTO</label><div class="box" data-pt-BR="Ocre Amarelo / Yellow Ochre" data-en="Yellow Ochre" data-es="Ocre Amarillo" data-fr="Ocre Jaune">Ocre Amarelo / Yellow Ochre</div>
-      <label data-pt-BR="ANO" data-en="YEAR" data-es="AÑO" data-fr="ANNÉE">ANO</label><div class="box" data-pt-BR="1780 — Camada original" data-en="1780 — Original layer" data-es="1780 — Capa original" data-fr="1780 — Couche originale">1780 — Camada original</div>
-      <label data-pt-BR="RUA" data-en="STREET" data-es="CALLE" data-fr="RUE">RUA</label><div class="box">Ladeira Marília de Dirceu, 42 • Ouro Preto / MG</div>
-    </aside>
+  <div class="texto-principal">
+    <div class="tag">REPORTAGEM • CONSERVAÇÃO E PATRIMÔNIO</div>
+    <h2>Quando a tinta conta a história: a busca pela cor original de 1780</h2>
+    <small style="opacity:.3">Por Ana Ribeiro • 23 de setembro de 2024 • 6 min</small>
+    <p>Nas ruas de pedra de Ouro Preto, o tempo se acumula em camadas.</p>
+    <blockquote>“A cor original é memória material. Removê-la é apagar décadas de mãos, clima e história registrada na parede.”</blockquote>
+    <p>O processo de prospecção pictórica realizado na Ladeira Marília de Dirceu revela como a arquitetura colonial de Ouro Preto dialogava com o meio ambiente. Ao raspar milímetros de cal e tinta plástica adicionados ao longo dos séculos, restauradores encontraram o tom exato de Ocre Amarelo usado em 1780.</p>
+    <h3>Como funciona a descoberta da cor original de um patrimônio?</h3>
+    <p>Diferente do que muitos pensam, as cidades históricas mineiras não eram predominantemente brancas. Os pigmentos minerais, como o ocre e o óxido de ferro, eram misturados à cal para proteger as paredes de taipa e alvenaria da umidade. Recuperar essas cores originais é um resgate da verdadeira paisagem urbana do Brasil colonial.</p>
+    <h3>A importância da preservação da memória material</h3>
+    <p>Mais do que estética, a preservação do patrimônio histórico brasileiro garante a sobrevivência de técnicas construtivas que desapareceram com o tempo. Cada camada de tinta preservada funciona como uma página de um documento histórico exposto ao céu aberto.</p>
+  </div>
+  <aside class="ficha">
+    <h4>FICHA TÉCNICA DA COR</h4>
+    <label>PIGMENTO</label><div class="box">Ocre Amarelo</div>
+    <label>ANO</label><div class="box">1780 — Camada original</div>
+    <label>RUA</label><div class="box">Ladeira Marília de Dirceu, 42 • Ouro Preto / MG</div>
+  </aside>
 </main>
+
+<section class="hero" style="background-image:linear-gradient(rgba(14,14,14,.75),rgba(14,14,14,.85)),url('/img/ourop.webp');min-height:58vh;display:flex;flex-direction:column;align-items:center;justify-content:center">
+  <h1>Território e Matéria</h1>
+  <p>A arquitetura tradicional como documento histórico da formação brasileira</p>
+  <span>rolar para ler — análise técnica</span>
+</section>
+
+<main class="conteudo">
+  <div class="texto-principal">
+    <div class="tag">ESTUDO • HISTORIOGRAFIA E TÉCNICA</div>
+    <h2>O documento materializado: decodificando as dinâmicas sociais e territoriais através da arquitetura</h2>
+    <small style="opacity:.3">Por Ana Ribeiro • 6 min de leitura</small>
+    <p>A análise do patrimônio edificado na formação do território brasileiro revela que a arquitetura tradicional funciona como um documento histórico materializado, cuja decodificação é fundamental para compreender as dinâmicas sociais, técnicas e territoriais que moldaram as diversas regiões do país.</p>
+    <blockquote>“A monumentalidade dessas paredes autoportantes não apenas resolvia a escassez de cal e pedras, mas também materializava o esforço coletivo.”</blockquote>
+    <h3>A taipa de pilão e a interiorização do território</h3>
+    <p>Nesse cenário de diversidade técnica, a taipa de pilão destaca-se como um dos sistemas construtivos mais emblemáticos do período colonial brasileiro. Essa tecnologia milenar consiste na compactação rigorosa de solo úmido no interior de grandes fôrmas de madeira conhecidas como taipais, gerando estruturas de alvenaria monolítica que impressionam pela espessura, durabilidade e desempenho termoacústico.</p>
+  </div>
+</main>
+
+<section class="secao-card" id="patrimonio">
+  <div class="linha">
+    <div class="card">
+      <div class="tag">ARQUIVO HISTÓRICO • 1780 • OURO PRETO / MG</div>
+      <h2>Patrimônio<br>e Memória</h2>
+      <p>O olhar para o futuro é uma marca da sociedade brasileira contemporânea, no entanto, esse movimento não pode representar um rompimento com o que nos formou. O patrimônio histórico, em sua dimensão material e imaterial, constitui um acervo de valor inestimável.</p>
+      <p style="margin-top:18px">Preservar esse legado vai além de um ato de conservação; trata-se de uma ação de valorização social, como no caso das antigas tintas à base de cal e dos pigmentos naturais como o ocre amarelo, encontrados nas casas barrocas.</p>
+    </div>
+    <div class="foto"><div><img src="/img/paleta.webp" alt="Acervo"></div></div>
+  </div>
+</section>
+
+<section class="secao-card" id="casa-grande">
+  <div class="linha" style="flex-direction:row-reverse">
+    <div class="foto"><div><img src="/img/casa_grande.webp" alt="Casa Grande"></div></div>
+    <div class="card">
+      <div class="tag">ARQUITETURA COLONIAL • CASA GRANDE • ENGENHO</div>
+      <h2>Casa Grande</h2>
+      <p>A Casa Grande era o centro de poder, moradia e representação social da fazenda ou do engenho. Se a senzala era o alojamento coletivo, simples e vigiado, a Casa Grande era o oposto: ampla, elevada, bem ventilada e construída para durar.</p>
+      <p style="margin-top:18px">Geralmente erguida em ponto mais alto do terreno para ter visão de toda a propriedade, era construída em taipa de pilão, pedra e cal, com telhado de telha cerâmica, janelas grandes, alpendres e varandas.</p>
+      <p style="margin-top:18px">Internamente dividia-se em área social, íntima e de serviço. Era também onde ficava o porão, que em vilas e cidades muitas vezes abrigava a senzala urbana.</p>
+      <p style="margin-top:18px;padding-left:16px;border-left:2px solid var(--ouro);font-style:italic;opacity:.6">Casa Grande e Senzala não existiam uma sem a outra. Formavam um conjunto arquitetônico único, que conta a história da formação do Brasil.</p>
+    </div>
+  </div>
+</section>
 
 <button class="btn-topo" id="btnTopo"><span class="material-icons">arrow_upward</span></button>
 
-
-<section class="hero" style="
-  background: linear-gradient(rgba(14,14,14,0.75), rgba(14,14,14,0.85)), url('/img/ourop.webp');
-  background-size: cover;
-  background-position: center 35%;
-  background-repeat: no-repeat;
-  width: 100vw;
-  margin-left: calc(-50vw + 50%);
-  margin-right: calc(-50vw + 50%);
-  min-height: 58vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 90px 5%;
-  position: relative;
-  width: 100vw;
-margin-left: calc(-50vw + 50%);
-">
-    <h1 data-pt-BR="Território e Matéria" data-en="Territory and Matter" data-es="Territorio y Materia" data-fr="Territoire et Matière" style="color:#F5F0E8; font-family:'Cormorant Garamond',serif; font-size:clamp(36px,5vw,56px); font-weight:300;">Território e Matéria</h1>
-    <p style="color:#EEBC6C; margin-top:12px; font-size:14px; letter-spacing:.08em; opacity:.9;" data-pt-BR="A arquitetura tradicional como documento histórico da formação brasileira" data-en="Traditional architecture as a historical document of Brazilian formation" data-es="La arquitectura tradicional como documento histórico de la formación brasileña" data-fr="L'architecture traditionnelle comme document historique de la formation brésilienne">A arquitetura tradicional como documento histórico da formação brasileira</p>
-    <span style="margin-top:28px; font-size:9px; letter-spacing:.3em; opacity:.5; color:#F5F0E8;" data-pt-BR="ROLAR PARA LER — ANÁLISE TÉCNICA" data-en="SCROLL TO READ — TECHNICAL ANALYSIS" data-es="DESPLAZA PARA LEER — ANÁLISIS TÉCNICO" data-fr="FAIRE DÉFILER — ANALYSE TECHNIQUE">ROLAR PARA LER — ANÁLISE TÉCNICA</span>
-</section>
-
-<main class="conteudo">
-    <div class="texto-principal">
-      <div class="tag" data-pt-BR="ESTUDO • HISTORIOGRAFIA E TÉCNICA" data-en="STUDY • HISTORIOGRAPHY & TECHNIQUE" data-es="ESTUDIO • HISTORIOGRAFÍA Y TÉCNICA" data-fr="ÉTUDE • HISTORIOGRAPHIE ET TECHNIQUE">ESTUDO • HISTORIOGRAFIA E TÉCNICA</div>
-      <h2 data-pt-BR="O documento materializado: decodificando as dinâmicas sociais e territoriais através da arquitetura" data-en="The materialized document: decoding social and territorial dynamics through architecture" data-es="El documento materializado: decodificando las dinámicas sociales y territoriales a través de la arquitectura" data-fr="Le document matérialisé: décoder les dynamiques sociales et territoriales à travers l'architecture">O documento materializado: decodificando as dinâmicas sociais e territoriais através da arquitetura</h2>
-      <small style="opacity:.3;font-weight:200" data-pt-BR="Por Ana Ribeiro • 6 min de leitura" data-en="By Ana Ribeiro • 6 min read" data-es="Por Ana Ribeiro • 6 min de lectura" data-fr="Par Ana Ribeiro • 6 min de lecture">Por Ana Ribeiro • 6 min de leitura</small><br><br><hr style="border:0;border-top:1px solid rgba(238,188,108,.12)"><br>
-      
-      <p data-pt-BR="A análise do patrimônio edificado na formação do território brasileiro revela que a arquitetura tradicional funciona como um documento histórico materializado, cuja decodificação é fundamental para compreender as dinâmicas sociais, técnicas e territoriais que moldaram as diversas regiões do país. No entanto, a historiografia e as práticas de preservação enfrentam o persistente obstáculo da escassez de registros documentais sistematizados, o que torna imperativa a união entre a pesquisa bibliográfica e os levantamentos diretos em campo. É por meio dessa abordagem empírica e analítica que se torna possível decifrar o saber-fazer dos construtores do passado, transformando edifícios em testemunhos vivos da evolução cultural de uma nação que estendeu suas fronteiras e influências técnicas por todo o continente." 
-         data-en="The analysis of built heritage in the formation of Brazilian territory reveals that traditional architecture functions as a materialized historical document, whose decoding is essential to understand the social, technical, and territorial dynamics that shaped the country's diverse regions. However, historiography and preservation practices face the persistent obstacle of a scarcity of systematized documentary records, making the union between bibliographical research and direct field surveys imperative. It is through this empirical and analytical approach that it becomes possible to decipher the know-how of past builders, turning buildings into living testimonies of the cultural evolution of a nation that extended its borders and technical influences across the continent."
-         data-es="El análisis del patrimonio edificado en la formación del territorio brasileño revela que la arquitectura tradicional funciona como un documento histórico materializado, cuya decodificación es fundamental para comprender las dinámicas sociales, técnicas y territoriales que moldearon las diversas regiones del país. Sin embargo, la historiografía y las prácticas de preservación enfrentan el persistente obstáculo de la escasez de registros documentales sistematizados, lo que hace imperativa la unión entre la investigación bibliográfica y los levantamientos directos en campo. Es a través de este enfoque empírico y analítico que se vuelve posible descifrar el saber-hacer de los constructores del pasado, transformando edificios en testimonios vivos de la evolución cultural de una nación que extendió sus fronteras e influencias técnicas por todo el continente."
-         data-fr="L'analyse du patrimoine bâti dans la formation du territoire brésilien révèle que l'architecture traditionnelle fonctionne comme un document historique matérialisé, dont le décodage est essentiel pour comprendre les dynamiques sociales, techniques et territoriales qui ont façonné les différentes régions du pays. Cependant, l'historiographie et les pratiques de préservation se heurtent à l'obstacle persistant de la rareté des registres documentaires systématisés, ce qui rend impérative l'union entre la recherche bibliographique et les relevés directs sur le terrain. C'est par cette approche empirique et analytique qu'il devient possible de décrypter le savoir-faire des bâtisseurs du passé, transformant les édifices en témoins vivants de l'évolution culturelle d'une nation qui a étendu ses frontières et ses influences techniques sur tout le continent.">A análise do patrimônio edificado na formação do território brasileiro revela que a arquitetura tradicional funciona como um documento histórico materializado, cuja decodificação é fundamental para compreender as dinâmicas sociais, técnicas e territoriais que moldaram as diversas regiões do país. No entanto, a historiografia e as práticas de preservação enfrentam o persistente obstáculo da escassez de registros documentais sistematizados, o que torna imperativa a união entre a pesquisa bibliográfica e os levantamentos diretos em campo. É por meio dessa abordagem empírica e analítica que se torna possível decifrar o saber-fazer dos construtores do passado, transformando edifícios em testemunhos vivos da evolução cultural de uma nação que estendeu suas fronteiras e influências técnicas por todo o continente.</p>
-
-      <blockquote data-pt-BR="“ A monumentalidade dessas paredes autoportantes não apenas resolvia a escassez de cal e pedras, mas também materializava o esforço coletivo.”" data-en="“ The monumentality of these self-supporting walls not only solved the scarcity of lime and stones, but also materialized the collective effort.”" data-es="“ La monumentalidad de estos muros autoportantes no solo resolvía la escasez de cal y piedras, sino que también materializaba el esfuerzo colectivo.”" data-fr="“ La monumentalité de ces murs porteurs permettait non seulement de pallier la rareté de la chaux et des pierres, mais matérialisait également l'effort collectif.”">“ A monumentalidade dessas paredes autoportantes não apenas resolvia a escassez de cal e pedras, mas também materializava o esforço coletivo.”</blockquote>
-
-      <h3 data-pt-BR="A taipa de pilão e a interiorização do território" 
-          data-en="Rammed earth and the interiorization of the territory"
-          data-es="La tapia pisada y la interiorización del territorio"
-          data-fr="Le pisé et l'intériorisation du territoire">A taipa de pilão e a interiorização do território</h3>
-
-      <p data-pt-BR="Nesse cenário de diversidade técnica, a taipa de pilão destaca-se como um dos sistemas construtivos mais emblemáticos do período colonial brasileiro. Essa tecnologia milenar de arquitetura de terra consiste na compactação rigorosa de solo úmido no interior de grandes fôrmas de madeira conhecidas como taipais, gerando estruturas de alvenaria monolítica que impressionam pela espessura, durabilidade e desempenho termoacústico. Longe de ser uma exclusividade litorânea, o método consolidou-se como a espinha dorsal de vilas, fazendas e templos religiosos que pontuaram a interiorização do Brasil. A monumentalidade dessas paredes autoportantes não apenas resolvia a escassez de cal e pedras em certas regiões, mas também materializava o esforço coletivo e o manejo preciso dos recursos naturais disponíveis no próprio solo." 
-         data-en="In this scenario of technical diversity, rammed earth (taipa de pilão) stands out as one of the most emblematic constructive systems of the Brazilian colonial period. This ancient earth architecture technology consists of the rigorous compaction of moist soil inside large wooden forms known as taipais, creating monolithic masonry structures that impress with their thickness, durability, and thermoacoustic performance. Far from being a coastal exclusivity, the method consolidated itself as the backbone of villages, farms, and religious temples that marked the interiorization of Brazil. The monumentality of these self-supporting walls not only solved the scarcity of lime and stone in certain regions but also materialized the collective effort and precise management of natural resources available in the soil itself."
-
-
-
-nnnnn9<section id="patrimonio" style="background:#0E0E0E; padding:60px 5%; max-width:1280px; margin:0 auto;">
-
-  <!-- CONTEÚDO: CARD + IMAGEM LADO A LADO - NO SEU PADRÃO -->
-  <div style="display:flex; gap:48px; align-items:stretch; flex-wrap:wrap;">
-
-    <!-- CARD TEXTO -->
-    <div style="flex:1.3; min-width:340px; background:var(--preto2); border:1px solid var(--borda); border-radius:18px; padding:38px;">
-      
-      <div style="font-size:9px; letter-spacing:.24em; color:var(--ouro); margin-bottom:18px; font-weight:400; opacity:.7; text-transform:uppercase;"
-           data-pt-BR="ARQUIVO HISTÓRICO • 1780 • OURO PRETO / MG"
-           data-en="HISTORICAL ARCHIVE • 1780 • OURO PRETO / MG"
-           data-es="ARCHIVO HISTÓRICO • 1780 • OURO PRETO / MG"
-           data-fr="ARCHIVE HISTORIQUE • 1780 • OURO PRETO / MG">
-        ARQUIVO HISTÓRICO • 1780 • OURO PRETO / MG
-      </div>
-
-      <h1 style="font-family:'Cormorant Garamond',serif; font-size:clamp(42px,4.5vw,58px); font-weight:300; color:var(--creme); line-height:.9; margin:0 0 26px 0;"
-          data-pt-BR="Patrimônio e Memória"
-          data-en="Heritage and Memory"
-          data-es="Patrimonio y Memoria"
-          data-fr="Patrimoine et Mémoire">
-        Patrimônio<br>e Memória
-      </h1>
-
-      <div style="font-size:15px; line-height:1.9; font-weight:200; color:var(--creme); opacity:.6;">
-        <p data-pt-BR="O olhar para o futuro é uma marca da sociedade brasileira contemporânea, no entanto, esse movimento não pode representar um rompimento com o que nos formou. O patrimônio histórico, em sua dimensão material e imaterial, constitui um acervo de valor inestimável."
-           data-en="Looking to the future is a hallmark of contemporary Brazilian society, however, this movement cannot represent a break with what formed us. Historical heritage constitutes an invaluable collection."
-           data-es="La mirada hacia el futuro es una marca de la sociedad brasileña contemporánea, sin embargo, este movimiento no puede representar una ruptura con lo que nos formó."
-           data-fr="Le regard vers l'avenir est une marque de la société brésilienne, cependant ce mouvement ne peut représenter une rupture avec ce qui nous a formés.">
-           O olhar para o futuro é uma marca da sociedade brasileira contemporânea, no entanto, esse movimento não pode representar um rompimento com o que nos formou. O patrimônio histórico, em sua dimensão material e imaterial, constitui um acervo de valor inestimável.
-        </p>
-        <p style="margin-top:18px;"
-           data-pt-BR="Preservar esse legado, portanto, vai além de um ato de conservação; trata-se de uma ação de valorização social. Como é o caso das antigas tintas à base de cal e dos pigmentos naturais como o ocre amarelo, encontrados nas casas barrocas."
-           data-en="Preserving this legacy goes beyond conservation; it is an act of social valorization. As is the case with old lime-based paints and natural pigments such as yellow ochre, found in baroque houses."
-           data-es="Preservar este legado va más allá de la conservación; es un acto de valorización social. Como las antiguas pinturas a base de cal y pigmentos naturales como el ocre amarillo."
-           data-fr="Préserver cet héritage va au-delà de la conservation; c'est un acte de valorisation sociale. Comme les anciennes peintures à la chaux et pigments naturels comme l'ocre jaune.">
-           Preservar esse legado, portanto, vai além de um ato de conservação; trata-se de uma ação de valorização social. Como é o caso das antigas tintas à base de cal e dos pigmentos naturais como o ocre amarelo, encontrados nas casas barrocas.
-        </p>
-      </div>
-
-      <div style="margin-top:32px; border:1px solid var(--borda); border-radius:12px; padding:18px; background:rgba(245,245,240,.04);">
-        <div style="font-size:9px; letter-spacing:.22em; color:var(--ouro); margin-bottom:10px; font-weight:400;"
-             data-pt-BR="FICHA TÉCNICA DA COR" data-en="COLOR TECHNICAL SHEET">FICHA TÉCNICA DA COR</div>
-        <div style="font-size:13px; font-weight:200; color:var(--sepia); line-height:1.8;">
-          <div><span style="color:var(--ouro); opacity:.6;">PIGMENTO:</span> Ocre Amarelo / Yellow Ochre</div>
-          <div><span style="color:var(--ouro); opacity:.6;">ANO:</span> 1780 — Camada Original</div>
-          <div><span style="color:var(--ouro); opacity:.6;">TÉCNICA:</span> Cal + Pigmento Natural</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- IMAGEM LADO -->
-    <div style="flex:0.85; min-width:320px; display:flex; flex-direction:column; gap:12px;">
-      <div style="flex:1; background:#0A0A0A; border:1px solid var(--borda); border-radius:18px; overflow:hidden; min-height:420px;">
-        <img src="/img/paleta.webp" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Acervo">
-      </div>
-      <p style="font-size:9px; color:var(--sepia); text-align:right; font-weight:200; letter-spacing:.18em; opacity:.4;"
-         data-pt-BR="FIG. 01 — APRESENTAÇÃO ORIGINAL / ACERVO"
-         data-en="FIG. 01 — ORIGINAL PRESENTATION / ARCHIVE">
-         FIG. 01 — APRESENTAÇÃO ORIGINAL / ACERVO
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-
-<section id="patrimonio" style="background:#0E0E0E; padding:60px 5%; max-width:1280px; margin:0 auto;">
-
-  <div style="display:flex; gap:48px; align-items:stretch; flex-wrap:wrap; flex-direction:row-reverse;">
-
-    <!-- IMAGEM ESQUERDA -->
-    <div style="flex:0.85; min-width:320px; display:flex; flex-direction:column; gap:12px;">
-      <div style="flex:1; background:#0A0A0A; border:1px solid var(--borda); border-radius:18px; overflow:hidden; min-height:520px;">
-        <img src="/img/casa_grande.webp" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Casa Grande">
-      </div>
-      <p style="font-size:9px; color:var(--sepia); text-align:right; font-weight:200; letter-spacing:.18em; opacity:.4;"
-         data-pt-BR="FIG. 02 — CASA GRANDE / TIPOLOGIA ENGENHO / ACERVO"
-         data-en="FIG. 02 — BIG HOUSE / PLANTATION TYPOLOGY / ARCHIVE"
-         data-es="FIG. 02 — CASA GRANDE / TIPOLOGÍA INGENIO / ARCHIVO"
-         data-fr="FIG. 02 — MAISON DE MAÎTRE / TYPOLOGIE HABITATION / ARCHIVE">
-         FIG. 02 — CASA GRANDE / TIPOLOGIA ENGENHO / ACERVO
-      </p>
-    </div>
-
-    <!-- CARD TEXTO DIREITA -->
-    <div style="flex:1.3; min-width:340px; background:var(--preto2); border:1px solid var(--borda); border-radius:18px; padding:38px;">
-      
-      <!-- DATA E IDIOMAS COM TRADUÇÃO -->
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:22px; padding-bottom:14px; border-bottom:1px solid var(--borda);">
-        <div style="font-size:10px; letter-spacing:.18em; color:var(--ouro); opacity:.8;"
-             data-pt-BR="📅 18.09.2026 • TIPOLOGIA - ENGENHO"
-             data-en="📅 09.18.2026 • TYPOLOGY - PLANTATION"
-             data-es="📅 18.09.2026 • TIPOLOGÍA - INGENIO"
-             data-fr="📅 18.09.2026 • TYPOLOGIE - HABITATION">
-          📅 18.09.2026 • TIPOLOGIA - ENGENHO
-        </div>
-        <div style="display:flex; gap:8px; font-size:9px; letter-spacing:.15em;">
-          <span style="background:var(--ouro); padding:4px 10px; border-radius:100px; color:#0E0E0E; font-weight:600;">Casa Grande</span>
-          <span style="color:var(--sepia); border:1px solid var(--borda); padding:4px 10px; border-radius:100px;">Senzala</span>
-        </div>
-      </div>
-
-      <div style="font-size:9px; letter-spacing:.24em; color:var(--ouro); margin-bottom:18px; opacity:.7; text-transform:uppercase;"
-           data-pt-BR="ARQUITETURA COLONIAL • CASA GRANDE • ENGENHO"
-           data-en="COLONIAL ARCHITECTURE • BIG HOUSE • PLANTATION"
-           data-es="ARQUITECTURA COLONIAL • CASA GRANDE • INGENIO"
-           data-fr="ARCHITECTURE COLONIALE • MAISON DE MAÎTRE • HABITATION">
-        ARQUITETURA COLONIAL • CASA GRANDE • ENGENHO
-      </div>
-
-      <h1 style="font-family:'Cormorant Garamond',serif; font-size:clamp(42px,4.5vw,58px); font-weight:300; color:var(--creme); line-height:.9; margin:0 0 26px 0;"
-          data-pt-BR="Casa Grande"
-          data-en="Big House"
-          data-es="Casa Grande"
-          data-fr="Maison de Maître">
-        Casa Grande
-      </h1>
-
-      <div style="font-size:15px; line-height:1.9; font-weight:200; color:var(--creme); opacity:.8; text-align:justify;">
-        <p data-pt-BR="A Casa Grande era o centro de poder, moradia e representação social da fazenda ou do engenho. Se a senzala era o alojamento coletivo, simples e vigiado, a Casa Grande era o oposto: ampla, elevada, bem ventilada e construída para durar."
-           data-en="The Big House was the center of power, housing and social representation of the farm or plantation. If the slave quarters were collective, simple and guarded lodging, the Big House was the opposite: spacious, elevated, well-ventilated and built to last."
-           data-es="La Casa Grande era el centro de poder, vivienda y representación social de la hacienda o ingenio. Si el barracon era el alojamiento colectivo, simple y vigilado, la Casa Grande era lo opuesto: amplia, elevada, bien ventilada y construida para durar."
-           data-fr="La Maison de Maître était le centre de pouvoir, de logement et de représentation sociale de la ferme ou de l'habitation. Si la case d'esclaves était un logement collectif, simple et surveillé, la Maison de Maître était l'opposé: spacieuse, élevée, bien ventilée et construite pour durer.">
-           A Casa Grande era o centro de poder, moradia e representação social da fazenda ou do engenho. Se a senzala era o alojamento coletivo, simples e vigiado, a Casa Grande era o oposto: ampla, elevada, bem ventilada e construída para durar.
-        </p>
-        <p style="margin-top:18px;"
-           data-pt-BR="Geralmente erguida em ponto mais alto do terreno para ter visão de toda a propriedade, era construída em taipa de pilão, pedra e cal, com telhado de telha cerâmica, janelas grandes, alpendres e varandas. Enquanto a senzala era de taipa de sopapo e sapé, a Casa Grande usava material mais nobre justamente para marcar a hierarquia."
-           data-en="Generally erected on the highest point of the land to have a view of the entire property, it was built in rammed earth, stone and lime, with ceramic tile roof, large windows, porches and verandas. While the slave quarters were made of wattle and daub and thatch, the Big House used nobler material precisely to mark the hierarchy."
-           data-es="Generalmente erigida en el punto más alto del terreno para tener vista de toda la propiedad, era construida en tapial, piedra y cal, con techo de teja cerámica, ventanas grandes, porches y balcones. Mientras el barracón era de bahareque y paja, la Casa Grande usaba material más noble justamente para marcar la jerarquía."
-           data-fr="Généralement érigée sur le point le plus haut du terrain pour avoir une vue sur l'ensemble de la propriété, elle était construite en pisé, pierre et chaux, avec un toit en tuiles céramiques, de grandes fenêtres, des porches et des vérandas.">
-           Geralmente erguida em ponto mais alto do terreno para ter visão de toda a propriedade, era construída em taipa de pilão, pedra e cal, com telhado de telha cerâmica, janelas grandes, alpendres e varandas. Enquanto a senzala era de taipa de sopapo e sapé, a Casa Grande usava material mais nobre justamente para marcar a hierarquia.
-        </p>
-        <p style="margin-top:18px;"
-           data-pt-BR="Internamente dividia-se em área social, íntima e de serviço. Era também onde ficava o porão, que em vilas e cidades muitas vezes abrigava a senzala urbana: 'nas vilas e cidades, as senzalas eram parte da casa de morada, comumente ocupando o porão'."
-           data-en="Internally it was divided into social, intimate and service areas. It was also where the basement was located - which in towns and cities often housed the urban slave quarters, as your book quotes: 'in towns and cities, the slave quarters were part of the dwelling house, commonly occupying the basement'."
-           data-es="Internamente se dividía en área social, íntima y de servicio. Era también donde quedaba el sótano - que en villas y ciudades muchas veces albergaba la senzala urbana."
-           data-fr="Intérieurement, elle se divisait en espace social, intime et de service. C'était aussi là que se trouvait le sous-sol - qui dans les villes abritait souvent les logements d'esclaves urbains.">
-           Internamente dividia-se em área social, íntima e de serviço. Era também onde ficava o porão, que em vilas e cidades muitas vezes abrigava a senzala urbana: "nas vilas e cidades, as senzalas eram parte da casa de morada, comumente ocupando o porão".
-        </p>
-        <p style="margin-top:18px; padding-left:16px; border-left:2px solid var(--ouro); font-style:italic; opacity:.6;"
-           data-pt-BR="Mas é importante entender: Casa Grande e Senzala não existiam uma sem a outra. Formavam um conjunto arquitetônico único, que conta a história da formação do Brasil."
-           data-en="But it is important to understand: Big House and Slave Quarters did not exist without each other. They formed a unique architectural ensemble that tells the history of Brazil's formation."
-           data-es="Pero es importante entender: Casa Grande y Senzala no existían una sin la otra. Formaban un conjunto arquitectónico único."
-           data-fr="Mais il est important de comprendre: Maison de Maître et cases d'esclaves n'existaient pas l'une sans l'autre. Elles formaient un ensemble architectural unique.">
-           Mas é importante entender: Casa Grande e Senzala não existiam uma sem a outra. Formavam um conjunto arquitetônico único, que conta a história da formação do Brasil, tanto da opulência quanto da resistência que nascia no terreiro ao lado.
-        </p>
-      </div>
-
-      <div style="margin-top:32px; display:flex; gap:12px; flex-wrap:wrap;">
-        <span style="font-size:10px; letter-spacing:.18em; background:rgba(212,184,122,.15); border:1px solid var(--borda); color:var(--ouro); padding:8px 16px; border-radius:100px;">TAIPA DE PILÃO</span>
-        <span style="font-size:10px; letter-spacing:.18em; background:rgba(212,184,122,.15); border:1px solid var(--borda); color:var(--ouro); padding:8px 16px; border-radius:100px;">TELHA CERÂMICA</span>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-
-  <footer id="prismaFooter">
+<footer id="prismaFooter">
   <div class="footer-wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><span>Prisma</span> Histórico</div>
-        <p class="footer-desc" data-pt-BR="Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica." data-en="Digital publisher and investigative archive of Brazilian History. From Colony to modern Brazilian Reality, breaking memorization with surgical logic." data-es="Editorial digital y archivo investigativo de la Historia de Brasil. Desde la Colonia hasta la Realidad Brasileña actual, rompiendo la memorización con lógica quirúrgica." data-fr="Éditeur numérique et archive d'investigation de l'Histoire du Brésil. De la Colonie à la Réalité Brésilienne actuelle, brisant le par cœur avec une logique chirurgicale.">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
-
+        <p class="footer-desc">Editora digital e acervo investigativo da História do Brasil. Da Colônia à Realidade Brasileira atual, quebrando a decoreba com lógica cirúrgica.</p>
       </div>
       <div class="footer-col">
-        <h4 data-pt-BR="Navegação" data-en="Navigation" data-es="Navegación" data-fr="Navigation">Navegação</h4>
-        <a href="../index.html" data-pt-BR="Início" data-en="Home" data-es="Inicio" data-fr="Accueil">Início</a>
-        <a href="sobre.html" data-pt-BR="Sobre" data-en="About" data-es="Sobre" data-fr="À propos">Sobre</a>
-        <a href="artigos.html" data-pt-BR="Artigos" data-en="Articles" data-es="Artículos" data-fr="Articles">Artigos</a>
-        <a href="curiosidades.html" data-pt-BR="Curiosidades" data-en="Curiosities" data-es="Curiosidades" data-fr="Curiosités">Curiosidades</a>
-        <a href="quiz.html">Quiz</a>
+        <h4>Navegação</h4>
+        <a href="../index.html">Início</a><a href="sobre.html">Sobre</a><a href="artigos.html">Artigos</a><a href="curiosidades.html">Curiosidades</a><a href="quiz.html">Quiz</a>
       </div>
       <div class="footer-col">
-        <h4 data-pt-BR="Produtos" data-en="Products" data-es="Productos" data-fr="Produits">Produtos</h4>
-        <a href="ebook.html">📘 E-book</a>
-        <a href="loja.html" data-pt-BR="🛒 Loja" data-en="🛒 Shop" data-es="🛒 Tienda" data-fr="🛒 Boutique">🛒 Loja</a>
-        <a href="afiliados.html" data-pt-BR="🤝 Afiliados 40%" data-en="🤝 Affiliates 40%">🤝 Afiliados 40%</a>
-        <a href="doacao.html" data-pt-BR="💰 Doação" data-en="💰 Donation">💰 Doação</a>
-        <a href="privacidade.html" data-pt-BR="🔒 Privacidade" data-en="🔒 Privacy">🔒 Privacidade</a>
-        <a href="termos.html" data-pt-BR="📄 Termos" data-en="📄 Terms">📄 Termos</a>
+        <h4>Produtos</h4>
+        <a href="ebook.html">📘 E-book</a><a href="loja.html">🛒 Loja</a><a href="afiliados.html">🤝 Afiliados 40%</a><a href="doacao.html">💰 Doação</a><a href="privacidade.html">🔒 Privacidade</a><a href="termos.html">📄 Termos</a>
       </div>
       <div class="footer-col">
-        <h4 data-pt-BR="Comprar Agora" data-en="Buy Now" data-es="Comprar Ahora" data-fr="Acheter Maintenant">Comprar Agora</h4>
-        <div class="footer-news-card">
-           <p data-pt-BR=" 250 páginas premium com mapas mentais exclusivos. Acesso imediato." data-en="250 premium pages with exclusive mind maps. Instant access." data-es="250 páginas premium con mapas exclusivos. Acceso inmediato." data-fr="250 pages premium avec cartes exclusives. Accès immédiat.">250 páginas premium com mapas mentais exclusivos. Acesso imediato.</p>
-       
-          <a href="ebook.html" class="footer-buy-btn" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-family:'Cinzel';font-size:10px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;width:100%;margin-top:10px" data-pt-BR="COMPRAR E-BOOK - R$69,90" data-en="BUY E-BOOK - $19.90" data-es="COMPRAR E-BOOK - €19,90" data-fr="ACHETER E-BOOK - 19,90€">COMPRAR E-BOOK - R$69,90</a>
-        </div>
+        <h4>Comprar Agora</h4>
+        <p style="font-size:12.5px;line-height:1.7;color:var(--sepia);opacity:.8;margin-bottom:14px">250 páginas premium com mapas mentais exclusivos. Acesso imediato.</p>
+        <a href="ebook.html" style="background:#D4AF37;color:#0D0D0B;padding:12px 18px;border-radius:30px;font-size:10px;font-weight:700;text-align:center">COMPRAR E-BOOK - R$69,90</a>
       </div>
     </div>
-    <div class="footer-bottom"><span>© <span id="anoAtual">2026</span> Prisma Histórico</span><span id="dataLocalizada"></span></div>
+    <div class="footer-bottom"><span>© <span id="anoAtual"></span> Prisma Histórico</span><span id="dataLocalizada"></span></div>
   </div>
 </footer>
 
-
-  <script>
-    function aplicarTraducao(l){
-      localStorage.setItem('prisma_lang',l);
-      document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.remove('active'));
-      var b=document.getElementById('btn-'+l);if(b)b.classList.add('active');
-      document.querySelectorAll('[data-pt-BR]').forEach(function(e){var t=e.getAttribute('data-'+l)||e.getAttribute('data-pt-BR');if(!t)return;e.textContent=t});
-      var m={'pt-BR':'pt-BR',en:'en-US',es:'es-ES',fr:'fr-FR'},z={'pt-BR':'America/Sao_Paulo',en:'America/New_York',es:'Europe/Madrid',fr:'Europe/Paris'};
-      try{var f=new Intl.DateTimeFormat(m[l],{dateStyle:'long',timeZone:z[l]});document.getElementById('dataLocalizada').textContent=f.format(new Date())}catch(e){}
-      document.getElementById('anoAtual').textContent=new Date().getFullYear()
-    }
-    const nav=document.getElementById('prismaNav');
-    document.getElementById('btnMenu').addEventListener('click',()=>{nav.classList.toggle('menu-aberto');document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':''});
-    document.addEventListener('click',function(e){if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow=''}});
-    document.querySelectorAll('.lang-switch button').forEach(function(b){b.addEventListener('click',function(){aplicarTraducao(b.id.replace('btn-',''))})});
-    document.getElementById('btnTopo').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-    window.addEventListener('scroll',()=>{document.getElementById('btnTopo').classList.toggle('mostrar',window.scrollY>400)});
-    aplicarTraducao(localStorage.getItem('prisma_lang')||'pt-BR');
-  </script>
+<script>
+const nav=document.getElementById('prismaNav');
+document.getElementById('btnMenu').addEventListener('click',e=>{
+  e.stopPropagation();
+  nav.classList.toggle('menu-aberto');
+  document.body.style.overflow=nav.classList.contains('menu-aberto')?'hidden':'';
+});
+document.addEventListener('click',e=>{
+  if(!nav.contains(e.target)){nav.classList.remove('menu-aberto');document.body.style.overflow='';}
+});
+document.getElementById('dataLocalizada').textContent=
+  new Intl.DateTimeFormat('pt-BR',{dateStyle:'long',timeZone:'America/Sao_Paulo'}).format(new Date());
+document.getElementById('anoAtual').textContent=new Date().getFullYear();
+const btnTopo=document.getElementById('btnTopo');
+btnTopo.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>btnTopo.classList.toggle('mostrar',window.scrollY>400));
+</script>
 </body>
 </html>
