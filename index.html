@@ -1203,6 +1203,22 @@
     position: relative;
     margin-top: 60px;
   }
+
+  @media (max-width: 768px) {
+  section > div {
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+  section > div > div {
+    min-width: 0 !important;
+    width: 100% !important;
+    flex: none !important;
+    padding: 24px 20px !important;
+  }
+  section img {
+    min-height: 260px !important;
+  }
+}
 </style>
 
 </head>
