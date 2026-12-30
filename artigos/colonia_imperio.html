@@ -131,6 +131,11 @@ body{background:#0A0A0A;color:var(--creme);font-family:'Inter',sans-serif;font-w
 #prismaFooter .footer-news-card p{font-size:12.5px;line-height:1.7;color:var(--sepia);opacity:.8;font-weight:300;margin-bottom:14px}
 
 #prismaFooter .footer-bottom{margin-top:40px;padding-top:18px;border-top:1px solid var(--borda);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--sepia);opacity:0.6}
+@media(max-width:768px){
+#prismaFooter .footer-grid{grid-template-columns:1fr;gap:28px}
+#prismaFooter .footer-col a{word-break:normal}
+#prismaFooter .footer-bottom{justify-content:center;text-align:center}
+}
 
 
 /* ===== AJUSTE RESPONSIVO CELULAR ===== */
@@ -147,7 +152,17 @@ body{background:#0A0A0A;color:var(--creme);font-family:'Inter',sans-serif;font-w
     width: 100% !important;
   }
 
-  .lab,
+  /* Mantém a linha dourada e a bolinha sem grudar no texto */
+  .lab {
+    padding: 16px 14px 16px 32px !important;
+    margin-left: 8px !important;
+  }
+
+  .lab::before {
+    left: -9px !important;
+    top: 20px !important;
+  }
+
   .s-box {
     padding: 14px !important;
   }
